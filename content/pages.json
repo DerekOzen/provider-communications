@@ -1,7 +1,7 @@
 [
   {
     "id": "pg-1",
-    "path": "/home",
+    "path": "/",
     "type": "page",
     "title": "Home",
     "seoTitle": "Telecoms & Security Infrastructure | Provider Communications",
@@ -9,10 +9,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
-    "updatedAt": "2026-12-02T09:18:52.481Z",
+    "status": "published",
+    "updatedAt": "2026-12-02T09:19:03.006Z",
     "updatedBy": "derek",
     "createdAt": "2026-12-02T09:18:52.481Z",
-    "createdBy": "derek"
+    "createdBy": "derek",
+    "isHome": true
   }
 ]
