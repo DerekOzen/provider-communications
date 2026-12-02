@@ -419,7 +419,7 @@
   {
     "id": "pg-27",
     "path": "/otdr-testing-explained",
-    "type": "page",
+    "type": "post",
     "title": "OTDR Testing Explained: How Fibre Links Are Verified",
     "seoTitle": "OTDR Testing Explained: How Fibre Links Are Verified",
     "seoDescription": "What OTDR testing is, how to read an OTDR trace, why bidirectional testing matters and which loss values pass. A practical guide from field fibre technicians.",
@@ -429,7 +429,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:15.327Z",
+    "updatedAt": "2026-12-02T19:54:50.868Z",
     "updatedBy": "derek"
   },
   {
@@ -531,7 +531,7 @@
   {
     "id": "pg-34",
     "path": "/resources",
-    "type": "page",
+    "type": "post",
     "title": "Telecommunications Guides & Resources",
     "seoTitle": "Telecommunications Guides & Resources",
     "seoDescription": "Technical guides from Provider Communications on OTDR testing, fibre, substation communications and site security, written by the engineers who do the work.",
@@ -541,7 +541,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:15.327Z",
+    "updatedAt": "2026-12-02T19:54:50.868Z",
     "updatedBy": "derek"
   },
   {
