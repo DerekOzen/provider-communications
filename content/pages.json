@@ -478,10 +478,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T21:14:17.905Z",
+    "updatedAt": "2026-12-02T21:14:37.448Z",
     "updatedBy": "derek",
     "isHome": false
   },
