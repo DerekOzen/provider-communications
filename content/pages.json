@@ -833,10 +833,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-02T20:22:43.690Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T20:24:54.441Z",
+    "updatedAt": "2026-12-02T20:25:01.271Z",
     "updatedBy": "derek"
   }
 ]
