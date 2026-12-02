@@ -34,7 +34,7 @@
   },
   {
     "id": "pg-3",
-    "path": "/arkhaus-lidcombe",
+    "path": "/projects/arkhaus-lidcombe",
     "type": "projects",
     "title": "ARKHAUS Lidcombe Smart Home & Networking | Case Study",
     "seoTitle": "ARKHAUS Lidcombe Smart Home & Networking | Case Study",
@@ -45,7 +45,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:29.077Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
@@ -66,7 +66,7 @@
   },
   {
     "id": "pg-5",
-    "path": "/bellambi-heights-bess",
+    "path": "/projects/bellambi-heights-bess",
     "type": "projects",
     "title": "Bellambi Heights BESS Security & Comms | Case Study",
     "seoTitle": "Bellambi Heights BESS Security & Comms | Case Study",
@@ -77,12 +77,12 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:29.077Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-6",
-    "path": "/broadmeadows-opgw-testing",
+    "path": "/projects/broadmeadows-opgw-testing",
     "type": "projects",
     "title": "Broadmeadows OPGW Drum & Network Testing | Case Study",
     "seoTitle": "Broadmeadows OPGW Drum & Network Testing | Case Study",
@@ -93,7 +93,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:29.077Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
@@ -147,7 +147,7 @@
   },
   {
     "id": "pg-10",
-    "path": "/collector-wind-farm",
+    "path": "/projects/collector-wind-farm",
     "type": "projects",
     "title": "Collector Wind Farm OPGW & Fibre Works | Case Study",
     "seoTitle": "Collector Wind Farm OPGW & Fibre Works | Case Study",
@@ -158,7 +158,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:29.077Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
@@ -179,7 +179,7 @@
   },
   {
     "id": "pg-12",
-    "path": "/services/critical-infrastructure-communications",
+    "path": "/projects/services/critical-infrastructure-communications",
     "type": "projects",
     "title": "Substation Communications, OPGW & SCADA Networks",
     "seoTitle": "Substation Communications, OPGW & SCADA Networks",
@@ -190,7 +190,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:39:07.412Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek",
     "category": "Services"
   },
@@ -260,7 +260,7 @@
   },
   {
     "id": "pg-17",
-    "path": "/gunnedah-east-substation",
+    "path": "/projects/gunnedah-east-substation",
     "type": "projects",
     "title": "Gunnedah East Substation OPGW & Drum Testing | Case Study",
     "seoTitle": "Gunnedah East Substation OPGW & Drum Testing | Case Study",
@@ -271,7 +271,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:32:59.022Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
@@ -292,7 +292,7 @@
   },
   {
     "id": "pg-19",
-    "path": "/humelink-west",
+    "path": "/projects/humelink-west",
     "type": "projects",
     "title": "HumeLink West Fibre Works at Maragle & Gugaa | Case Study",
     "seoTitle": "HumeLink West Fibre Works at Maragle & Gugaa | Case Study",
@@ -303,12 +303,12 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:32:59.022Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-20",
-    "path": "/kuehne-nagel-eastern-creek",
+    "path": "/projects/kuehne-nagel-eastern-creek",
     "type": "projects",
     "title": "Kuehne+Nagel Eastern Creek CCTV & Access | Case Study",
     "seoTitle": "Kuehne+Nagel Eastern Creek CCTV & Access | Case Study",
@@ -319,7 +319,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:32:59.022Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
@@ -356,7 +356,7 @@
   },
   {
     "id": "pg-23",
-    "path": "/national-telecommunications-program",
+    "path": "/projects/national-telecommunications-program",
     "type": "page",
     "title": "National Telco & NBN Subcontracting Program | Since 2009",
     "seoTitle": "National Telco & NBN Subcontracting Program | Since 2009",
@@ -367,7 +367,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:17.981Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek",
     "category": "Projects"
   },
@@ -421,7 +421,7 @@
   },
   {
     "id": "pg-27",
-    "path": "/project-energyconnect",
+    "path": "/projects/project-energyconnect",
     "type": "projects",
     "title": "Project EnergyConnect Fibre & OPGW Works | Case Study",
     "seoTitle": "Project EnergyConnect Fibre & OPGW Works | Case Study",
@@ -432,7 +432,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:32:59.022Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
@@ -550,7 +550,7 @@
   },
   {
     "id": "pg-35",
-    "path": "/sydney-metro-northwest",
+    "path": "/projects/sydney-metro-northwest",
     "type": "projects",
     "title": "Sydney Metro Northwest Tunnel Fibre Works | Case Study",
     "seoTitle": "Sydney Metro Northwest Tunnel Fibre Works | Case Study",
@@ -561,12 +561,12 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:32:59.022Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-36",
-    "path": "/sydney-water-rouse-hill",
+    "path": "/projects/sydney-water-rouse-hill",
     "type": "projects",
     "title": "Sydney Water Rouse Hill Fibre Installation | Case Study",
     "seoTitle": "Sydney Water Rouse Hill Fibre Installation | Case Study",
@@ -577,7 +577,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:32:59.022Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
@@ -614,7 +614,7 @@
   },
   {
     "id": "pg-39",
-    "path": "/transgrid-communications-program",
+    "path": "/projects/transgrid-communications-program",
     "type": "projects",
     "title": "Transgrid Communications Infrastructure Program | 30+ Sites",
     "seoTitle": "Transgrid Communications Infrastructure Program | 30+ Sites",
@@ -625,12 +625,12 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:32:59.022Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-40",
-    "path": "/ugl-multi-sector-program",
+    "path": "/projects/ugl-multi-sector-program",
     "type": "projects",
     "title": "UGL Communications Program | Rail, Energy & Water",
     "seoTitle": "UGL Communications Program | Rail, Energy & Water",
@@ -641,12 +641,12 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:32:59.022Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-41",
-    "path": "/ugl-multi-site-utility-infrastructure",
+    "path": "/projects/ugl-multi-site-utility-infrastructure",
     "type": "service",
     "title": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
     "seoTitle": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
@@ -657,7 +657,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:38:38.031Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek",
     "category": "Projects"
   },
@@ -679,7 +679,7 @@
   },
   {
     "id": "pg-43",
-    "path": "/uralla-substation",
+    "path": "/projects/uralla-substation",
     "type": "projects",
     "title": "Uralla Substation CDN, MUX & Fibre Works | Case Study",
     "seoTitle": "Uralla Substation CDN, MUX & Fibre Works | Case Study",
@@ -690,7 +690,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:11.333Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:29.077Z",
+    "updatedAt": "2026-12-02T09:40:37.792Z",
     "updatedBy": "derek"
   }
 ]
