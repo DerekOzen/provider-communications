@@ -822,5 +822,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-02T20:03:15.141Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-52",
+    "path": "/services/solar-cctv-site-security",
+    "type": "page",
+    "title": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
+    "seoTitle": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
+    "seoDescription": "Standalone solar CCTV with AI detection, deterrence, 10.24 kWh battery and 4G, 5G or satellite links. Engineered for construction and remote sites. Buy or rent.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-02T20:22:43.690Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-02T20:22:43.690Z",
+    "updatedBy": "derek"
   }
 ]
