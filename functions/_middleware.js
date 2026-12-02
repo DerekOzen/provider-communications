@@ -13,7 +13,7 @@
 //     /old -> /old/ -> /target chain, whatever capitalisation or trailing slash they used.
 //  3) Otherwise, if only the slash/case differs from a real page, send them to its canonical form.
 
-const REDIRECTS = {"/cctv-access-control/":"/services/cctv-access-control/","/engineering-project-design-management/":"/services/engineering-project-design-management/","/fibre-optics/":"/services/fibre-optics/","/fire-alarm-systems/":"/services/fire-alarm-systems/","/home-automation/":"/services/home-automation/","/mobile-wireless-telecom/":"/services/mobile-wireless-telecom/","/networking-transmission/":"/services/networking-transmission/","/solar-cctv-site-security/":"/services/solar-cctv-site-security/","/ugl-multi-site-utility-infrastructure/":"/services/ugl-multi-site-utility-infrastructure/"};
+const REDIRECTS = {"/cctv-access-control/":"/services/cctv-access-control/","/engineering-project-design-management/":"/services/engineering-project-design-management/","/fibre-optics/":"/services/fibre-optics/","/fire-alarm-systems/":"/services/fire-alarm-systems/","/home-automation/":"/services/home-automation/","/mobile-wireless-telecom/":"/services/mobile-wireless-telecom/","/networking-transmission/":"/services/networking-transmission/","/solar-cctv-site-security/":"/services/solar-cctv-site-security/"};
 
 export async function onRequest(context) {
   const { request, next } = context;

@@ -54,12 +54,5 @@
     "code": 301,
     "at": "2026-12-02T09:35:23.366Z",
     "fromRaw": "/solar-cctv-site-security"
-  },
-  {
-    "from": "/ugl-multi-site-utility-infrastructure",
-    "to": "/services/ugl-multi-site-utility-infrastructure",
-    "code": 301,
-    "at": "2026-12-02T09:35:23.366Z",
-    "fromRaw": "/ugl-multi-site-utility-infrastructure"
   }
 ]
