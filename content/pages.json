@@ -643,7 +643,7 @@
   },
   {
     "id": "pg-41",
-    "path": "/services/ugl-multi-site-utility-infrastructure",
+    "path": "/ugl-multi-site-utility-infrastructure",
     "type": "service",
     "title": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
     "seoTitle": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
@@ -654,8 +654,9 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:35:21.386Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T09:38:38.031Z",
+    "updatedBy": "derek",
+    "category": "Projects"
   },
   {
     "id": "pg-42",
