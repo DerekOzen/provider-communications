@@ -51,7 +51,7 @@
   {
     "id": "pg-4",
     "path": "/australia",
-    "type": "page",
+    "type": "location",
     "title": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
     "seoTitle": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
     "seoDescription": "Provider Communications Pty Ltd, Sydney head office: substation communications, fibre, 5G, cabling, CCTV and solar CCTV across every Australian state.",
@@ -61,7 +61,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
+    "updatedAt": "2026-12-02T19:56:13.839Z",
     "updatedBy": "derek"
   },
   {
@@ -259,7 +259,7 @@
   {
     "id": "pg-17",
     "path": "/global-presence",
-    "type": "page",
+    "type": "location",
     "title": "Global Presence: Australia, Saudi Arabia & UAE",
     "seoTitle": "Global Presence: Australia, Saudi Arabia & UAE",
     "seoDescription": "Provider Communications Group runs Provider Communications Pty Ltd in Australia and Provider Communications LLC in Saudi Arabia and the UAE.",
@@ -269,7 +269,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
+    "updatedAt": "2026-12-02T19:56:13.839Z",
     "updatedBy": "derek"
   },
   {
@@ -563,7 +563,7 @@
   {
     "id": "pg-36",
     "path": "/saudi-arabia",
-    "type": "page",
+    "type": "location",
     "title": "Telecoms & Security Contractor in Saudi Arabia",
     "seoTitle": "Telecoms & Security Contractor in Saudi Arabia",
     "seoDescription": "Fibre optic, fiber splicing, structured cabling, CCTV and substation communications across Saudi Arabia, delivered by Provider Communications LLC.",
@@ -573,7 +573,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:15.327Z",
+    "updatedAt": "2026-12-02T19:56:13.839Z",
     "updatedBy": "derek"
   },
   {
@@ -772,7 +772,7 @@
   {
     "id": "pg-49",
     "path": "/united-arab-emirates",
-    "type": "page",
+    "type": "location",
     "title": "Telecommunication Company in the UAE | Fibre, CCTV & Cabling",
     "seoTitle": "Telecommunication Company in the UAE | Fibre, CCTV & Cabling",
     "seoDescription": "Provider Communications LLC delivers fibre splicing, structured cabling, CCTV installation and fire alarm systems across Dubai, Abu Dhabi and every emirate.",
@@ -782,7 +782,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:15.327Z",
+    "updatedAt": "2026-12-02T19:56:13.839Z",
     "updatedBy": "derek"
   },
   {
