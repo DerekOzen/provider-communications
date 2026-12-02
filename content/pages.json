@@ -50,7 +50,7 @@
   },
   {
     "id": "pg-4",
-    "path": "/australia",
+    "path": "/global-presence/australia",
     "type": "location",
     "title": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
     "seoTitle": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
@@ -61,7 +61,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:56:13.839Z",
+    "updatedAt": "2026-12-02T19:57:02.564Z",
     "updatedBy": "derek"
   },
   {
@@ -562,7 +562,7 @@
   },
   {
     "id": "pg-36",
-    "path": "/saudi-arabia",
+    "path": "/global-presence/saudi-arabia",
     "type": "location",
     "title": "Telecoms & Security Contractor in Saudi Arabia",
     "seoTitle": "Telecoms & Security Contractor in Saudi Arabia",
@@ -573,7 +573,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:56:13.839Z",
+    "updatedAt": "2026-12-02T19:57:02.564Z",
     "updatedBy": "derek"
   },
   {
@@ -771,7 +771,7 @@
   },
   {
     "id": "pg-49",
-    "path": "/united-arab-emirates",
+    "path": "/global-presence/united-arab-emirates",
     "type": "location",
     "title": "Telecommunication Company in the UAE | Fibre, CCTV & Cabling",
     "seoTitle": "Telecommunication Company in the UAE | Fibre, CCTV & Cabling",
@@ -782,7 +782,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:56:13.839Z",
+    "updatedAt": "2026-12-02T19:57:02.564Z",
     "updatedBy": "derek"
   },
   {
