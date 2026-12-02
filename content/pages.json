@@ -583,7 +583,7 @@
   {
     "id": "pg-37",
     "path": "/sectors",
-    "type": "page",
+    "type": "industry",
     "title": "Sectors: Energy, Renewables, Water, Telco, Rail & More",
     "seoTitle": "Sectors: Energy, Renewables, Water, Telco, Rail & More",
     "seoDescription": "Communications and security infrastructure for energy, renewables and BESS, water utilities, telco carriers, rail, industrial and residential projects.",
@@ -593,7 +593,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:15.327Z",
+    "updatedAt": "2026-12-02T20:00:58.193Z",
     "updatedBy": "derek"
   },
   {
