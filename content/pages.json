@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "pg-1",
+    "path": "/home",
+    "type": "page",
+    "title": "Home",
+    "seoTitle": "Telecoms & Security Infrastructure | Provider Communications",
+    "seoDescription": "Fibre optic, wireless, network and security systems for energy, utilities and telecoms. Head office in Sydney, serving Saudi Arabia and the UAE.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "updatedAt": "2026-12-02T09:18:52.481Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-12-02T09:18:52.481Z",
+    "createdBy": "derek"
+  }
+]
