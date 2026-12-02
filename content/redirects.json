@@ -84,13 +84,6 @@
     "fromRaw": "/collector-wind-farm"
   },
   {
-    "from": "/services/critical-infrastructure-communications",
-    "to": "/projects/services/critical-infrastructure-communications",
-    "code": 301,
-    "at": "2026-12-02T09:40:39.383Z",
-    "fromRaw": "/services/critical-infrastructure-communications"
-  },
-  {
     "from": "/gunnedah-east-substation",
     "to": "/projects/gunnedah-east-substation",
     "code": 301,
