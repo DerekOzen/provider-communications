@@ -469,24 +469,6 @@
     "updatedBy": "derek"
   },
   {
-    "id": "pg-39",
-    "path": "/sitemap",
-    "type": "page",
-    "title": "Website Sitemap: Every Page Listed",
-    "seoTitle": "Website Sitemap: Every Page Listed",
-    "seoDescription": "A complete list of pages on the Provider Communications website: services, projects, programs, regions, company information and guides.",
-    "layout": "mockup",
-    "headerPartId": "header-1",
-    "footerPartId": "footer-1",
-    "status": "deleted",
-    "createdAt": "2026-12-02T19:44:15.327Z",
-    "createdBy": "derek",
-    "updatedAt": "2026-12-02T21:13:21.229Z",
-    "updatedBy": "derek",
-    "category": "Legal",
-    "isHome": false
-  },
-  {
     "id": "pg-40",
     "path": "/services/solar-cctv-site-security",
     "type": "service",
