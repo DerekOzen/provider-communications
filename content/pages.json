@@ -115,7 +115,7 @@
   {
     "id": "pg-8",
     "path": "/cctv-access-control",
-    "type": "page",
+    "type": "service",
     "title": "CCTV Installation & Access Control Systems for Business",
     "seoTitle": "CCTV Installation & Access Control Systems for Business",
     "seoDescription": "Commercial CCTV installation, ANPR, PTZ surveillance and access control systems designed, supplied, installed and commissioned under a Security Master Licence.",
@@ -125,7 +125,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
+    "updatedAt": "2026-12-02T19:53:08.798Z",
     "updatedBy": "derek"
   },
   {
@@ -179,7 +179,7 @@
   {
     "id": "pg-12",
     "path": "/critical-infrastructure-communications",
-    "type": "page",
+    "type": "service",
     "title": "Substation Communications, OPGW & SCADA Networks",
     "seoTitle": "Substation Communications, OPGW & SCADA Networks",
     "seoDescription": "OPGW splicing, CDN and SSZ networks, multiplexing, SCADA and teleprotection links for substations, wind, solar and BESS sites. Designed, tested and handed over.",
@@ -189,7 +189,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
+    "updatedAt": "2026-12-02T19:53:08.798Z",
     "updatedBy": "derek"
   },
   {
@@ -211,7 +211,7 @@
   {
     "id": "pg-14",
     "path": "/engineering-project-design-management",
-    "type": "projects",
+    "type": "service",
     "title": "Telecommunications Engineering & Project Management",
     "seoTitle": "Telecommunications Engineering & Project Management",
     "seoDescription": "Telecommunications engineering, design management and project management from concept to Issue for Construction, FAT, SAT, as-builts and handover.",
@@ -221,13 +221,13 @@
     "status": "published",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:49:31.739Z",
+    "updatedAt": "2026-12-02T19:53:08.798Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-15",
     "path": "/fibre-optics",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Optic Installation, Splicing & Testing Services",
     "seoTitle": "Fibre Optic Installation, Splicing & Testing Services",
     "seoDescription": "Fibre optic installation, fusion splicing, OTDR and insertion loss testing, NBN, Telstra Wideband and pit and pipe civils, with traceable test reports.",
@@ -237,13 +237,13 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
+    "updatedAt": "2026-12-02T19:53:08.798Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-16",
     "path": "/fire-alarm-systems",
-    "type": "page",
+    "type": "service",
     "title": "Fire Alarm Installation, Design & Commissioning",
     "seoTitle": "Fire Alarm Installation, Design & Commissioning",
     "seoDescription": "Dry fire alarm system design, supply, installation and commissioning for new builds, renovations and expansions, including Honeywell Notifier systems.",
@@ -253,7 +253,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
+    "updatedAt": "2026-12-02T19:53:08.798Z",
     "updatedBy": "derek"
   },
   {
@@ -291,7 +291,7 @@
   {
     "id": "pg-19",
     "path": "/home-automation",
-    "type": "page",
+    "type": "service",
     "title": "Home Automation Installation, C-Bus & Gate Automation",
     "seoTitle": "Home Automation Installation, C-Bus & Gate Automation",
     "seoDescription": "Home automation installation with Clipsal C-Bus, smart home networking and gate automation for homes, duplexes and developments across Sydney.",
@@ -301,7 +301,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
+    "updatedAt": "2026-12-02T19:53:08.798Z",
     "updatedBy": "derek"
   },
   {
@@ -371,7 +371,7 @@
   {
     "id": "pg-24",
     "path": "/mobile-wireless-telecom",
-    "type": "page",
+    "type": "service",
     "title": "5G Installation, Small Cells & Mobile Network Builds",
     "seoTitle": "5G Installation, Small Cells & Mobile Network Builds",
     "seoDescription": "3G, 4G and 5G installation, integration, commissioning and call testing for Telstra, Optus, TPG and Vodafone, plus small cells, backhaul and DAS.",
@@ -381,7 +381,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
+    "updatedAt": "2026-12-02T19:53:08.798Z",
     "updatedBy": "derek"
   },
   {
@@ -403,7 +403,7 @@
   {
     "id": "pg-26",
     "path": "/networking-transmission",
-    "type": "page",
+    "type": "service",
     "title": "Structured Cabling, Networking & Transmission Systems",
     "seoTitle": "Structured Cabling, Networking & Transmission Systems",
     "seoDescription": "Structured and data cabling to Cat 6A and 7, LAN and WAN design, Cisco commissioning, PDH and SDH transmission and remote access. Certified with Fluke testing.",
@@ -413,7 +413,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
+    "updatedAt": "2026-12-02T19:53:08.798Z",
     "updatedBy": "derek"
   },
   {
@@ -605,7 +605,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:49:53.656Z",
+    "updatedAt": "2026-12-02T19:53:08.798Z",
     "updatedBy": "derek"
   },
   {
@@ -627,7 +627,7 @@
   {
     "id": "pg-40",
     "path": "/solar-cctv-site-security",
-    "type": "page",
+    "type": "service",
     "title": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
     "seoTitle": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
     "seoDescription": "Standalone solar CCTV with AI detection, deterrence, 10.24 kWh battery and 4G, 5G or satellite links. Engineered for construction and remote sites. Buy or rent.",
@@ -637,7 +637,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:15.327Z",
+    "updatedAt": "2026-12-02T19:53:08.798Z",
     "updatedBy": "derek"
   },
   {
