@@ -1,0 +1,23 @@
+# Managed by Nifty — Bulk Delete & Replace.
+# Generated from content/redirects.json. Edit through the dashboard, not by hand.
+
+/cctv-access-control  /services/cctv-access-control/  301
+/cctv-access-control/  /services/cctv-access-control/  301
+/certifications  /services/certifications/  301
+/certifications/  /services/certifications/  301
+/engineering-project-design-management  /services/engineering-project-design-management/  301
+/engineering-project-design-management/  /services/engineering-project-design-management/  301
+/fibre-optics  /services/fibre-optics/  301
+/fibre-optics/  /services/fibre-optics/  301
+/fire-alarm-systems  /services/fire-alarm-systems/  301
+/fire-alarm-systems/  /services/fire-alarm-systems/  301
+/home-automation  /services/home-automation/  301
+/home-automation/  /services/home-automation/  301
+/mobile-wireless-telecom  /services/mobile-wireless-telecom/  301
+/mobile-wireless-telecom/  /services/mobile-wireless-telecom/  301
+/networking-transmission  /services/networking-transmission/  301
+/networking-transmission/  /services/networking-transmission/  301
+/solar-cctv-site-security  /services/solar-cctv-site-security/  301
+/solar-cctv-site-security/  /services/solar-cctv-site-security/  301
+/ugl-multi-site-utility-infrastructure  /services/ugl-multi-site-utility-infrastructure/  301
+/ugl-multi-site-utility-infrastructure/  /services/ugl-multi-site-utility-infrastructure/  301

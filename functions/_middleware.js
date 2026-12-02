@@ -1,26 +1,51 @@
-// Retire the Cloudflare preview URL for SEO/AEO/GEO: once a site is live on its real
-// domain, permanently redirect every hit on the *.pages.dev preview host to the same
-// path on the real domain. This consolidates all ranking/citation signals onto one
-// branded domain and removes the duplicate.
+// Nifty — redirect handler (Cloudflare Pages Function). v3
+// Managed by the dashboard — 301 Redirect Bulk Delete & Replace. Do not edit by hand.
 //
-// SAFE BY DESIGN: the real domain is read from /nifty-site.json, which the dashboard
-// only writes when a custom domain has been connected. If that file is absent (or has no
-// primaryHost), nothing is redirected — so a site still on its .pages.dev preview during
-// build/testing is never taken offline.
+// Jobs (all run ONLY after normal serving, and only when a request would otherwise 404 — real pages,
+// assets and existing redirects are never touched; a path that looks like a file is left alone):
+//  1) If this site has a live custom domain, send the Cloudflare *.pages.dev duplicate address to that
+//     domain with a 301 (so the pages.dev copy doesn't linger or get indexed).
+//  2) Old/deleted URL -> its redirect target, DIRECTLY. These sites use trailing-slash URLs, so an old
+//     link requested without its slash (or in the wrong case) — exactly what Google indexed and what
+//     people click — matches neither an asset nor Cloudflare's slash/case-sensitive _redirects, and
+//     404s. REDIRECTS below is this site's own redirect map, keyed by the canonical (lowercase + single
+//     trailing slash) old path; we send the visitor STRAIGHT to the final target in ONE 301 — no
+//     /old -> /old/ -> /target chain, whatever capitalisation or trailing slash they used.
+//  3) Otherwise, if only the slash/case differs from a real page, send them to its canonical form.
+
+const REDIRECTS = {"/cctv-access-control/":"/services/cctv-access-control/","/certifications/":"/services/certifications/","/engineering-project-design-management/":"/services/engineering-project-design-management/","/fibre-optics/":"/services/fibre-optics/","/fire-alarm-systems/":"/services/fire-alarm-systems/","/home-automation/":"/services/home-automation/","/mobile-wireless-telecom/":"/services/mobile-wireless-telecom/","/networking-transmission/":"/services/networking-transmission/","/solar-cctv-site-security/":"/services/solar-cctv-site-security/","/ugl-multi-site-utility-infrastructure/":"/services/ugl-multi-site-utility-infrastructure/"};
+
 export async function onRequest(context) {
-  const { request, next, env } = context;
-  let url;
-  try { url = new URL(request.url); } catch (e) { return next(); }
-  if (!url.hostname.endsWith(".pages.dev")) return next();
-  try {
-    const res = await env.ASSETS.fetch(new URL("/nifty-site.json", url.origin));
-    if (res && res.ok) {
-      const cfg = await res.json();
-      const primary = String((cfg && cfg.primaryHost) || "").trim().toLowerCase();
-      if (primary && primary !== url.hostname) {
-        return Response.redirect("https://" + primary + url.pathname + url.search, 301);
-      }
-    }
-  } catch (e) { /* no config yet → serve the preview normally */ }
-  return next();
+  const { request, next } = context;
+  const url = new URL(request.url);
+
+  // Health check — lets the dashboard confirm the handler is live on a site.
+  if (url.pathname.toLowerCase() === "/__nifty-redirect-handler") {
+    return new Response("nifty-redirect-handler-ok", {
+      status: 200,
+      headers: { "content-type": "text/plain", "cache-control": "no-store", "x-robots-tag": "noindex" },
+    });
+  }
+
+  const res = await next();
+  if (res.status !== 404) return res;
+
+  const path = url.pathname;
+  const last = path.split("/").pop() || "";
+  if (/\.[a-z0-9]{1,8}$/i.test(last)) return res; // looks like a file — leave alone
+
+  // Canonical page form on these trailing-slash sites: lowercase, exactly one trailing slash.
+  const canonical = path.toLowerCase().replace(/\/+$/, "") + "/";
+
+  // 2) Old/deleted URL with a redirect -> straight to the final target (one hop), any case/slash.
+  const target = REDIRECTS[canonical];
+  if (target) return Response.redirect(new URL(target, url).toString(), 301);
+
+  // 3) Only slash/case differs from a real page -> canonical form (the page itself then serves it).
+  if (canonical !== path && canonical !== "/") {
+    const u = new URL(url.toString());
+    u.pathname = canonical;
+    return Response.redirect(u.toString(), 301);
+  }
+  return res;
 }

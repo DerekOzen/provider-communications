@@ -1,0 +1,72 @@
+[
+  {
+    "from": "/cctv-access-control",
+    "to": "/services/cctv-access-control",
+    "code": 301,
+    "at": "2026-12-02T09:35:23.366Z",
+    "fromRaw": "/cctv-access-control"
+  },
+  {
+    "from": "/certifications",
+    "to": "/services/certifications",
+    "code": 301,
+    "at": "2026-12-02T09:35:23.366Z",
+    "fromRaw": "/certifications"
+  },
+  {
+    "from": "/engineering-project-design-management",
+    "to": "/services/engineering-project-design-management",
+    "code": 301,
+    "at": "2026-12-02T09:35:23.366Z",
+    "fromRaw": "/engineering-project-design-management"
+  },
+  {
+    "from": "/fibre-optics",
+    "to": "/services/fibre-optics",
+    "code": 301,
+    "at": "2026-12-02T09:35:23.366Z",
+    "fromRaw": "/fibre-optics"
+  },
+  {
+    "from": "/fire-alarm-systems",
+    "to": "/services/fire-alarm-systems",
+    "code": 301,
+    "at": "2026-12-02T09:35:23.366Z",
+    "fromRaw": "/fire-alarm-systems"
+  },
+  {
+    "from": "/home-automation",
+    "to": "/services/home-automation",
+    "code": 301,
+    "at": "2026-12-02T09:35:23.366Z",
+    "fromRaw": "/home-automation"
+  },
+  {
+    "from": "/mobile-wireless-telecom",
+    "to": "/services/mobile-wireless-telecom",
+    "code": 301,
+    "at": "2026-12-02T09:35:23.366Z",
+    "fromRaw": "/mobile-wireless-telecom"
+  },
+  {
+    "from": "/networking-transmission",
+    "to": "/services/networking-transmission",
+    "code": 301,
+    "at": "2026-12-02T09:35:23.366Z",
+    "fromRaw": "/networking-transmission"
+  },
+  {
+    "from": "/solar-cctv-site-security",
+    "to": "/services/solar-cctv-site-security",
+    "code": 301,
+    "at": "2026-12-02T09:35:23.366Z",
+    "fromRaw": "/solar-cctv-site-security"
+  },
+  {
+    "from": "/ugl-multi-site-utility-infrastructure",
+    "to": "/services/ugl-multi-site-utility-infrastructure",
+    "code": 301,
+    "at": "2026-12-02T09:35:23.366Z",
+    "fromRaw": "/ugl-multi-site-utility-infrastructure"
+  }
+]
