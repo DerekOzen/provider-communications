@@ -522,10 +522,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:05.988Z",
+    "updatedAt": "2026-12-02T09:20:58.574Z",
     "updatedBy": "derek"
   },
   {
