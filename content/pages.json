@@ -618,10 +618,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:57:37.154Z",
+    "updatedAt": "2026-12-02T19:58:12.186Z",
     "updatedBy": "derek",
     "category": "Legal"
   },
