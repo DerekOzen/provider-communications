@@ -333,11 +333,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:46:09.376Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T21:17:48.771Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-31",
