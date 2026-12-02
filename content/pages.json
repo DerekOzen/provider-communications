@@ -259,7 +259,7 @@
   {
     "id": "pg-17",
     "path": "/gunnedah-east-substation",
-    "type": "page",
+    "type": "projects",
     "title": "Gunnedah East Substation OPGW & Drum Testing | Case Study",
     "seoTitle": "Gunnedah East Substation OPGW & Drum Testing | Case Study",
     "seoDescription": "Drum testing of OPGW and underground fibre, ODF and CCTV fibre splicing, and end-to-end OTDR testing at Gunnedah East Substation for UGL and Transgrid.",
@@ -269,7 +269,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
+    "updatedAt": "2026-12-02T09:32:59.022Z",
     "updatedBy": "derek"
   },
   {
@@ -291,7 +291,7 @@
   {
     "id": "pg-19",
     "path": "/humelink-west",
-    "type": "page",
+    "type": "projects",
     "title": "HumeLink West Fibre Works at Maragle & Gugaa | Case Study",
     "seoTitle": "HumeLink West Fibre Works at Maragle & Gugaa | Case Study",
     "seoDescription": "Single-day emergency CCTV fibre relocation at Maragle and end-to-end ODF, splicing and testing for the 330 kV and 500 kV ASBs at Gugaa Substation for UGL.",
@@ -301,13 +301,13 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
+    "updatedAt": "2026-12-02T09:32:59.022Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-20",
     "path": "/kuehne-nagel-eastern-creek",
-    "type": "page",
+    "type": "projects",
     "title": "Kuehne+Nagel Eastern Creek CCTV & Access | Case Study",
     "seoTitle": "Kuehne+Nagel Eastern Creek CCTV & Access | Case Study",
     "seoDescription": "Axis CCTV, access control and security network infrastructure at Kuehne+Nagel Eastern Creek, delivered for Hi-Tech Security to meet AWS security requirements.",
@@ -317,7 +317,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
+    "updatedAt": "2026-12-02T09:32:59.022Z",
     "updatedBy": "derek"
   },
   {
@@ -419,7 +419,7 @@
   {
     "id": "pg-27",
     "path": "/project-energyconnect",
-    "type": "page",
+    "type": "projects",
     "title": "Project EnergyConnect Fibre & OPGW Works | Case Study",
     "seoTitle": "Project EnergyConnect Fibre & OPGW Works | Case Study",
     "seoDescription": "OPGW splicing, ODFs, CCTV fibre and OTDR testing beyond 200 km across PEC substations at Buronga, Dinawan and Wagga Wagga for Elecnor Australia and Transgrid.",
@@ -429,7 +429,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
+    "updatedAt": "2026-12-02T09:32:59.022Z",
     "updatedBy": "derek"
   },
   {
@@ -547,7 +547,7 @@
   {
     "id": "pg-35",
     "path": "/sydney-metro-northwest",
-    "type": "page",
+    "type": "projects",
     "title": "Sydney Metro Northwest Tunnel Fibre Works | Case Study",
     "seoTitle": "Sydney Metro Northwest Tunnel Fibre Works | Case Study",
     "seoDescription": "Underground fibre in the NWRL twin-bore tunnels and CCTV fibre at Chatswood and North Ryde, delivered for UGL on Australia's first fully automated railway.",
@@ -557,13 +557,13 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
+    "updatedAt": "2026-12-02T09:32:59.022Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-36",
     "path": "/sydney-water-rouse-hill",
-    "type": "page",
+    "type": "projects",
     "title": "Sydney Water Rouse Hill Fibre Installation | Case Study",
     "seoTitle": "Sydney Water Rouse Hill Fibre Installation | Case Study",
     "seoDescription": "Inter-building fibre hauling, splicing, OTDR and insertion loss testing at the Rouse Hill Water Resource Recovery Facility for CNFiTech and Sydney Water.",
@@ -573,7 +573,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
+    "updatedAt": "2026-12-02T09:32:59.022Z",
     "updatedBy": "derek"
   },
   {
@@ -611,7 +611,7 @@
   {
     "id": "pg-39",
     "path": "/transgrid-communications-program",
-    "type": "page",
+    "type": "projects",
     "title": "Transgrid Communications Infrastructure Program | 30+ Sites",
     "seoTitle": "Transgrid Communications Infrastructure Program | 30+ Sites",
     "seoDescription": "Since 2009 our team has delivered OPGW, splicing, multiplexing, CDN and SSZ networks across 30+ Transgrid substations for UGL, Zinfra and Elecnor.",
@@ -621,13 +621,13 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
+    "updatedAt": "2026-12-02T09:32:59.022Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-40",
     "path": "/ugl-multi-sector-program",
-    "type": "page",
+    "type": "projects",
     "title": "UGL Communications Program | Rail, Energy & Water",
     "seoTitle": "UGL Communications Program | Rail, Energy & Water",
     "seoDescription": "Turnkey OPGW, fibre, multiplexing and radio packages for UGL across energy, rail, water and mining: 80+ major sites, 250+ radio sites and zero LTIs.",
@@ -637,7 +637,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
+    "updatedAt": "2026-12-02T09:32:59.022Z",
     "updatedBy": "derek"
   },
   {
