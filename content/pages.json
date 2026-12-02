@@ -115,7 +115,7 @@
   {
     "id": "pg-8",
     "path": "/cctv-access-control",
-    "type": "page",
+    "type": "service",
     "title": "CCTV Installation & Access Control Systems for Business",
     "seoTitle": "CCTV Installation & Access Control Systems for Business",
     "seoDescription": "Commercial CCTV installation, ANPR, PTZ surveillance and access control systems designed, supplied, installed and commissioned under a Security Master Licence.",
@@ -125,13 +125,13 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:19:40.356Z",
+    "updatedAt": "2026-12-02T09:24:45.621Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-9",
     "path": "/certifications",
-    "type": "page",
+    "type": "service",
     "title": "ADC Krone, Cisco & Security Licence Certifications",
     "seoTitle": "ADC Krone, Cisco & Security Licence Certifications",
     "seoDescription": "ADC Krone Master Installer and Designer, Cisco, ANIT, accredited OTDR reporting, Telstra fibre splicing, Security Master Licence, Honeywell Notifier and C-Bus.",
@@ -141,7 +141,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:19:40.356Z",
+    "updatedAt": "2026-12-02T09:24:45.621Z",
     "updatedBy": "derek"
   },
   {
@@ -195,7 +195,7 @@
   {
     "id": "pg-13",
     "path": "/engineering-project-design-management",
-    "type": "page",
+    "type": "service",
     "title": "Telecommunications Engineering & Project Management",
     "seoTitle": "Telecommunications Engineering & Project Management",
     "seoDescription": "Telecommunications engineering, design management and project management from concept to Issue for Construction, FAT, SAT, as-builts and handover.",
@@ -205,13 +205,13 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:19:40.356Z",
+    "updatedAt": "2026-12-02T09:24:45.621Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-14",
     "path": "/fibre-optics",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Optic Installation, Splicing & Testing Services",
     "seoTitle": "Fibre Optic Installation, Splicing & Testing Services",
     "seoDescription": "Fibre optic installation, fusion splicing, OTDR and insertion loss testing, NBN, Telstra Wideband and pit and pipe civils, with traceable test reports.",
@@ -221,13 +221,13 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:19:40.356Z",
+    "updatedAt": "2026-12-02T09:24:45.621Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-15",
     "path": "/fire-alarm-systems",
-    "type": "page",
+    "type": "service",
     "title": "Fire Alarm Installation, Design & Commissioning",
     "seoTitle": "Fire Alarm Installation, Design & Commissioning",
     "seoDescription": "Dry fire alarm system design, supply, installation and commissioning for new builds, renovations and expansions, including Honeywell Notifier systems.",
@@ -237,7 +237,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:19:40.356Z",
+    "updatedAt": "2026-12-02T09:24:45.621Z",
     "updatedBy": "derek"
   },
   {
@@ -275,7 +275,7 @@
   {
     "id": "pg-18",
     "path": "/home-automation",
-    "type": "page",
+    "type": "service",
     "title": "Home Automation Installation, C-Bus & Gate Automation",
     "seoTitle": "Home Automation Installation, C-Bus & Gate Automation",
     "seoDescription": "Home automation installation with Clipsal C-Bus, smart home networking and gate automation for homes, duplexes and developments across Sydney.",
@@ -285,7 +285,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:05.988Z",
+    "updatedAt": "2026-12-02T09:24:45.621Z",
     "updatedBy": "derek"
   },
   {
@@ -339,7 +339,7 @@
   {
     "id": "pg-22",
     "path": "/mobile-wireless-telecom",
-    "type": "page",
+    "type": "service",
     "title": "5G Installation, Small Cells & Mobile Network Builds",
     "seoTitle": "5G Installation, Small Cells & Mobile Network Builds",
     "seoDescription": "3G, 4G and 5G installation, integration, commissioning and call testing for Telstra, Optus, TPG and Vodafone, plus small cells, backhaul and DAS.",
@@ -349,7 +349,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:05.988Z",
+    "updatedAt": "2026-12-02T09:24:45.621Z",
     "updatedBy": "derek"
   },
   {
@@ -371,7 +371,7 @@
   {
     "id": "pg-24",
     "path": "/networking-transmission",
-    "type": "page",
+    "type": "service",
     "title": "Structured Cabling, Networking & Transmission Systems",
     "seoTitle": "Structured Cabling, Networking & Transmission Systems",
     "seoDescription": "Structured and data cabling to Cat 6A and 7, LAN and WAN design, Cisco commissioning, PDH and SDH transmission and remote access. Certified with Fluke testing.",
@@ -381,7 +381,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:05.988Z",
+    "updatedAt": "2026-12-02T09:24:45.621Z",
     "updatedBy": "derek"
   },
   {
@@ -531,7 +531,7 @@
   {
     "id": "pg-34",
     "path": "/solar-cctv-site-security",
-    "type": "page",
+    "type": "service",
     "title": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
     "seoTitle": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
     "seoDescription": "Standalone solar CCTV with AI detection, deterrence, 10.24 kWh battery and 4G, 5G or satellite links. Engineered for construction and remote sites. Buy or rent.",
@@ -541,7 +541,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:05.988Z",
+    "updatedAt": "2026-12-02T09:24:45.621Z",
     "updatedBy": "derek"
   },
   {
@@ -643,7 +643,7 @@
   {
     "id": "pg-41",
     "path": "/ugl-multi-site-utility-infrastructure",
-    "type": "page",
+    "type": "service",
     "title": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
     "seoTitle": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
     "seoDescription": "SCADA, CCTV and security fibre at Shoalhaven Water's Nowra and Bomaderry plants, plus control and CCTV fibre at Armidale Metz, Boggabri North and Cooma for UGL.",
@@ -653,7 +653,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:05.988Z",
+    "updatedAt": "2026-12-02T09:24:45.621Z",
     "updatedBy": "derek"
   },
   {
