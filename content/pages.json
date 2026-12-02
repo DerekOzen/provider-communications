@@ -324,23 +324,6 @@
     "updatedBy": "derek"
   },
   {
-    "id": "pg-30",
-    "path": "/projects",
-    "type": "page",
-    "title": "Telecommunications Projects & Case Studies",
-    "seoTitle": "Telecommunications Projects & Case Studies",
-    "seoDescription": "Case studies in substation communications, OPGW, fibre, CCTV and BESS security for Transgrid, UGL, Elecnor, Samsung C&T, Sydney Water and more.",
-    "layout": "mockup",
-    "headerPartId": "header-1",
-    "footerPartId": "footer-1",
-    "status": "deleted",
-    "createdAt": "2026-12-02T19:44:15.327Z",
-    "createdBy": "derek",
-    "updatedAt": "2026-12-02T21:17:48.771Z",
-    "updatedBy": "derek",
-    "isHome": false
-  },
-  {
     "id": "pg-31",
     "path": "/sectors/rail-transport",
     "type": "industry",
