@@ -114,7 +114,7 @@
   },
   {
     "id": "pg-8",
-    "path": "/cctv-access-control",
+    "path": "/services/cctv-access-control",
     "type": "service",
     "title": "CCTV Installation & Access Control Systems for Business",
     "seoTitle": "CCTV Installation & Access Control Systems for Business",
@@ -125,12 +125,12 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:14.581Z",
+    "updatedAt": "2026-12-02T09:35:21.386Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-9",
-    "path": "/certifications",
+    "path": "/services/certifications",
     "type": "service",
     "title": "ADC Krone, Cisco & Security Licence Certifications",
     "seoTitle": "ADC Krone, Cisco & Security Licence Certifications",
@@ -141,7 +141,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:14.581Z",
+    "updatedAt": "2026-12-02T09:35:21.386Z",
     "updatedBy": "derek"
   },
   {
@@ -194,7 +194,7 @@
   },
   {
     "id": "pg-13",
-    "path": "/engineering-project-design-management",
+    "path": "/services/engineering-project-design-management",
     "type": "service",
     "title": "Telecommunications Engineering & Project Management",
     "seoTitle": "Telecommunications Engineering & Project Management",
@@ -205,12 +205,12 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:14.581Z",
+    "updatedAt": "2026-12-02T09:35:21.386Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-14",
-    "path": "/fibre-optics",
+    "path": "/services/fibre-optics",
     "type": "service",
     "title": "Fibre Optic Installation, Splicing & Testing Services",
     "seoTitle": "Fibre Optic Installation, Splicing & Testing Services",
@@ -221,12 +221,12 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:14.581Z",
+    "updatedAt": "2026-12-02T09:35:21.386Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-15",
-    "path": "/fire-alarm-systems",
+    "path": "/services/fire-alarm-systems",
     "type": "service",
     "title": "Fire Alarm Installation, Design & Commissioning",
     "seoTitle": "Fire Alarm Installation, Design & Commissioning",
@@ -237,7 +237,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:14.581Z",
+    "updatedAt": "2026-12-02T09:35:21.386Z",
     "updatedBy": "derek"
   },
   {
@@ -274,7 +274,7 @@
   },
   {
     "id": "pg-18",
-    "path": "/home-automation",
+    "path": "/services/home-automation",
     "type": "service",
     "title": "Home Automation Installation, C-Bus & Gate Automation",
     "seoTitle": "Home Automation Installation, C-Bus & Gate Automation",
@@ -285,7 +285,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:14.581Z",
+    "updatedAt": "2026-12-02T09:35:21.386Z",
     "updatedBy": "derek"
   },
   {
@@ -338,7 +338,7 @@
   },
   {
     "id": "pg-22",
-    "path": "/mobile-wireless-telecom",
+    "path": "/services/mobile-wireless-telecom",
     "type": "service",
     "title": "5G Installation, Small Cells & Mobile Network Builds",
     "seoTitle": "5G Installation, Small Cells & Mobile Network Builds",
@@ -349,7 +349,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:14.581Z",
+    "updatedAt": "2026-12-02T09:35:21.386Z",
     "updatedBy": "derek"
   },
   {
@@ -370,7 +370,7 @@
   },
   {
     "id": "pg-24",
-    "path": "/networking-transmission",
+    "path": "/services/networking-transmission",
     "type": "service",
     "title": "Structured Cabling, Networking & Transmission Systems",
     "seoTitle": "Structured Cabling, Networking & Transmission Systems",
@@ -381,7 +381,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:14.581Z",
+    "updatedAt": "2026-12-02T09:35:21.386Z",
     "updatedBy": "derek"
   },
   {
@@ -530,7 +530,7 @@
   },
   {
     "id": "pg-34",
-    "path": "/solar-cctv-site-security",
+    "path": "/services/solar-cctv-site-security",
     "type": "service",
     "title": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
     "seoTitle": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
@@ -541,7 +541,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:14.581Z",
+    "updatedAt": "2026-12-02T09:35:21.386Z",
     "updatedBy": "derek"
   },
   {
@@ -642,7 +642,7 @@
   },
   {
     "id": "pg-41",
-    "path": "/ugl-multi-site-utility-infrastructure",
+    "path": "/services/ugl-multi-site-utility-infrastructure",
     "type": "service",
     "title": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
     "seoTitle": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
@@ -653,7 +653,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:14.581Z",
+    "updatedAt": "2026-12-02T09:35:21.386Z",
     "updatedBy": "derek"
   },
   {
