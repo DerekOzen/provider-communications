@@ -42,10 +42,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:23:30.833Z",
+    "updatedAt": "2026-12-02T09:25:29.077Z",
     "updatedBy": "derek"
   },
   {
@@ -74,10 +74,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:23:30.833Z",
+    "updatedAt": "2026-12-02T09:25:29.077Z",
     "updatedBy": "derek"
   },
   {
@@ -90,10 +90,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:23:30.833Z",
+    "updatedAt": "2026-12-02T09:25:29.077Z",
     "updatedBy": "derek"
   },
   {
@@ -154,10 +154,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:23:30.833Z",
+    "updatedAt": "2026-12-02T09:25:29.077Z",
     "updatedBy": "derek"
   },
   {
@@ -186,10 +186,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:23:30.833Z",
+    "updatedAt": "2026-12-02T09:25:29.077Z",
     "updatedBy": "derek"
   },
   {
@@ -682,10 +682,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-02T09:20:11.333Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:23:30.833Z",
+    "updatedAt": "2026-12-02T09:25:29.077Z",
     "updatedBy": "derek"
   }
 ]
