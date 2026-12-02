@@ -109,8 +109,9 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T09:41:30.297Z",
+    "updatedBy": "derek",
+    "category": "Legal"
   },
   {
     "id": "pg-8",
@@ -335,8 +336,9 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T09:41:30.297Z",
+    "updatedBy": "derek",
+    "category": "Legal"
   },
   {
     "id": "pg-22",
@@ -480,8 +482,9 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T09:41:30.297Z",
+    "updatedBy": "derek",
+    "category": "Legal"
   },
   {
     "id": "pg-31",
