@@ -54,5 +54,117 @@
     "code": 301,
     "at": "2026-12-02T09:35:23.366Z",
     "fromRaw": "/solar-cctv-site-security"
+  },
+  {
+    "from": "/arkhaus-lidcombe",
+    "to": "/projects/arkhaus-lidcombe",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/arkhaus-lidcombe"
+  },
+  {
+    "from": "/bellambi-heights-bess",
+    "to": "/projects/bellambi-heights-bess",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/bellambi-heights-bess"
+  },
+  {
+    "from": "/broadmeadows-opgw-testing",
+    "to": "/projects/broadmeadows-opgw-testing",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/broadmeadows-opgw-testing"
+  },
+  {
+    "from": "/collector-wind-farm",
+    "to": "/projects/collector-wind-farm",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/collector-wind-farm"
+  },
+  {
+    "from": "/services/critical-infrastructure-communications",
+    "to": "/projects/services/critical-infrastructure-communications",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/services/critical-infrastructure-communications"
+  },
+  {
+    "from": "/gunnedah-east-substation",
+    "to": "/projects/gunnedah-east-substation",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/gunnedah-east-substation"
+  },
+  {
+    "from": "/humelink-west",
+    "to": "/projects/humelink-west",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/humelink-west"
+  },
+  {
+    "from": "/kuehne-nagel-eastern-creek",
+    "to": "/projects/kuehne-nagel-eastern-creek",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/kuehne-nagel-eastern-creek"
+  },
+  {
+    "from": "/national-telecommunications-program",
+    "to": "/projects/national-telecommunications-program",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/national-telecommunications-program"
+  },
+  {
+    "from": "/project-energyconnect",
+    "to": "/projects/project-energyconnect",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/project-energyconnect"
+  },
+  {
+    "from": "/sydney-metro-northwest",
+    "to": "/projects/sydney-metro-northwest",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/sydney-metro-northwest"
+  },
+  {
+    "from": "/sydney-water-rouse-hill",
+    "to": "/projects/sydney-water-rouse-hill",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/sydney-water-rouse-hill"
+  },
+  {
+    "from": "/transgrid-communications-program",
+    "to": "/projects/transgrid-communications-program",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/transgrid-communications-program"
+  },
+  {
+    "from": "/ugl-multi-sector-program",
+    "to": "/projects/ugl-multi-sector-program",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/ugl-multi-sector-program"
+  },
+  {
+    "from": "/ugl-multi-site-utility-infrastructure",
+    "to": "/projects/ugl-multi-site-utility-infrastructure",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/ugl-multi-site-utility-infrastructure"
+  },
+  {
+    "from": "/uralla-substation",
+    "to": "/projects/uralla-substation",
+    "code": 301,
+    "at": "2026-12-02T09:40:39.383Z",
+    "fromRaw": "/uralla-substation"
   }
 ]
