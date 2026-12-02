@@ -180,7 +180,7 @@
   },
   {
     "id": "pg-12",
-    "path": "/projects/services/critical-infrastructure-communications",
+    "path": "/services/critical-infrastructure-communications",
     "type": "projects",
     "title": "Substation Communications, OPGW & SCADA Networks",
     "seoTitle": "Substation Communications, OPGW & SCADA Networks",
@@ -191,7 +191,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
+    "updatedAt": "2026-12-02T09:43:15.254Z",
     "updatedBy": "derek",
     "category": "Services"
   },
