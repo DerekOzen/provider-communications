@@ -511,8 +511,9 @@
     "status": "published",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T09:39:37.062Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-33",
