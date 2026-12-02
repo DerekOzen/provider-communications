@@ -496,10 +496,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "deleted",
+    "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T20:21:59.960Z",
+    "updatedAt": "2026-12-02T21:13:53.492Z",
     "updatedBy": "derek",
     "isHome": false
   },
