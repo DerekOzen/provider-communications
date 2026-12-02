@@ -26,11 +26,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:32.140Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-3",
@@ -42,11 +43,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-4",
@@ -75,11 +77,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-6",
@@ -91,11 +94,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-7",
@@ -107,12 +111,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:41:30.297Z",
+    "updatedAt": "2026-12-02T13:16:59.195Z",
     "updatedBy": "derek",
-    "category": "Legal"
+    "category": "Legal",
+    "isHome": false
   },
   {
     "id": "pg-8",
@@ -141,12 +146,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:43:57.878Z",
+    "updatedAt": "2026-12-02T13:16:59.195Z",
     "updatedBy": "derek",
-    "category": "Legal"
+    "category": "Legal",
+    "isHome": false
   },
   {
     "id": "pg-10",
@@ -158,11 +164,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-11",
@@ -174,11 +181,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:32.140Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-12",
@@ -276,11 +284,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-18",
@@ -309,11 +318,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-20",
@@ -325,11 +335,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-21",
@@ -341,12 +352,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:41:30.297Z",
+    "updatedAt": "2026-12-02T13:16:59.195Z",
     "updatedBy": "derek",
-    "category": "Legal"
+    "category": "Legal",
+    "isHome": false
   },
   {
     "id": "pg-22",
@@ -375,12 +387,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
+    "updatedAt": "2026-12-02T13:16:59.195Z",
     "updatedBy": "derek",
-    "category": "Projects"
+    "category": "Projects",
+    "isHome": false
   },
   {
     "id": "pg-24",
@@ -409,11 +422,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-26",
@@ -425,11 +439,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:32.140Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-27",
@@ -441,11 +456,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-28",
@@ -457,12 +473,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:41:52.880Z",
+    "updatedAt": "2026-12-02T13:16:59.195Z",
     "updatedBy": "derek",
-    "category": "Projects"
+    "category": "Projects",
+    "isHome": false
   },
   {
     "id": "pg-29",
@@ -474,11 +491,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-30",
@@ -490,12 +508,13 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:41:30.297Z",
+    "updatedAt": "2026-12-02T13:16:59.195Z",
     "updatedBy": "derek",
-    "category": "Legal"
+    "category": "Legal",
+    "isHome": false
   },
   {
     "id": "pg-31",
@@ -542,11 +561,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:58.574Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-34",
@@ -575,11 +595,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-36",
@@ -591,11 +612,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-37",
@@ -607,11 +629,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:32.140Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-38",
@@ -623,11 +646,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:25:21.736Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-39",
@@ -639,11 +663,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-40",
@@ -655,11 +680,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-41",
@@ -671,11 +697,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:05.988Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:44:09.684Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-42",
@@ -704,10 +731,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-02T09:20:11.333Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:40:37.792Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T13:16:59.195Z",
+    "updatedBy": "derek",
+    "isHome": false
   }
 ]
