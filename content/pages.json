@@ -671,5 +671,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-02T09:20:05.988Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-43",
+    "path": "/uralla-substation",
+    "type": "page",
+    "title": "Uralla Substation CDN, MUX & Fibre Works | Case Study",
+    "seoTitle": "Uralla Substation CDN, MUX & Fibre Works | Case Study",
+    "seoDescription": "CDN, SSZ and MUX support, OPGW and inter-substation fibre splicing, OTDR testing and acceptance reporting at Transgrid's Uralla Substation for UGL.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-02T09:20:11.333Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-02T09:20:11.333Z",
+    "updatedBy": "derek"
   }
 ]
