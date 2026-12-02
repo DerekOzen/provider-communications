@@ -109,8 +109,9 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T19:59:11.237Z",
+    "updatedBy": "derek",
+    "category": "About"
   },
   {
     "id": "pg-8",
@@ -141,8 +142,9 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T19:59:11.237Z",
+    "updatedBy": "derek",
+    "category": "About"
   },
   {
     "id": "pg-10",
@@ -365,8 +367,9 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:09.209Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:09.209Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T19:59:11.237Z",
+    "updatedBy": "derek",
+    "category": "About"
   },
   {
     "id": "pg-24",
@@ -557,8 +560,9 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:15.327Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-02T19:59:11.237Z",
+    "updatedBy": "derek",
+    "category": "About"
   },
   {
     "id": "pg-36",
