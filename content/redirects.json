@@ -7,13 +7,6 @@
     "fromRaw": "/cctv-access-control"
   },
   {
-    "from": "/certifications",
-    "to": "/services/certifications",
-    "code": 301,
-    "at": "2026-12-02T09:35:23.366Z",
-    "fromRaw": "/certifications"
-  },
-  {
     "from": "/engineering-project-design-management",
     "to": "/services/engineering-project-design-management",
     "code": 301,
