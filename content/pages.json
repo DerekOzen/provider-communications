@@ -35,7 +35,7 @@
   {
     "id": "pg-3",
     "path": "/arkhaus-lidcombe",
-    "type": "page",
+    "type": "projects",
     "title": "ARKHAUS Lidcombe Smart Home & Networking | Case Study",
     "seoTitle": "ARKHAUS Lidcombe Smart Home & Networking | Case Study",
     "seoDescription": "Bespoke home automation, residential networking and commissioning for the ARKHAUS luxury duplex in Lidcombe, delivered for Jabz Joinery.",
@@ -45,7 +45,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:19:40.356Z",
+    "updatedAt": "2026-12-02T09:23:30.833Z",
     "updatedBy": "derek"
   },
   {
@@ -67,7 +67,7 @@
   {
     "id": "pg-5",
     "path": "/bellambi-heights-bess",
-    "type": "page",
+    "type": "projects",
     "title": "Bellambi Heights BESS Security & Comms | Case Study",
     "seoTitle": "Bellambi Heights BESS Security & Comms | Case Study",
     "seoDescription": "How Provider Communications is delivering CCTV, ANPR, access control, fibre and FAT/SAT for the 408 MW Bellambi Heights BESS with Samsung C&T and Vena Energy.",
@@ -77,13 +77,13 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:19:40.356Z",
+    "updatedAt": "2026-12-02T09:23:30.833Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-6",
     "path": "/broadmeadows-opgw-testing",
-    "type": "page",
+    "type": "projects",
     "title": "Broadmeadows OPGW Drum & Network Testing | Case Study",
     "seoTitle": "Broadmeadows OPGW Drum & Network Testing | Case Study",
     "seoDescription": "OTDR testing of existing OPGW and pre-installation drum testing of long-distance OPGW cable at Broadmeadows for UGL, with traceable optical test reports.",
@@ -93,7 +93,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:19:40.356Z",
+    "updatedAt": "2026-12-02T09:23:30.833Z",
     "updatedBy": "derek"
   },
   {
@@ -147,7 +147,7 @@
   {
     "id": "pg-10",
     "path": "/collector-wind-farm",
-    "type": "page",
+    "type": "projects",
     "title": "Collector Wind Farm OPGW & Fibre Works | Case Study",
     "seoTitle": "Collector Wind Farm OPGW & Fibre Works | Case Study",
     "seoDescription": "OPGW and ODF splicing, CCTV fibre, OTDR and insertion loss testing for the 226.8 MW, 54-turbine Collector Wind Farm grid connection, delivered for UGL.",
@@ -157,7 +157,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:19:40.356Z",
+    "updatedAt": "2026-12-02T09:23:30.833Z",
     "updatedBy": "derek"
   },
   {
@@ -179,7 +179,7 @@
   {
     "id": "pg-12",
     "path": "/critical-infrastructure-communications",
-    "type": "page",
+    "type": "projects",
     "title": "Substation Communications, OPGW & SCADA Networks",
     "seoTitle": "Substation Communications, OPGW & SCADA Networks",
     "seoDescription": "OPGW splicing, CDN and SSZ networks, multiplexing, SCADA and teleprotection links for substations, wind, solar and BESS sites. Designed, tested and handed over.",
@@ -189,7 +189,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:19:40.356Z",
+    "updatedAt": "2026-12-02T09:23:30.833Z",
     "updatedBy": "derek"
   },
   {
@@ -675,7 +675,7 @@
   {
     "id": "pg-43",
     "path": "/uralla-substation",
-    "type": "page",
+    "type": "projects",
     "title": "Uralla Substation CDN, MUX & Fibre Works | Case Study",
     "seoTitle": "Uralla Substation CDN, MUX & Fibre Works | Case Study",
     "seoDescription": "CDN, SSZ and MUX support, OPGW and inter-substation fibre splicing, OTDR testing and acceptance reporting at Transgrid's Uralla Substation for UGL.",
@@ -685,7 +685,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T09:20:11.333Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:20:11.333Z",
+    "updatedAt": "2026-12-02T09:23:30.833Z",
     "updatedBy": "derek"
   }
 ]
