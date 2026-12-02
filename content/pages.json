@@ -595,7 +595,7 @@
   {
     "id": "pg-38",
     "path": "/services",
-    "type": "page",
+    "type": "service",
     "title": "Fibre, Wireless, Network & Security Services",
     "seoTitle": "Fibre, Wireless, Network & Security Services",
     "seoDescription": "Critical infrastructure communications, fibre optics, 5G, structured cabling, CCTV, solar CCTV, engineering, home automation and fire alarm services.",
@@ -605,7 +605,7 @@
     "status": "draft",
     "createdAt": "2026-12-02T19:44:15.327Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T19:44:15.327Z",
+    "updatedAt": "2026-12-02T19:49:53.656Z",
     "updatedBy": "derek"
   },
   {
