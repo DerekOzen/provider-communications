@@ -132,7 +132,7 @@
   {
     "id": "pg-9",
     "path": "/certifications",
-    "type": "service",
+    "type": "page",
     "title": "ADC Krone, Cisco & Security Licence Certifications",
     "seoTitle": "ADC Krone, Cisco & Security Licence Certifications",
     "seoDescription": "ADC Krone Master Installer and Designer, Cisco, ANIT, accredited OTDR reporting, Telstra fibre splicing, Security Master Licence, Honeywell Notifier and C-Bus.",
@@ -142,7 +142,7 @@
     "status": "published",
     "createdAt": "2026-12-02T09:19:40.356Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-02T09:36:37.953Z",
+    "updatedAt": "2026-12-02T09:43:57.878Z",
     "updatedBy": "derek",
     "category": "Legal"
   },
