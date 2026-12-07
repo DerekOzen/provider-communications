@@ -1443,7 +1443,7 @@
   {
     "id": "pg-91",
     "path": "/ugl-multi-site-utility-infrastructure",
-    "type": "page",
+    "type": "projects",
     "title": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
     "seoTitle": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
     "seoDescription": "SCADA, CCTV and security fibre at Shoalhaven Water's Nowra and Bomaderry plants, plus control and CCTV fibre at Armidale Metz, Boggabri North and Cooma for UGL.",
@@ -1453,7 +1453,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:41.342Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:57:54.661Z",
     "updatedBy": "derek"
   },
   {
