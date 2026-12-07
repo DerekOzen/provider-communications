@@ -915,7 +915,7 @@
   {
     "id": "pg-58",
     "path": "/project-energyconnect",
-    "type": "page",
+    "type": "projects",
     "title": "Project EnergyConnect Fibre & OPGW Works | Case Study",
     "seoTitle": "Project EnergyConnect Fibre & OPGW Works | Case Study",
     "seoDescription": "OPGW splicing, ODFs, CCTV fibre and OTDR testing beyond 200 km across PEC substations at Buronga, Dinawan and Wagga Wagga for Elecnor Australia and Transgrid.",
@@ -925,7 +925,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:57:24.503Z",
     "updatedBy": "derek"
   },
   {
