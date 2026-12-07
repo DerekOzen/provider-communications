@@ -611,7 +611,7 @@
   {
     "id": "pg-39",
     "path": "/gunnedah-east-substation",
-    "type": "page",
+    "type": "projects",
     "title": "Gunnedah East Substation OPGW & Drum Testing | Case Study",
     "seoTitle": "Gunnedah East Substation OPGW & Drum Testing | Case Study",
     "seoDescription": "Drum testing of OPGW and underground fibre, ODF and CCTV fibre splicing, and end-to-end OTDR testing at Gunnedah East Substation for UGL and Transgrid.",
@@ -621,7 +621,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:06.168Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:58:09.453Z",
     "updatedBy": "derek"
   },
   {
