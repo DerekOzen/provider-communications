@@ -83,7 +83,7 @@
   {
     "id": "pg-6",
     "path": "/arkhaus-lidcombe",
-    "type": "page",
+    "type": "projects",
     "title": "ARKHAUS Lidcombe Smart Home & Networking | Case Study",
     "seoTitle": "ARKHAUS Lidcombe Smart Home & Networking | Case Study",
     "seoDescription": "Bespoke home automation, residential networking and commissioning for the ARKHAUS luxury duplex in Lidcombe, delivered for Jabz Joinery.",
@@ -93,7 +93,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
@@ -131,7 +131,7 @@
   {
     "id": "pg-9",
     "path": "/bellambi-heights-bess",
-    "type": "page",
+    "type": "projects",
     "title": "Bellambi Heights BESS Security & Comms | Case Study",
     "seoTitle": "Bellambi Heights BESS Security & Comms | Case Study",
     "seoDescription": "How Provider Communications is delivering CCTV, ANPR, access control, fibre and FAT/SAT for the 408 MW Bellambi Heights BESS with Samsung C&T and Vena Energy.",
@@ -141,7 +141,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
@@ -339,7 +339,7 @@
   {
     "id": "pg-22",
     "path": "/cyient-telstra-small-cell",
-    "type": "page",
+    "type": "projects",
     "title": "Cyient Telstra Small Cell & 5G Upgrade Works",
     "seoTitle": "Cyient Telstra Small Cell & 5G Upgrade Works",
     "seoDescription": "Telstra small cell installation and integration plus 5G network upgrades for Telstra, Optus, TPG and Vodafone, delivered by Provider Communications for Cyient.",
@@ -349,7 +349,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
@@ -371,7 +371,7 @@
   {
     "id": "pg-24",
     "path": "/downer-telstra-wideband",
-    "type": "page",
+    "type": "projects",
     "title": "Downer Telstra Wideband Fibre Project",
     "seoTitle": "Downer Telstra Wideband Fibre Project",
     "seoDescription": "Telstra Wideband fibre works for Downer: civils, ribbon fibre haulage, mass fusion splicing, bi-directional OTDR testing and backhaul commissioning.",
@@ -381,7 +381,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
@@ -419,7 +419,7 @@
   {
     "id": "pg-27",
     "path": "/ericsson-4g-5g-network-upgrades",
-    "type": "page",
+    "type": "projects",
     "title": "Ericsson Wireless Works for Telstra, Optus & Vodafone",
     "seoTitle": "Ericsson Wireless Works for Telstra, Optus & Vodafone",
     "seoDescription": "Turnkey wireless works delivered for Ericsson across NSW for Telstra, Optus and Vodafone: 3G, 4G and 5G upgrades, RBS commissioning and call testing.",
@@ -429,7 +429,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:06.168Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
@@ -643,7 +643,7 @@
   {
     "id": "pg-41",
     "path": "/humelink-west",
-    "type": "page",
+    "type": "projects",
     "title": "HumeLink West Fibre Works at Maragle & Gugaa | Case Study",
     "seoTitle": "HumeLink West Fibre Works at Maragle & Gugaa | Case Study",
     "seoDescription": "Ongoing UGL contract on HumeLink West: end-to-end fibre splicing, testing, patching, scoping and reporting at Maragle and Gugaa, with fibre run by others.",
@@ -653,7 +653,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
@@ -675,7 +675,7 @@
   {
     "id": "pg-43",
     "path": "/kordia-5g-network-upgrades",
-    "type": "page",
+    "type": "projects",
     "title": "Kordia Telstra & Optus 5G Wireless Upgrades",
     "seoTitle": "Kordia Telstra & Optus 5G Wireless Upgrades",
     "seoDescription": "Telstra and Optus 3G, 4G and 5G wireless, Optus LTE and eJV works and Telstra small cell projects delivered by Provider Communications for Kordia.",
@@ -685,13 +685,13 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-44",
     "path": "/kuehne-nagel-eastern-creek",
-    "type": "page",
+    "type": "projects",
     "title": "Kuehne+Nagel Eastern Creek CCTV & Access | Case Study",
     "seoTitle": "Kuehne+Nagel Eastern Creek CCTV & Access | Case Study",
     "seoDescription": "Axis CCTV, access control and security network infrastructure at Kuehne+Nagel Eastern Creek, delivered for Hi-Tech Security to meet AWS security requirements.",
@@ -701,7 +701,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
@@ -931,7 +931,7 @@
   {
     "id": "pg-59",
     "path": "/projects",
-    "type": "page",
+    "type": "projects",
     "title": "Telecommunications Projects & Case Studies",
     "seoTitle": "Telecommunications Projects & Case Studies",
     "seoDescription": "Case studies in substation communications, OPGW, fibre, CCTV and BESS security for Transgrid, UGL, Elecnor, Samsung C&T, Sydney Water and more.",
@@ -941,7 +941,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
@@ -1235,7 +1235,7 @@
   {
     "id": "pg-78",
     "path": "/sydney-water-rouse-hill",
-    "type": "page",
+    "type": "projects",
     "title": "Sydney Water Rouse Hill Fibre Installation | Case Study",
     "seoTitle": "Sydney Water Rouse Hill Fibre Installation | Case Study",
     "seoDescription": "Inter-building fibre hauling, splicing, OTDR and insertion loss testing at the Rouse Hill Water Resource Recovery Facility for CNFiTech and Sydney Water.",
@@ -1245,13 +1245,13 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-79",
     "path": "/tech2-tpg-optical-fibre",
-    "type": "page",
+    "type": "projects",
     "title": "Tech2 TPG Optical Fibre Works | Case Study",
     "seoTitle": "Tech2 TPG Optical Fibre Works | Case Study",
     "seoDescription": "Optical fibre works for TPG delivered by Provider Communications as a subcontractor to Tech2: fibre installation, fusion splicing, termination and OTDR testing.",
@@ -1261,7 +1261,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
@@ -1475,7 +1475,7 @@
   {
     "id": "pg-93",
     "path": "/uralla-substation",
-    "type": "page",
+    "type": "projects",
     "title": "Uralla Substation CDN, MUX & Fibre Works | Case Study",
     "seoTitle": "Uralla Substation CDN, MUX & Fibre Works | Case Study",
     "seoDescription": "CDN, SSZ and MUX support, OPGW and inter-substation fibre splicing, OTDR testing and acceptance reporting at Transgrid's Uralla Substation for UGL.",
@@ -1485,7 +1485,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:41.342Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:55:20.206Z",
     "updatedBy": "derek"
   },
   {
