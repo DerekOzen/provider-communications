@@ -35,7 +35,7 @@
   {
     "id": "pg-3",
     "path": "/5g-network-modernisation",
-    "type": "page",
+    "type": "projects",
     "title": "Telstra 5G Network Modernisation, NSW | Case Study",
     "seoTitle": "Telstra 5G Network Modernisation, NSW | Case Study",
     "seoDescription": "5G network modernisation on Telstra sites across NSW, from city rooftops to rural towers: antenna and radio upgrades, rigging, integration and commissioning.",
@@ -45,7 +45,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:58:58.022Z",
     "updatedBy": "derek"
   },
   {
@@ -147,7 +147,7 @@
   {
     "id": "pg-10",
     "path": "/broadmeadows-opgw-testing",
-    "type": "page",
+    "type": "projects",
     "title": "Broadmeadows OPGW Drum & Network Testing | Case Study",
     "seoTitle": "Broadmeadows OPGW Drum & Network Testing | Case Study",
     "seoDescription": "OTDR testing of existing OPGW and pre-installation drum testing of long-distance OPGW cable at Broadmeadows for UGL, with traceable optical test reports.",
@@ -157,7 +157,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:58:58.022Z",
     "updatedBy": "derek"
   },
   {
@@ -275,7 +275,7 @@
   {
     "id": "pg-18",
     "path": "/collector-wind-farm",
-    "type": "page",
+    "type": "projects",
     "title": "Collector Wind Farm OPGW & Fibre Works | Case Study",
     "seoTitle": "Collector Wind Farm OPGW & Fibre Works | Case Study",
     "seoDescription": "OPGW and ODF splicing, CCTV fibre, OTDR and insertion loss testing for the 226.8 MW, 54-turbine Collector Wind Farm grid connection, delivered for UGL.",
@@ -285,7 +285,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:58:58.022Z",
     "updatedBy": "derek"
   },
   {
@@ -1219,7 +1219,7 @@
   {
     "id": "pg-77",
     "path": "/sydney-metro-northwest",
-    "type": "page",
+    "type": "projects",
     "title": "Sydney Metro Northwest Tunnel Fibre Works | Case Study",
     "seoTitle": "Sydney Metro Northwest Tunnel Fibre Works | Case Study",
     "seoDescription": "Underground fibre in the NWRL twin-bore tunnels and CCTV fibre at Chatswood and North Ryde, delivered for UGL on Australia's first fully automated railway.",
@@ -1229,7 +1229,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-07T23:58:58.022Z",
     "updatedBy": "derek"
   },
   {
