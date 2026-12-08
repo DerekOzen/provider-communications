@@ -1285,7 +1285,7 @@
   },
   {
     "id": "pg-82",
-    "path": "/services/telecommunications-electrical-installations",
+    "path": "/services/mobile-wireless-telecom/telecommunications-electrical-installations",
     "type": "service",
     "title": "AC/DC Electrical Installs & Upgrades for Telco Sites",
     "seoTitle": "AC/DC Electrical Installs & Upgrades for Telco Sites",
@@ -1296,7 +1296,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
+    "updatedAt": "2026-12-08T07:22:18.742Z",
     "updatedBy": "derek"
   },
   {
