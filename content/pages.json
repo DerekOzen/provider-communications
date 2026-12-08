@@ -948,7 +948,7 @@
   },
   {
     "id": "pg-61",
-    "path": "/services/remote-access-solutions",
+    "path": "/services/networking-transmission/remote-access-solutions",
     "type": "service",
     "title": "Remote Access Solutions for Sites & Networks",
     "seoTitle": "Remote Access Solutions for Sites & Networks",
@@ -959,7 +959,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
+    "updatedAt": "2026-12-08T07:21:11.883Z",
     "updatedBy": "derek"
   },
   {
