@@ -499,7 +499,7 @@
   },
   {
     "id": "pg-33",
-    "path": "/services/fibre-splicing",
+    "path": "/services/fibre-optics/fibre-splicing",
     "type": "service",
     "title": "Fibre Splicing Services: Fusion & Mechanical",
     "seoTitle": "Fibre Splicing Services: Fusion & Mechanical",
@@ -510,8 +510,8 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:06.168Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T06:06:04.593Z",
+    "updatedBy": "joshua"
   },
   {
     "id": "pg-34",
