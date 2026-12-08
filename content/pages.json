@@ -995,7 +995,7 @@
   {
     "id": "pg-63",
     "path": "/residential-property",
-    "type": "page",
+    "type": "industry",
     "title": "Smart Building Technology for Homes & Developments",
     "seoTitle": "Smart Building Technology for Homes & Developments",
     "seoDescription": "Smart building technology for homes, duplexes and developments: home automation, networking, residential CCTV, gate automation and fire alarm systems.",
@@ -1005,7 +1005,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:04:36.352Z",
     "updatedBy": "derek"
   },
   {
