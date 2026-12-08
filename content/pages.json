@@ -803,7 +803,7 @@
   {
     "id": "pg-51",
     "path": "/national-telecommunications-program",
-    "type": "page",
+    "type": "projects",
     "title": "National Telco & NBN Subcontracting Program | Since 2011",
     "seoTitle": "National Telco & NBN Subcontracting Program | Since 2011",
     "seoDescription": "Wideband, NBN, small cell and 4G and 5G works for Telstra, NBN Co, Optus, TPG and Vodafone via Ventia, Downer, Ericsson, Kordia and more. 6,000+ sites.",
@@ -813,7 +813,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:02:10.707Z",
     "updatedBy": "derek"
   },
   {
