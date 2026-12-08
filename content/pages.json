@@ -1317,7 +1317,7 @@
   },
   {
     "id": "pg-84",
-    "path": "/services/telecommunications-rigging",
+    "path": "/services/mobile-wireless-telecom/telecommunications-rigging",
     "type": "service",
     "title": "Telecommunications Rigging & Tower Work",
     "seoTitle": "Telecommunications Rigging & Tower Work",
@@ -1328,7 +1328,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
+    "updatedAt": "2026-12-08T07:23:07.234Z",
     "updatedBy": "derek"
   },
   {
