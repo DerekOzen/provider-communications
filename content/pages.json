@@ -1155,7 +1155,7 @@
   {
     "id": "pg-73",
     "path": "/service-stream-nbn-bdod",
-    "type": "page",
+    "type": "projects",
     "title": "Service Stream NBN BDOD, ODM & Wideband Works",
     "seoTitle": "Service Stream NBN BDOD, ODM & Wideband Works",
     "seoDescription": "NBN Business Fibre on Demand, ODM and Telstra Wideband works delivered for Service Stream: business fibre extensions, ODF termination and fibre management.",
@@ -1165,7 +1165,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:00:02.222Z",
     "updatedBy": "derek"
   },
   {
