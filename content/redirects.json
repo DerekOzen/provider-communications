@@ -588,13 +588,6 @@
     "fromRaw": "/voice-data-cabling"
   },
   {
-    "from": "/about",
-    "to": "https://providercommunications.com/about",
-    "code": 301,
-    "at": "2026-12-08T00:38:01.137Z",
-    "fromRaw": "/about"
-  },
-  {
     "from": "/our-projects",
     "to": "https://providercommunications.com/projects",
     "code": 301,
