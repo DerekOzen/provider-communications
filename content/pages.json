@@ -563,7 +563,7 @@
   },
   {
     "id": "pg-37",
-    "path": "/services/gate-automation",
+    "path": "/services/home-automation/gate-automation",
     "type": "service",
     "title": "Gate Automation: Motors, Intercoms & Access",
     "seoTitle": "Gate Automation: Motors, Intercoms & Access",
@@ -574,8 +574,8 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:06.168Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T06:07:49.576Z",
+    "updatedBy": "joshua"
   },
   {
     "id": "pg-38",
