@@ -386,7 +386,7 @@
   },
   {
     "id": "pg-25",
-    "path": "/energy-transmission",
+    "path": "/sectors/energy-transmission",
     "type": "industry",
     "title": "Energy Infrastructure Communications for Transmission",
     "seoTitle": "Energy Infrastructure Communications for Transmission",
@@ -397,7 +397,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:03:24.172Z",
+    "updatedAt": "2026-12-08T00:05:15.205Z",
     "updatedBy": "derek"
   },
   {
@@ -658,7 +658,7 @@
   },
   {
     "id": "pg-42",
-    "path": "/industrial-logistics",
+    "path": "/sectors/industrial-logistics",
     "type": "industry",
     "title": "Industrial CCTV & Warehouse Security Systems",
     "seoTitle": "Industrial CCTV & Warehouse Security Systems",
@@ -669,7 +669,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:04:24.776Z",
+    "updatedAt": "2026-12-08T00:05:15.205Z",
     "updatedBy": "derek"
   },
   {
@@ -946,7 +946,7 @@
   },
   {
     "id": "pg-60",
-    "path": "/rail-transport",
+    "path": "/sectors/rail-transport",
     "type": "industry",
     "title": "Railway Telecommunications, Tunnel Fibre & Rail Radio",
     "seoTitle": "Railway Telecommunications, Tunnel Fibre & Rail Radio",
@@ -957,7 +957,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:04:12.552Z",
+    "updatedAt": "2026-12-08T00:05:15.205Z",
     "updatedBy": "derek"
   },
   {
@@ -978,7 +978,7 @@
   },
   {
     "id": "pg-62",
-    "path": "/renewables-bess",
+    "path": "/sectors/renewables-bess",
     "type": "industry",
     "title": "Renewable Energy Infrastructure, Solar, Wind & BESS",
     "seoTitle": "Renewable Energy Infrastructure, Solar, Wind & BESS",
@@ -989,12 +989,12 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:03:33.787Z",
+    "updatedAt": "2026-12-08T00:05:15.205Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-63",
-    "path": "/residential-property",
+    "path": "/sectors/residential-property",
     "type": "industry",
     "title": "Smart Building Technology for Homes & Developments",
     "seoTitle": "Smart Building Technology for Homes & Developments",
@@ -1005,7 +1005,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:04:36.352Z",
+    "updatedAt": "2026-12-08T00:05:15.205Z",
     "updatedBy": "derek"
   },
   {
@@ -1266,7 +1266,7 @@
   },
   {
     "id": "pg-80",
-    "path": "/telecommunications-carriers",
+    "path": "/sectors/telecommunications-carriers",
     "type": "industry",
     "title": "Telecommunications Contractor for Carriers & NBN Works",
     "seoTitle": "Telecommunications Contractor for Carriers & NBN Works",
@@ -1277,7 +1277,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:03:57.179Z",
+    "updatedAt": "2026-12-08T00:05:15.205Z",
     "updatedBy": "derek"
   },
   {
@@ -1522,7 +1522,7 @@
   },
   {
     "id": "pg-96",
-    "path": "/water-utilities",
+    "path": "/sectors/water-utilities",
     "type": "industry",
     "title": "Water Utility Communications, SCADA Fibre & Security",
     "seoTitle": "Water Utility Communications, SCADA Fibre & Security",
@@ -1533,7 +1533,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:41.342Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:03:45.915Z",
+    "updatedAt": "2026-12-08T00:05:15.205Z",
     "updatedBy": "derek"
   }
 ]
