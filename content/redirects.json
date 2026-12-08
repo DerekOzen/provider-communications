@@ -15,9 +15,9 @@
   },
   {
     "from": "/fibre-optics",
-    "to": "/services/fibre-optics",
+    "to": "https://providercommunications.com/services/fibre-optics",
     "code": 301,
-    "at": "2026-12-08T00:33:27.683Z",
+    "at": "2026-12-08T00:38:01.137Z",
     "fromRaw": "/fibre-optics"
   },
   {
@@ -29,16 +29,16 @@
   },
   {
     "from": "/home-automation",
-    "to": "/services/home-automation",
+    "to": "https://providercommunications.com/services/home-automation",
     "code": 301,
-    "at": "2026-12-08T00:33:27.683Z",
+    "at": "2026-12-08T00:38:01.137Z",
     "fromRaw": "/home-automation"
   },
   {
     "from": "/mobile-wireless-telecom",
-    "to": "/services/mobile-wireless-telecom",
+    "to": "https://providercommunications.com/services/mobile-wireless-telecom",
     "code": 301,
-    "at": "2026-12-08T00:33:27.683Z",
+    "at": "2026-12-08T00:38:01.137Z",
     "fromRaw": "/mobile-wireless-telecom"
   },
   {
@@ -239,9 +239,9 @@
   },
   {
     "from": "/certifications",
-    "to": "/about/certifications",
+    "to": "https://providercommunications.com/about/certifications",
     "code": 301,
-    "at": "2026-12-08T00:22:34.607Z",
+    "at": "2026-12-08T00:38:01.137Z",
     "fromRaw": "/certifications"
   },
   {
@@ -586,5 +586,131 @@
     "code": 301,
     "at": "2026-12-08T00:37:13.110Z",
     "fromRaw": "/voice-data-cabling"
+  },
+  {
+    "from": "/",
+    "to": "https://providercommunications.com",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/"
+  },
+  {
+    "from": "/about",
+    "to": "https://providercommunications.com/about",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/about"
+  },
+  {
+    "from": "/our-projects",
+    "to": "https://providercommunications.com/projects",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/our-projects"
+  },
+  {
+    "from": "/contact-us",
+    "to": "https://providercommunications.com/contact",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/contact-us"
+  },
+  {
+    "from": "/project-and-design-management",
+    "to": "https://providercommunications.com/services/engineering-project-design-management",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/project-and-design-management"
+  },
+  {
+    "from": "/nbn",
+    "to": "https://providercommunications.com/services/fibre-optics/nbn-installation-civil-works",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/nbn"
+  },
+  {
+    "from": "/networking",
+    "to": "https://providercommunications.com/services/networking-transmission",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/networking"
+  },
+  {
+    "from": "/security-cctv",
+    "to": "https://providercommunications.com/services/cctv-access-control",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/security-cctv"
+  },
+  {
+    "from": "/dry-fire-alarm-system",
+    "to": "https://providercommunications.com/services/fire-alarm-systems",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/dry-fire-alarm-system"
+  },
+  {
+    "from": "/portfolio/ugl",
+    "to": "https://providercommunications.com/projects/ugl-multi-sector-program",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/portfolio/ugl"
+  },
+  {
+    "from": "/portfolio/visionstream",
+    "to": "https://providercommunications.com/projects/ventia-visionstream-telstra-optus-nbn",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/portfolio/visionstream"
+  },
+  {
+    "from": "/portfolio/kordia",
+    "to": "https://providercommunications.com/projects/kordia-5g-network-upgrades",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/portfolio/kordia"
+  },
+  {
+    "from": "/portfolio/downer",
+    "to": "https://providercommunications.com/projects/downer-telstra-wideband",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/portfolio/downer"
+  },
+  {
+    "from": "/portfolio/tech2",
+    "to": "https://providercommunications.com/projects/tech2-tpg-optical-fibre",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/portfolio/tech2"
+  },
+  {
+    "from": "/portfolio/cyient",
+    "to": "https://providercommunications.com/projects/cyient-telstra-small-cell",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/portfolio/cyient"
+  },
+  {
+    "from": "/portfolio/service-stream",
+    "to": "https://providercommunications.com/projects/service-stream-nbn-bdod",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/portfolio/service-stream"
+  },
+  {
+    "from": "/portfolio/ericsson",
+    "to": "https://providercommunications.com/projects/ericsson-4g-5g-network-upgrades",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/portfolio/ericsson"
+  },
+  {
+    "from": "/* (any other path)",
+    "to": "https://providercommunications.com/ (same path if it exists, else home)",
+    "code": 301,
+    "at": "2026-12-08T00:38:01.137Z",
+    "fromRaw": "/* (any other path)"
   }
 ]
