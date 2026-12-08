@@ -115,7 +115,7 @@
   {
     "id": "pg-8",
     "path": "/australia",
-    "type": "page",
+    "type": "location",
     "title": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
     "seoTitle": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
     "seoDescription": "Provider Communications Pty Ltd, Sydney head office: energy and utility communications, fibre, 5G, networks, security, automation and BMS across Australia.",
@@ -125,7 +125,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:23:18.505Z",
     "updatedBy": "derek"
   },
   {
@@ -597,7 +597,7 @@
   {
     "id": "pg-38",
     "path": "/global-presence",
-    "type": "page",
+    "type": "location",
     "title": "Global Presence: Australia, Saudi Arabia & UAE",
     "seoTitle": "Global Presence: Australia, Saudi Arabia & UAE",
     "seoDescription": "Provider Communications operates in Australia, the United Arab Emirates and Saudi Arabia, with a Sydney head office and one standard in every country.",
@@ -607,7 +607,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:06.168Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:23:18.505Z",
     "updatedBy": "derek"
   },
   {
@@ -1062,7 +1062,7 @@
   {
     "id": "pg-67",
     "path": "/saudi-arabia",
-    "type": "page",
+    "type": "location",
     "title": "Telecoms, Security & Building Technology in Saudi Arabia",
     "seoTitle": "Telecoms, Security & Building Technology in Saudi Arabia",
     "seoDescription": "Fibre and infrastructure communications, ELV, CCTV and access control, smart apartments and offices, automation and BMS in Saudi Arabia.",
@@ -1072,7 +1072,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:23:18.505Z",
     "updatedBy": "derek"
   },
   {
