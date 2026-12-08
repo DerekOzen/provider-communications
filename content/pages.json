@@ -735,8 +735,9 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:28:26.178Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T00:28:37.607Z",
+    "updatedBy": "derek",
+    "category": "About"
   },
   {
     "id": "pg-47",
