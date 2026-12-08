@@ -339,7 +339,7 @@
   },
   {
     "id": "pg-23",
-    "path": "/services/design-management",
+    "path": "/services/engineering-project-design-management/design-management",
     "type": "service",
     "title": "Design Management for Telecom & Security Projects",
     "seoTitle": "Design Management for Telecom & Security Projects",
@@ -350,8 +350,8 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T06:01:03.385Z",
+    "updatedBy": "joshua"
   },
   {
     "id": "pg-24",
