@@ -979,7 +979,7 @@
   {
     "id": "pg-62",
     "path": "/renewables-bess",
-    "type": "page",
+    "type": "industry",
     "title": "Renewable Energy Infrastructure, Solar, Wind & BESS",
     "seoTitle": "Renewable Energy Infrastructure, Solar, Wind & BESS",
     "seoDescription": "Communications and security for renewable energy infrastructure: BESS, solar farm and wind farm grid connections, OPGW, SCADA fibre, CCTV and ANPR.",
@@ -989,7 +989,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:03:33.787Z",
     "updatedBy": "derek"
   },
   {
