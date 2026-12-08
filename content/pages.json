@@ -659,7 +659,7 @@
   {
     "id": "pg-42",
     "path": "/industrial-logistics",
-    "type": "page",
+    "type": "industry",
     "title": "Industrial CCTV & Warehouse Security Systems",
     "seoTitle": "Industrial CCTV & Warehouse Security Systems",
     "seoDescription": "Industrial CCTV, warehouse security, access control and network infrastructure for logistics, manufacturing and data centre facilities.",
@@ -669,7 +669,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:04:24.776Z",
     "updatedBy": "derek"
   },
   {
