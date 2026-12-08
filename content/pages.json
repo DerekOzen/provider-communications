@@ -1301,7 +1301,7 @@
   },
   {
     "id": "pg-83",
-    "path": "/services/telecommunications-project-management",
+    "path": "/services/engineering-project-design-management/telecommunications-project-management",
     "type": "service",
     "title": "Telecommunications Project Management Services",
     "seoTitle": "Telecommunications Project Management Services",
@@ -1312,7 +1312,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
+    "updatedAt": "2026-12-08T07:22:56.449Z",
     "updatedBy": "derek"
   },
   {
