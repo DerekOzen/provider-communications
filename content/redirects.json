@@ -52,7 +52,7 @@
     "from": "/solar-cctv-site-security",
     "to": "/services/solar-cctv-site-security",
     "code": 301,
-    "at": "2026-12-02T09:35:23.366Z",
+    "at": "2026-12-08T00:37:13.110Z",
     "fromRaw": "/solar-cctv-site-security"
   },
   {
@@ -355,5 +355,236 @@
     "code": 301,
     "at": "2026-12-08T00:33:27.683Z",
     "fromRaw": "/critical-infrastructure-communications"
+  },
+  {
+    "from": "/4g-5g-installation-commissioning",
+    "to": "/services/4g-5g-installation-commissioning",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/4g-5g-installation-commissioning"
+  },
+  {
+    "from": "/access-control-systems",
+    "to": "/services/access-control-systems",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/access-control-systems"
+  },
+  {
+    "from": "/asbestos-pit-remediation",
+    "to": "/services/asbestos-pit-remediation",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/asbestos-pit-remediation"
+  },
+  {
+    "from": "/call-testing-integration",
+    "to": "/services/call-testing-integration",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/call-testing-integration"
+  },
+  {
+    "from": "/cisco-router-switch-commissioning",
+    "to": "/services/cisco-router-switch-commissioning",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/cisco-router-switch-commissioning"
+  },
+  {
+    "from": "/clipsal-c-bus",
+    "to": "/services/clipsal-c-bus",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/clipsal-c-bus"
+  },
+  {
+    "from": "/copper-certification-testing",
+    "to": "/services/copper-certification-testing",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/copper-certification-testing"
+  },
+  {
+    "from": "/design-management",
+    "to": "/services/design-management",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/design-management"
+  },
+  {
+    "from": "/ethernet-bert-testing",
+    "to": "/services/ethernet-bert-testing",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/ethernet-bert-testing"
+  },
+  {
+    "from": "/fibre-design-hauling",
+    "to": "/services/fibre-design-hauling",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/fibre-design-hauling"
+  },
+  {
+    "from": "/fibre-fault-finding-repairs",
+    "to": "/services/fibre-fault-finding-repairs",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/fibre-fault-finding-repairs"
+  },
+  {
+    "from": "/fibre-optic-testing",
+    "to": "/services/fibre-optic-testing",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/fibre-optic-testing"
+  },
+  {
+    "from": "/fibre-splicing",
+    "to": "/services/fibre-splicing",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/fibre-splicing"
+  },
+  {
+    "from": "/fire-alarm-commissioning",
+    "to": "/services/fire-alarm-commissioning",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/fire-alarm-commissioning"
+  },
+  {
+    "from": "/fire-alarm-design-supply",
+    "to": "/services/fire-alarm-design-supply",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/fire-alarm-design-supply"
+  },
+  {
+    "from": "/gate-automation",
+    "to": "/services/gate-automation",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/gate-automation"
+  },
+  {
+    "from": "/lan-wan-networking",
+    "to": "/services/lan-wan-networking",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/lan-wan-networking"
+  },
+  {
+    "from": "/microwave-radio-installation",
+    "to": "/services/microwave-radio-installation",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/microwave-radio-installation"
+  },
+  {
+    "from": "/mtx-builds",
+    "to": "/services/mtx-builds",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/mtx-builds"
+  },
+  {
+    "from": "/nbn-installation-civil-works",
+    "to": "/services/nbn-installation-civil-works",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/nbn-installation-civil-works"
+  },
+  {
+    "from": "/pdh-sdh-transmission",
+    "to": "/services/pdh-sdh-transmission",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/pdh-sdh-transmission"
+  },
+  {
+    "from": "/pit-and-pipe-installation",
+    "to": "/services/pit-and-pipe-installation",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/pit-and-pipe-installation"
+  },
+  {
+    "from": "/remote-access-solutions",
+    "to": "/services/remote-access-solutions",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/remote-access-solutions"
+  },
+  {
+    "from": "/rf-sweep-pim-testing",
+    "to": "/services/rf-sweep-pim-testing",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/rf-sweep-pim-testing"
+  },
+  {
+    "from": "/security-installation-commissioning",
+    "to": "/services/security-installation-commissioning",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/security-installation-commissioning"
+  },
+  {
+    "from": "/security-system-design",
+    "to": "/services/security-system-design",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/security-system-design"
+  },
+  {
+    "from": "/small-cell-installation",
+    "to": "/services/small-cell-installation",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/small-cell-installation"
+  },
+  {
+    "from": "/telecommunications-civil-works",
+    "to": "/services/telecommunications-civil-works",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/telecommunications-civil-works"
+  },
+  {
+    "from": "/telecommunications-electrical-installations",
+    "to": "/services/telecommunications-electrical-installations",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/telecommunications-electrical-installations"
+  },
+  {
+    "from": "/telecommunications-project-management",
+    "to": "/services/telecommunications-project-management",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/telecommunications-project-management"
+  },
+  {
+    "from": "/telecommunications-rigging",
+    "to": "/services/telecommunications-rigging",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/telecommunications-rigging"
+  },
+  {
+    "from": "/telstra-wideband-fibre",
+    "to": "/services/telstra-wideband-fibre",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/telstra-wideband-fibre"
+  },
+  {
+    "from": "/voice-data-cabling",
+    "to": "/services/voice-data-cabling",
+    "code": 301,
+    "at": "2026-12-08T00:37:13.110Z",
+    "fromRaw": "/voice-data-cabling"
   }
 ]
