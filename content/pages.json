@@ -531,7 +531,7 @@
   },
   {
     "id": "pg-35",
-    "path": "/services/fire-alarm-design-supply",
+    "path": "/services/fire-alarm-systems/fire-alarm-design-supply",
     "type": "service",
     "title": "Fire Alarm Design & Supply for Buildings",
     "seoTitle": "Fire Alarm Design & Supply for Buildings",
@@ -542,8 +542,8 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:06.168Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T06:06:46.302Z",
+    "updatedBy": "joshua"
   },
   {
     "id": "pg-36",
