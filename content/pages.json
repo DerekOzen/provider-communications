@@ -163,7 +163,7 @@
   {
     "id": "pg-11",
     "path": "/building-management-systems",
-    "type": "page",
+    "type": "service",
     "title": "Building Management Systems (BMS) Design & Integration",
     "seoTitle": "Building Management Systems (BMS) Design & Integration",
     "seoDescription": "Building management systems for offices, apartments, hotels and facilities: HVAC control, integration, dashboards, alarms and energy monitoring.",
@@ -173,7 +173,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:33:03.517Z",
     "updatedBy": "derek"
   },
   {
@@ -212,7 +212,7 @@
   {
     "id": "pg-14",
     "path": "/cctv-access-control",
-    "type": "page",
+    "type": "service",
     "title": "CCTV Installation & Electronic Security for Business",
     "seoTitle": "CCTV Installation & Electronic Security for Business",
     "seoDescription": "Enterprise CCTV installation, access control, intercoms and intrusion detection on IP networks, commissioned. NSW licensed, SIRA-certified in Dubai.",
@@ -222,7 +222,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:33:03.517Z",
     "updatedBy": "derek"
   },
   {
@@ -325,7 +325,7 @@
   {
     "id": "pg-21",
     "path": "/critical-infrastructure-communications",
-    "type": "page",
+    "type": "service",
     "title": "Substation Communications, OPGW & SCADA Networks",
     "seoTitle": "Substation Communications, OPGW & SCADA Networks",
     "seoDescription": "OPGW splicing, CDN and SSZ networks, multiplexing, SCADA and teleprotection links for substations, wind, solar and BESS sites. Designed, tested and handed over.",
@@ -335,7 +335,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:33:03.517Z",
     "updatedBy": "derek"
   },
   {
@@ -405,7 +405,7 @@
   {
     "id": "pg-26",
     "path": "/engineering-project-design-management",
-    "type": "page",
+    "type": "service",
     "title": "Telecommunications Engineering & Project Management",
     "seoTitle": "Telecommunications Engineering & Project Management",
     "seoDescription": "Telecommunications engineering and project management: site surveys, design coordination, test plans, FAT and SAT, as-builts, O&M manuals and training.",
@@ -415,7 +415,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:33:03.517Z",
     "updatedBy": "derek"
   },
   {
@@ -485,7 +485,7 @@
   {
     "id": "pg-31",
     "path": "/fibre-optics",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Optic Installation, Splicing & Testing Services",
     "seoTitle": "Fibre Optic Installation, Splicing & Testing Services",
     "seoDescription": "Fibre optic installation, fusion splicing, OTDR and insertion loss testing, NBN, Telstra Wideband and pit and pipe civils, with traceable test reports.",
@@ -495,7 +495,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:06.168Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:33:03.517Z",
     "updatedBy": "derek"
   },
   {
@@ -565,7 +565,7 @@
   {
     "id": "pg-36",
     "path": "/fire-alarm-systems",
-    "type": "page",
+    "type": "service",
     "title": "Fire Alarm Installation, Design & Commissioning",
     "seoTitle": "Fire Alarm Installation, Design & Commissioning",
     "seoDescription": "Dry fire alarm system design, supply, installation and commissioning for new builds, renovations and expansions, including Honeywell Notifier systems.",
@@ -575,7 +575,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:06.168Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:33:03.517Z",
     "updatedBy": "derek"
   },
   {
@@ -629,7 +629,7 @@
   {
     "id": "pg-40",
     "path": "/home-automation",
-    "type": "page",
+    "type": "service",
     "title": "Home & Building Automation | C-Bus & KNX Certified",
     "seoTitle": "Home & Building Automation | C-Bus & KNX Certified",
     "seoDescription": "Home and building automation for homes, apartments, offices and commercial buildings: lighting, blinds, climate and security, programmed and commissioned.",
@@ -639,7 +639,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:33:03.517Z",
     "updatedBy": "derek"
   },
   {
@@ -774,7 +774,7 @@
   {
     "id": "pg-49",
     "path": "/mobile-wireless-telecom",
-    "type": "page",
+    "type": "service",
     "title": "5G Installation, Wireless Upgrades & Mobile Network Builds",
     "seoTitle": "5G Installation, Wireless Upgrades & Mobile Network Builds",
     "seoDescription": "4G and 5G installation, integration and commissioning for Australian carriers: macro and small cells, rooftop and tower upgrades, microwave and RF testing.",
@@ -784,7 +784,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:33:03.517Z",
     "updatedBy": "derek"
   },
   {
@@ -838,7 +838,7 @@
   {
     "id": "pg-53",
     "path": "/networking-transmission",
-    "type": "page",
+    "type": "service",
     "title": "Structured Cabling, Networking & Transmission Systems",
     "seoTitle": "Structured Cabling, Networking & Transmission Systems",
     "seoDescription": "Structured copper and fibre, racks and certification, LAN and WAN, switching and routing, industrial networks and SDH and PDH transmission upgrades.",
@@ -848,7 +848,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:33:03.517Z",
     "updatedBy": "derek"
   },
   {
@@ -1143,7 +1143,7 @@
   {
     "id": "pg-72",
     "path": "/services",
-    "type": "page",
+    "type": "service",
     "title": "Our Services | Telecoms, Security & Building Technology",
     "seoTitle": "Our Services | Telecoms, Security & Building Technology",
     "seoDescription": "Critical infrastructure communications, fibre optics, 5G, networking, CCTV, solar CCTV, engineering, home and building automation, BMS and fire alarm services.",
@@ -1153,7 +1153,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:33:03.517Z",
     "updatedBy": "derek"
   },
   {
