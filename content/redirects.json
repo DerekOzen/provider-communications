@@ -271,5 +271,12 @@
     "code": 301,
     "at": "2026-12-08T00:26:25.660Z",
     "fromRaw": "/otdr-testing-explained"
+  },
+  {
+    "from": "/leadership",
+    "to": "/about/leadership",
+    "code": 301,
+    "at": "2026-12-08T00:28:27.670Z",
+    "fromRaw": "/leadership"
   }
 ]
