@@ -1491,7 +1491,7 @@
   {
     "id": "pg-94",
     "path": "/ventia-visionstream-telstra-optus-nbn",
-    "type": "page",
+    "type": "projects",
     "title": "Ventia (VisionStream) Telstra, Optus & NBN Works",
     "seoTitle": "Ventia (VisionStream) Telstra, Optus & NBN Works",
     "seoDescription": "Telstra and Optus 3G, 4G and 5G wireless, Telstra Wideband, Telstra small cell and NBN fibre works delivered for Ventia, formerly VisionStream.",
@@ -1501,7 +1501,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:41.342Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:00:33.724Z",
     "updatedBy": "derek"
   },
   {
