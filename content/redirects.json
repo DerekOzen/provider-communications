@@ -229,5 +229,26 @@
     "code": 301,
     "at": "2026-12-08T00:05:16.997Z",
     "fromRaw": "/water-utilities"
+  },
+  {
+    "from": "/capability-statement",
+    "to": "/about/capability-statement",
+    "code": 301,
+    "at": "2026-12-08T00:22:34.607Z",
+    "fromRaw": "/capability-statement"
+  },
+  {
+    "from": "/certifications",
+    "to": "/about/certifications",
+    "code": 301,
+    "at": "2026-12-08T00:22:34.607Z",
+    "fromRaw": "/certifications"
+  },
+  {
+    "from": "/safety-quality",
+    "to": "/about/safety-quality",
+    "code": 301,
+    "at": "2026-12-08T00:22:34.607Z",
+    "fromRaw": "/safety-quality"
   }
 ]
