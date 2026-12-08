@@ -250,5 +250,19 @@
     "code": 301,
     "at": "2026-12-08T00:22:34.607Z",
     "fromRaw": "/safety-quality"
+  },
+  {
+    "from": "/saudi-arabia-home-automation",
+    "to": "/global-presence/saudi-arabia-home-automation",
+    "code": 301,
+    "at": "2026-12-08T00:25:41.990Z",
+    "fromRaw": "/saudi-arabia-home-automation"
+  },
+  {
+    "from": "/uae-home-automation",
+    "to": "/global-presence/uae-home-automation",
+    "code": 301,
+    "at": "2026-12-08T00:25:41.990Z",
+    "fromRaw": "/uae-home-automation"
   }
 ]
