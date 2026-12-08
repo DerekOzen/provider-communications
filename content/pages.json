@@ -1,7 +1,7 @@
 [
   {
     "id": "pg-2",
-    "path": "/services/4g-5g-installation-commissioning",
+    "path": "/services/mobile-wireless-telecom/4g-5g-installation-commissioning",
     "type": "service",
     "title": "3G, 4G & 5G Site Installation & Commissioning",
     "seoTitle": "3G, 4G & 5G Site Installation & Commissioning",
@@ -12,8 +12,8 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T05:26:34.512Z",
+    "updatedBy": "joshua"
   },
   {
     "id": "pg-3",
