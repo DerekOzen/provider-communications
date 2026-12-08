@@ -3,49 +3,49 @@
     "from": "/cctv-access-control",
     "to": "/services/cctv-access-control",
     "code": 301,
-    "at": "2026-12-02T09:35:23.366Z",
+    "at": "2026-12-08T00:33:27.683Z",
     "fromRaw": "/cctv-access-control"
   },
   {
     "from": "/engineering-project-design-management",
     "to": "/services/engineering-project-design-management",
     "code": 301,
-    "at": "2026-12-02T19:53:42.116Z",
+    "at": "2026-12-08T00:33:27.683Z",
     "fromRaw": "/engineering-project-design-management"
   },
   {
     "from": "/fibre-optics",
     "to": "/services/fibre-optics",
     "code": 301,
-    "at": "2026-12-02T09:35:23.366Z",
+    "at": "2026-12-08T00:33:27.683Z",
     "fromRaw": "/fibre-optics"
   },
   {
     "from": "/fire-alarm-systems",
     "to": "/services/fire-alarm-systems",
     "code": 301,
-    "at": "2026-12-02T09:35:23.366Z",
+    "at": "2026-12-08T00:33:27.683Z",
     "fromRaw": "/fire-alarm-systems"
   },
   {
     "from": "/home-automation",
     "to": "/services/home-automation",
     "code": 301,
-    "at": "2026-12-02T09:35:23.366Z",
+    "at": "2026-12-08T00:33:27.683Z",
     "fromRaw": "/home-automation"
   },
   {
     "from": "/mobile-wireless-telecom",
     "to": "/services/mobile-wireless-telecom",
     "code": 301,
-    "at": "2026-12-02T09:35:23.366Z",
+    "at": "2026-12-08T00:33:27.683Z",
     "fromRaw": "/mobile-wireless-telecom"
   },
   {
     "from": "/networking-transmission",
     "to": "/services/networking-transmission",
     "code": 301,
-    "at": "2026-12-02T09:35:23.366Z",
+    "at": "2026-12-08T00:33:27.683Z",
     "fromRaw": "/networking-transmission"
   },
   {
@@ -341,5 +341,19 @@
     "code": 301,
     "at": "2026-12-08T00:30:19.702Z",
     "fromRaw": "/ventia-visionstream-telstra-optus-nbn"
+  },
+  {
+    "from": "/building-management-systems",
+    "to": "/services/building-management-systems",
+    "code": 301,
+    "at": "2026-12-08T00:33:27.683Z",
+    "fromRaw": "/building-management-systems"
+  },
+  {
+    "from": "/critical-infrastructure-communications",
+    "to": "/services/critical-infrastructure-communications",
+    "code": 301,
+    "at": "2026-12-08T00:33:27.683Z",
+    "fromRaw": "/critical-infrastructure-communications"
   }
 ]
