@@ -387,7 +387,7 @@
   {
     "id": "pg-25",
     "path": "/energy-transmission",
-    "type": "page",
+    "type": "industry",
     "title": "Energy Infrastructure Communications for Transmission",
     "seoTitle": "Energy Infrastructure Communications for Transmission",
     "seoDescription": "Communications for energy infrastructure: OPGW, substation networks, SCADA, teleprotection and security on transmission lines for Transgrid and UGL.",
@@ -397,7 +397,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:03:24.172Z",
     "updatedBy": "derek"
   },
   {
