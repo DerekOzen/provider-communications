@@ -947,7 +947,7 @@
   {
     "id": "pg-60",
     "path": "/rail-transport",
-    "type": "page",
+    "type": "industry",
     "title": "Railway Telecommunications, Tunnel Fibre & Rail Radio",
     "seoTitle": "Railway Telecommunications, Tunnel Fibre & Rail Radio",
     "seoDescription": "Railway telecommunications for metro, heavy rail and mining rail: tunnel fibre, station CCTV fibre, DTRS, GSM-R and TETRA radio sites, delivered through UGL.",
@@ -957,7 +957,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:04:12.552Z",
     "updatedBy": "derek"
   },
   {
