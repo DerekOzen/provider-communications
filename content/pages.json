@@ -161,7 +161,7 @@
   },
   {
     "id": "pg-12",
-    "path": "/services/call-testing-integration",
+    "path": "/services/mobile-wireless-telecom/call-testing-integration",
     "type": "service",
     "title": "Call Testing & Integration: Ericsson RBS and SIU",
     "seoTitle": "Call Testing & Integration: Ericsson RBS and SIU",
@@ -172,8 +172,8 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T05:59:18.086Z",
+    "updatedBy": "joshua"
   },
   {
     "id": "pg-13",
