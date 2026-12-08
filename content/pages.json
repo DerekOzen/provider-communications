@@ -1427,7 +1427,7 @@
   {
     "id": "pg-90",
     "path": "/ugl-multi-sector-program",
-    "type": "page",
+    "type": "projects",
     "title": "UGL Communications Program | Rail, Energy & Water",
     "seoTitle": "UGL Communications Program | Rail, Energy & Water",
     "seoDescription": "Turnkey OPGW, fibre, multiplexing and radio packages for UGL across energy, rail, water and mining: 80+ major sites, 250+ radio sites and zero LTIs.",
@@ -1437,7 +1437,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:41.342Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:01:46.443Z",
     "updatedBy": "derek"
   },
   {
