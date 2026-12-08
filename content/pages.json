@@ -435,7 +435,7 @@
   },
   {
     "id": "pg-29",
-    "path": "/services/fibre-design-hauling",
+    "path": "/services/fibre-optics/fibre-design-hauling",
     "type": "service",
     "title": "Fibre Network Design & Cable Hauling Services",
     "seoTitle": "Fibre Network Design & Cable Hauling Services",
@@ -446,8 +446,8 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:06.168Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T06:03:27.059Z",
+    "updatedBy": "joshua"
   },
   {
     "id": "pg-30",
