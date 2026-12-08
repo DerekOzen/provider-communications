@@ -868,7 +868,7 @@
   },
   {
     "id": "pg-56",
-    "path": "/services/pit-and-pipe-installation",
+    "path": "/services/fibre-optics/pit-and-pipe-installation",
     "type": "service",
     "title": "Pit and Pipe Installation for Telecommunications",
     "seoTitle": "Pit and Pipe Installation for Telecommunications",
@@ -879,7 +879,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
+    "updatedAt": "2026-12-08T07:20:23.833Z",
     "updatedBy": "derek"
   },
   {
