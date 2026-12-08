@@ -264,5 +264,12 @@
     "code": 301,
     "at": "2026-12-08T00:25:41.990Z",
     "fromRaw": "/uae-home-automation"
+  },
+  {
+    "from": "/otdr-testing-explained",
+    "to": "/resources/otdr-testing-explained",
+    "code": 301,
+    "at": "2026-12-08T00:26:25.660Z",
+    "fromRaw": "/otdr-testing-explained"
   }
 ]
