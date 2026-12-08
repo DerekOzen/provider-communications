@@ -231,13 +231,6 @@
     "fromRaw": "/water-utilities"
   },
   {
-    "from": "/capability-statement",
-    "to": "/about/capability-statement",
-    "code": 301,
-    "at": "2026-12-08T00:22:34.607Z",
-    "fromRaw": "/capability-statement"
-  },
-  {
     "from": "/certifications",
     "to": "https://providercommunications.com/about/certifications",
     "code": 301,
