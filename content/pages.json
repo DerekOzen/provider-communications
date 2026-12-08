@@ -1395,7 +1395,7 @@
   {
     "id": "pg-88",
     "path": "/transgrid-communications-program",
-    "type": "page",
+    "type": "projects",
     "title": "Transgrid Communications Infrastructure Program | 30+ Sites",
     "seoTitle": "Transgrid Communications Infrastructure Program | 30+ Sites",
     "seoDescription": "OPGW, splicing, multiplexing, CDN and SSZ networks delivered on Transgrid substations through UGL, Zinfra and Elecnor, with test reports and handover.",
@@ -1405,7 +1405,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:01:33.511Z",
     "updatedBy": "derek"
   },
   {
