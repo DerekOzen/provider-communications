@@ -724,7 +724,7 @@
   },
   {
     "id": "pg-47",
-    "path": "/services/microwave-radio-installation",
+    "path": "/services/mobile-wireless-telecom/microwave-radio-installation",
     "type": "service",
     "title": "Microwave & Radio Equipment Installation",
     "seoTitle": "Microwave & Radio Equipment Installation",
@@ -735,8 +735,8 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T06:08:49.173Z",
+    "updatedBy": "joshua"
   },
   {
     "id": "pg-48",
