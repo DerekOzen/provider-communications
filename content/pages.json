@@ -194,7 +194,7 @@
   },
   {
     "id": "pg-13",
-    "path": "/capability-statement",
+    "path": "/about/capability-statement",
     "type": "page",
     "title": "Capability Statement (PDF) | Provider Communications",
     "seoTitle": "Capability Statement (PDF) | Provider Communications",
@@ -205,7 +205,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:22:03.778Z",
+    "updatedAt": "2026-12-08T00:22:32.539Z",
     "updatedBy": "derek",
     "category": "About"
   },
@@ -227,7 +227,7 @@
   },
   {
     "id": "pg-15",
-    "path": "/certifications",
+    "path": "/about/certifications",
     "type": "page",
     "title": "ADC Krone, Cisco & Security Licence Certifications",
     "seoTitle": "ADC Krone, Cisco & Security Licence Certifications",
@@ -238,7 +238,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:22:03.778Z",
+    "updatedAt": "2026-12-08T00:22:32.539Z",
     "updatedBy": "derek",
     "category": "About"
   },
@@ -1044,7 +1044,7 @@
   },
   {
     "id": "pg-66",
-    "path": "/safety-quality",
+    "path": "/about/safety-quality",
     "type": "page",
     "title": "Safety & Quality: Zero LTIs, Verified Workmanship",
     "seoTitle": "Safety & Quality: Zero LTIs, Verified Workmanship",
@@ -1055,7 +1055,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:22:03.778Z",
+    "updatedAt": "2026-12-08T00:22:32.539Z",
     "updatedBy": "derek",
     "category": "About"
   },
