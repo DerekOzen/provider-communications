@@ -177,7 +177,7 @@
   },
   {
     "id": "pg-13",
-    "path": "/about/capability-statement",
+    "path": "/capability-statement",
     "type": "page",
     "title": "Capability Statement (PDF) | Provider Communications",
     "seoTitle": "Capability Statement (PDF) | Provider Communications",
@@ -188,7 +188,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
+    "updatedAt": "2026-12-08T07:24:01.734Z",
     "updatedBy": "derek",
     "category": "About"
   },
