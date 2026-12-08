@@ -1078,7 +1078,7 @@
   {
     "id": "pg-68",
     "path": "/saudi-arabia-home-automation",
-    "type": "page",
+    "type": "location",
     "title": "Home & Building Automation in Saudi Arabia",
     "seoTitle": "Home & Building Automation in Saudi Arabia",
     "seoDescription": "Home and building automation in Saudi Arabia for villas, smart apartments and offices: lighting, shading, climate control and security integration.",
@@ -1088,7 +1088,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:25:19.635Z",
     "updatedBy": "derek"
   },
   {
@@ -1414,7 +1414,7 @@
   {
     "id": "pg-89",
     "path": "/uae-home-automation",
-    "type": "page",
+    "type": "location",
     "title": "Home & Building Automation in the UAE | Villas & Offices",
     "seoTitle": "Home & Building Automation in the UAE | Villas & Offices",
     "seoDescription": "Home and building automation in the UAE for villas, apartment developments and office fit-outs: C-Bus and KNX lighting, shading, climate and security.",
@@ -1424,7 +1424,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:35.836Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:25:19.635Z",
     "updatedBy": "derek"
   },
   {
