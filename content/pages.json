@@ -1013,7 +1013,7 @@
   {
     "id": "pg-64",
     "path": "/resources",
-    "type": "page",
+    "type": "post",
     "title": "Telecommunications Guides & Resources",
     "seoTitle": "Telecommunications Guides & Resources",
     "seoDescription": "Technical guides from Provider Communications on OTDR testing, fibre, substation communications and site security, written by the engineers who do the work.",
@@ -1023,7 +1023,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:54:05.292Z",
+    "updatedAt": "2026-12-08T00:26:54.294Z",
     "updatedBy": "derek"
   },
   {
