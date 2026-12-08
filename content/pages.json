@@ -1,22 +1,5 @@
 [
   {
-    "id": "pg-1",
-    "path": "/",
-    "type": "page",
-    "title": "Home",
-    "seoTitle": "Provider Communications | Telecoms, Security & Building Tech",
-    "seoDescription": "Fibre, wireless, electronic security, automation and BMS, designed to handover. Head office in Sydney, operating in Australia, the UAE and Saudi Arabia.",
-    "layout": "mockup",
-    "headerPartId": "header-1",
-    "footerPartId": "footer-1",
-    "status": "deleted",
-    "updatedAt": "2026-12-08T04:43:09.595Z",
-    "updatedBy": "derek",
-    "createdAt": "2026-12-07T19:30:59.776Z",
-    "createdBy": "derek",
-    "isHome": false
-  },
-  {
     "id": "pg-2",
     "path": "/services/4g-5g-installation-commissioning",
     "type": "service",
@@ -1539,23 +1522,6 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-08T04:45:10.738Z",
     "updatedBy": "derek"
-  },
-  {
-    "id": "pg-97",
-    "path": "/home-2",
-    "type": "page",
-    "title": "Home 2",
-    "seoTitle": "Provider Communications | Telecoms, Security & Building Tech",
-    "seoDescription": "Fibre, wireless, electronic security, automation and BMS, designed to handover. Head office in Sydney, operating in Australia, the UAE and Saudi Arabia.",
-    "layout": "mockup",
-    "headerPartId": "header-2",
-    "footerPartId": "footer-2",
-    "status": "deleted",
-    "updatedAt": "2026-12-08T04:44:15.727Z",
-    "updatedBy": "derek",
-    "createdAt": "2026-12-08T04:42:34.693Z",
-    "createdBy": "derek",
-    "isHome": false
   },
   {
     "id": "pg-98",
