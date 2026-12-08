@@ -291,7 +291,7 @@
   },
   {
     "id": "pg-20",
-    "path": "/services/copper-certification-testing",
+    "path": "/services/mobile-wireless-telecom/copper-certification-testing",
     "type": "service",
     "title": "Copper Cable Certification Testing with Fluke",
     "seoTitle": "Copper Cable Certification Testing with Fluke",
@@ -302,8 +302,8 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:45:10.738Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T06:00:33.895Z",
+    "updatedBy": "joshua"
   },
   {
     "id": "pg-21",
