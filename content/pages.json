@@ -162,7 +162,7 @@
   },
   {
     "id": "pg-11",
-    "path": "/building-management-systems",
+    "path": "/services/building-management-systems",
     "type": "service",
     "title": "Building Management Systems (BMS) Design & Integration",
     "seoTitle": "Building Management Systems (BMS) Design & Integration",
@@ -173,7 +173,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:33:03.517Z",
+    "updatedAt": "2026-12-08T00:33:25.739Z",
     "updatedBy": "derek"
   },
   {
@@ -211,7 +211,7 @@
   },
   {
     "id": "pg-14",
-    "path": "/cctv-access-control",
+    "path": "/services/cctv-access-control",
     "type": "service",
     "title": "CCTV Installation & Electronic Security for Business",
     "seoTitle": "CCTV Installation & Electronic Security for Business",
@@ -222,7 +222,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:33:03.517Z",
+    "updatedAt": "2026-12-08T00:33:25.739Z",
     "updatedBy": "derek"
   },
   {
@@ -324,7 +324,7 @@
   },
   {
     "id": "pg-21",
-    "path": "/critical-infrastructure-communications",
+    "path": "/services/critical-infrastructure-communications",
     "type": "service",
     "title": "Substation Communications, OPGW & SCADA Networks",
     "seoTitle": "Substation Communications, OPGW & SCADA Networks",
@@ -335,7 +335,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:33:03.517Z",
+    "updatedAt": "2026-12-08T00:33:25.739Z",
     "updatedBy": "derek"
   },
   {
@@ -404,7 +404,7 @@
   },
   {
     "id": "pg-26",
-    "path": "/engineering-project-design-management",
+    "path": "/services/engineering-project-design-management",
     "type": "service",
     "title": "Telecommunications Engineering & Project Management",
     "seoTitle": "Telecommunications Engineering & Project Management",
@@ -415,7 +415,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:00.922Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:33:03.517Z",
+    "updatedAt": "2026-12-08T00:33:25.739Z",
     "updatedBy": "derek"
   },
   {
@@ -484,7 +484,7 @@
   },
   {
     "id": "pg-31",
-    "path": "/fibre-optics",
+    "path": "/services/fibre-optics",
     "type": "service",
     "title": "Fibre Optic Installation, Splicing & Testing Services",
     "seoTitle": "Fibre Optic Installation, Splicing & Testing Services",
@@ -495,7 +495,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:06.168Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:33:03.517Z",
+    "updatedAt": "2026-12-08T00:33:25.739Z",
     "updatedBy": "derek"
   },
   {
@@ -564,7 +564,7 @@
   },
   {
     "id": "pg-36",
-    "path": "/fire-alarm-systems",
+    "path": "/services/fire-alarm-systems",
     "type": "service",
     "title": "Fire Alarm Installation, Design & Commissioning",
     "seoTitle": "Fire Alarm Installation, Design & Commissioning",
@@ -575,7 +575,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:06.168Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:33:03.517Z",
+    "updatedAt": "2026-12-08T00:33:25.739Z",
     "updatedBy": "derek"
   },
   {
@@ -628,7 +628,7 @@
   },
   {
     "id": "pg-40",
-    "path": "/home-automation",
+    "path": "/services/home-automation",
     "type": "service",
     "title": "Home & Building Automation | C-Bus & KNX Certified",
     "seoTitle": "Home & Building Automation | C-Bus & KNX Certified",
@@ -639,7 +639,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:33:03.517Z",
+    "updatedAt": "2026-12-08T00:33:25.739Z",
     "updatedBy": "derek"
   },
   {
@@ -773,7 +773,7 @@
   },
   {
     "id": "pg-49",
-    "path": "/mobile-wireless-telecom",
+    "path": "/services/mobile-wireless-telecom",
     "type": "service",
     "title": "5G Installation, Wireless Upgrades & Mobile Network Builds",
     "seoTitle": "5G Installation, Wireless Upgrades & Mobile Network Builds",
@@ -784,7 +784,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:33:03.517Z",
+    "updatedAt": "2026-12-08T00:33:25.739Z",
     "updatedBy": "derek"
   },
   {
@@ -837,7 +837,7 @@
   },
   {
     "id": "pg-53",
-    "path": "/networking-transmission",
+    "path": "/services/networking-transmission",
     "type": "service",
     "title": "Structured Cabling, Networking & Transmission Systems",
     "seoTitle": "Structured Cabling, Networking & Transmission Systems",
@@ -848,7 +848,7 @@
     "status": "published",
     "createdAt": "2026-12-07T19:32:30.541Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T00:33:03.517Z",
+    "updatedAt": "2026-12-08T00:33:25.739Z",
     "updatedBy": "derek"
   },
   {
