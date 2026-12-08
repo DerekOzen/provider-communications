@@ -8,7 +8,7 @@
     "fonts": [
       "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Michroma&display=swap"
     ],
-    "updatedAt": "2026-12-07T22:30:48.113Z",
+    "updatedAt": "2026-12-08T04:46:25.279Z",
     "settings": {
       "sticky": false,
       "autoHide": false,
@@ -34,7 +34,8 @@
       ],
       "accent": "#0f766e",
       "maxWidth": 1200
-    }
+    },
+    "deleted": true
   },
   {
     "id": "footer-1",
