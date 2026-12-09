@@ -1474,10 +1474,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T23:25:01.340Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:25:14.527Z",
+    "updatedAt": "2026-12-09T23:25:28.092Z",
     "updatedBy": "derek"
   },
   {
@@ -1490,10 +1490,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T23:25:01.340Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:25:14.527Z",
+    "updatedAt": "2026-12-09T23:25:28.092Z",
     "updatedBy": "derek"
   },
   {
@@ -1506,10 +1506,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T23:25:01.340Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:25:14.527Z",
+    "updatedAt": "2026-12-09T23:25:28.092Z",
     "updatedBy": "derek"
   },
   {
@@ -1522,10 +1522,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T23:25:01.340Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:25:14.527Z",
+    "updatedAt": "2026-12-09T23:25:28.092Z",
     "updatedBy": "derek"
   },
   {
@@ -1538,10 +1538,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T23:25:01.340Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:25:14.527Z",
+    "updatedAt": "2026-12-09T23:25:28.092Z",
     "updatedBy": "derek"
   },
   {
@@ -1554,10 +1554,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T23:25:01.340Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:25:14.527Z",
+    "updatedAt": "2026-12-09T23:25:28.092Z",
     "updatedBy": "derek"
   },
   {
@@ -1570,10 +1570,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T23:25:01.340Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:25:14.527Z",
+    "updatedAt": "2026-12-09T23:25:28.092Z",
     "updatedBy": "derek"
   }
 ]
