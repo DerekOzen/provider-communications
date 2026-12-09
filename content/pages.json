@@ -221,8 +221,9 @@
     "status": "published",
     "createdAt": "2026-12-09T22:47:23.596Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T22:47:41.882Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T23:29:05.816Z",
+    "updatedBy": "derek",
+    "noindex": true
   },
   {
     "id": "pg-15",
