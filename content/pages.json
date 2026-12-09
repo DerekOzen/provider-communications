@@ -431,5 +431,53 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-09T23:03:35.748Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-28",
+    "path": "/services/cctv-access-control/security-system-design",
+    "type": "service",
+    "title": "Access Control Systems: Cards, Readers & Intercoms",
+    "seoTitle": "Access Control Systems: Cards, Readers & Intercoms",
+    "seoDescription": "Access control systems for commercial, industrial and residential buildings: card and mobile credentials, readers, intercoms and CCTV links.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-4",
+    "status": "draft",
+    "createdAt": "2026-12-09T23:04:54.685Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-09T23:04:54.685Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-29",
+    "path": "/services/cctv-access-control/security-installation-commissioning",
+    "type": "service",
+    "title": "Security System Installation & Commissioning",
+    "seoTitle": "Security System Installation & Commissioning",
+    "seoDescription": "Security system installation and commissioning: CCTV, access control and intercoms installed, networked, integrated and tested to design.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-4",
+    "status": "draft",
+    "createdAt": "2026-12-09T23:04:54.685Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-09T23:04:54.685Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-30",
+    "path": "/services/cctv-access-control/access-control-systems",
+    "type": "service",
+    "title": "Security System Design & Supply for Commercial Sites",
+    "seoTitle": "Security System Design & Supply for Commercial Sites",
+    "seoDescription": "Security system design and supply for commercial and industrial sites: CCTV coverage plans, camera selection, access control layouts and equipment schedules.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-4",
+    "status": "draft",
+    "createdAt": "2026-12-09T23:04:54.685Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-09T23:04:54.685Z",
+    "updatedBy": "derek"
   }
 ]
