@@ -706,7 +706,7 @@
   },
   {
     "id": "pg-45",
-    "path": "/clipsal-c-bus",
+    "path": "/services/home-automation/clipsal-c-bus",
     "type": "service",
     "title": "Clipsal C-Bus Installation & Programming",
     "seoTitle": "Clipsal C-Bus Installation & Programming",
@@ -717,12 +717,12 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:15:41.076Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:15:41.076Z",
+    "updatedAt": "2026-12-09T23:16:03.494Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-46",
-    "path": "/gate-automation",
+    "path": "/services/home-automation/gate-automation",
     "type": "service",
     "title": "Gate Automation: Motors, Intercoms & Access",
     "seoTitle": "Gate Automation: Motors, Intercoms & Access",
@@ -733,7 +733,7 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:15:41.076Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:15:41.076Z",
+    "updatedAt": "2026-12-09T23:16:03.494Z",
     "updatedBy": "derek"
   }
 ]
