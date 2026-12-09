@@ -1533,12 +1533,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-08T04:43:59.260Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T04:44:29.579Z",
+    "updatedAt": "2026-12-09T04:51:41.734Z",
     "updatedBy": "derek",
-    "isHome": true
+    "isHome": false
   },
   {
     "id": "pg-97",
