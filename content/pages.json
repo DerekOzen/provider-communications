@@ -1,7 +1,7 @@
 [
   {
     "id": "pg-1",
-    "path": "/home",
+    "path": "/",
     "type": "page",
     "title": "Home",
     "seoTitle": "Provider Communications | Telecoms, Security & Building Tech",
@@ -9,10 +9,11 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
-    "updatedAt": "2026-12-09T21:56:13.172Z",
+    "status": "published",
+    "updatedAt": "2026-12-09T21:56:48.574Z",
     "updatedBy": "derek",
     "createdAt": "2026-12-09T21:56:13.172Z",
-    "createdBy": "derek"
+    "createdBy": "derek",
+    "isHome": true
   }
 ]
