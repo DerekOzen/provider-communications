@@ -514,7 +514,7 @@
   },
   {
     "id": "pg-33",
-    "path": "/asbestos-pit-remediation",
+    "path": "/services/fibre-optics/asbestos-pit-remediation",
     "type": "service",
     "title": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
     "seoTitle": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
@@ -525,12 +525,12 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:12:11.464Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:12:11.464Z",
+    "updatedAt": "2026-12-09T23:13:04.096Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-34",
-    "path": "/fibre-design-hauling",
+    "path": "/services/fibre-optics/fibre-design-hauling",
     "type": "service",
     "title": "Fibre Network Design & Cable Hauling Services",
     "seoTitle": "Fibre Network Design & Cable Hauling Services",
@@ -541,12 +541,12 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:12:11.464Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:12:11.464Z",
+    "updatedAt": "2026-12-09T23:13:04.096Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-35",
-    "path": "/fibre-fault-finding-repairs",
+    "path": "/services/fibre-optics/fibre-fault-finding-repairs",
     "type": "service",
     "title": "Fibre Fault Finding & Dig-Down Repairs",
     "seoTitle": "Fibre Fault Finding & Dig-Down Repairs",
@@ -557,12 +557,12 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:12:11.464Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:12:11.464Z",
+    "updatedAt": "2026-12-09T23:13:04.096Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-36",
-    "path": "/fibre-optic-testing",
+    "path": "/services/fibre-optics/fibre-optic-testing",
     "type": "service",
     "title": "Fibre Optic Testing | OTDR & Insertion Loss",
     "seoTitle": "Fibre Optic Testing | OTDR & Insertion Loss",
@@ -573,12 +573,12 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:12:11.464Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:12:11.464Z",
+    "updatedAt": "2026-12-09T23:13:04.096Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-37",
-    "path": "/fibre-splicing",
+    "path": "/services/fibre-optics/fibre-splicing",
     "type": "service",
     "title": "Fibre Splicing Services: Fusion & Mechanical",
     "seoTitle": "Fibre Splicing Services: Fusion & Mechanical",
@@ -589,12 +589,12 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:12:11.464Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:12:11.464Z",
+    "updatedAt": "2026-12-09T23:13:04.096Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-38",
-    "path": "/mtx-builds",
+    "path": "/services/fibre-optics/mtx-builds",
     "type": "service",
     "title": "MTX Builds: Mobile Telephone Exchange Fit-Out",
     "seoTitle": "MTX Builds: Mobile Telephone Exchange Fit-Out",
@@ -605,12 +605,12 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:12:11.464Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:12:11.464Z",
+    "updatedAt": "2026-12-09T23:13:04.096Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-39",
-    "path": "/nbn-installation-civil-works",
+    "path": "/services/fibre-optics/nbn-installation-civil-works",
     "type": "service",
     "title": "NBN Installation & Civil Works Contractor",
     "seoTitle": "NBN Installation & Civil Works Contractor",
@@ -621,12 +621,12 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:12:11.464Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:12:11.464Z",
+    "updatedAt": "2026-12-09T23:13:04.096Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-40",
-    "path": "/pit-and-pipe-installation",
+    "path": "/services/fibre-optics/pit-and-pipe-installation",
     "type": "service",
     "title": "Pit and Pipe Installation for Telecommunications",
     "seoTitle": "Pit and Pipe Installation for Telecommunications",
@@ -637,12 +637,12 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:12:11.464Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:12:11.464Z",
+    "updatedAt": "2026-12-09T23:13:04.096Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-41",
-    "path": "/telecommunications-civil-works",
+    "path": "/services/fibre-optics/telecommunications-civil-works",
     "type": "service",
     "title": "Telecommunications Civil Works: Trenching & Boring",
     "seoTitle": "Telecommunications Civil Works: Trenching & Boring",
@@ -653,12 +653,12 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:12:11.464Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:12:11.464Z",
+    "updatedAt": "2026-12-09T23:13:04.096Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-42",
-    "path": "/telstra-wideband-fibre",
+    "path": "/services/fibre-optics/telstra-wideband-fibre",
     "type": "service",
     "title": "Telstra Wideband & Fibre Work Book Delivery",
     "seoTitle": "Telstra Wideband & Fibre Work Book Delivery",
@@ -669,7 +669,7 @@
     "status": "draft",
     "createdAt": "2026-12-09T23:12:11.464Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:12:11.464Z",
+    "updatedAt": "2026-12-09T23:13:04.096Z",
     "updatedBy": "derek"
   }
 ]
