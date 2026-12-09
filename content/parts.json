@@ -36,7 +36,8 @@
     "fonts": [
       "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Michroma&display=swap"
     ],
-    "updatedAt": "2026-12-08T04:42:32.174Z"
+    "updatedAt": "2026-12-09T21:55:04.991Z",
+    "deleted": true
   },
   {
     "id": "footer-2",
@@ -58,7 +59,8 @@
     "fonts": [
       "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Michroma&display=swap"
     ],
-    "updatedAt": "2026-12-09T04:50:39.536Z"
+    "updatedAt": "2026-12-09T21:55:04.991Z",
+    "deleted": true
   },
   {
     "id": "footer-3",
