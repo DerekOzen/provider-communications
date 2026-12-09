@@ -1007,5 +1007,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-09T23:20:59.406Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-64",
+    "path": "/home-automation",
+    "type": "location",
+    "title": "Home & Building Automation in the UAE | Villas & Offices",
+    "seoTitle": "Home & Building Automation in the UAE | Villas & Offices",
+    "seoDescription": "Home and building automation in the UAE for villas, apartment developments and office fit-outs: C-Bus and KNX lighting, shading, climate and security.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-4",
+    "status": "draft",
+    "createdAt": "2026-12-09T23:21:28.333Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-09T23:21:28.333Z",
+    "updatedBy": "derek"
   }
 ]
