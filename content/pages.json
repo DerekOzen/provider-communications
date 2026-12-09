@@ -1662,11 +1662,11 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T04:52:06.883Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T04:52:44.913Z",
+    "updatedAt": "2026-12-09T21:52:38.360Z",
     "updatedBy": "derek",
-    "isHome": true
+    "isHome": false
   }
 ]
