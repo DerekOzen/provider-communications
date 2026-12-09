@@ -242,7 +242,7 @@
   },
   {
     "id": "pg-16",
-    "path": "/leadership",
+    "path": "/about/leadership",
     "type": "page",
     "title": "Leadership: Yavuz Kaya & Kaan Kaya | Provider Communications",
     "seoTitle": "Leadership: Yavuz Kaya & Kaan Kaya | Provider Communications",
@@ -250,10 +250,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T22:48:17.084Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T22:48:17.084Z",
+    "updatedAt": "2026-12-09T22:49:08.904Z",
     "updatedBy": "derek"
   },
   {
