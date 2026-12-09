@@ -959,5 +959,53 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-09T23:18:17.174Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-61",
+    "path": "/australia",
+    "type": "location",
+    "title": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
+    "seoTitle": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
+    "seoDescription": "Provider Communications Pty Ltd, Sydney head office: energy and utility communications, fibre, 5G, networks, security, automation and BMS across Australia.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-4",
+    "status": "draft",
+    "createdAt": "2026-12-09T23:20:28.169Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-09T23:20:28.169Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-62",
+    "path": "/saudi-arabia",
+    "type": "location",
+    "title": "Telecoms, Security & Building Technology in Saudi Arabia",
+    "seoTitle": "Telecoms, Security & Building Technology in Saudi Arabia",
+    "seoDescription": "Fibre and infrastructure communications, ELV, CCTV and access control, smart apartments and offices, automation and BMS in Saudi Arabia.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-4",
+    "status": "draft",
+    "createdAt": "2026-12-09T23:20:28.169Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-09T23:20:28.169Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-63",
+    "path": "/united-arab-emirates",
+    "type": "location",
+    "title": "Smart Villas, Security & BMS in the UAE | Provider",
+    "seoTitle": "Smart Villas, Security & BMS in the UAE | Provider",
+    "seoDescription": "Smart villas, apartment developments, building automation, CCTV and security, structured cabling and BMS across the UAE, from Provider Communications.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-4",
+    "status": "draft",
+    "createdAt": "2026-12-09T23:20:28.169Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-09T23:20:28.169Z",
+    "updatedBy": "derek"
   }
 ]
