@@ -258,7 +258,7 @@
   },
   {
     "id": "pg-17",
-    "path": "/safety-quality",
+    "path": "/about/safety-quality",
     "type": "page",
     "title": "Safety & Quality: Zero LTIs, Verified Workmanship",
     "seoTitle": "Safety & Quality: Zero LTIs, Verified Workmanship",
@@ -266,10 +266,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T22:48:17.084Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T22:48:17.084Z",
+    "updatedAt": "2026-12-09T22:49:56.511Z",
     "updatedBy": "derek"
   }
 ]
