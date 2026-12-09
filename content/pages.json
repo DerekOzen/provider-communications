@@ -1458,10 +1458,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T23:24:27.501Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:24:27.501Z",
+    "updatedAt": "2026-12-09T23:24:37.988Z",
     "updatedBy": "derek"
   }
 ]
