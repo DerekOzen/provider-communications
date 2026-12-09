@@ -1010,7 +1010,7 @@
   },
   {
     "id": "pg-64",
-    "path": "/home-automation",
+    "path": "/global-presence/united-arab-emirates/home-automation",
     "type": "location",
     "title": "Home & Building Automation in the UAE | Villas & Offices",
     "seoTitle": "Home & Building Automation in the UAE | Villas & Offices",
@@ -1018,10 +1018,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T23:21:28.333Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:21:28.333Z",
+    "updatedAt": "2026-12-09T23:21:52.931Z",
     "updatedBy": "derek"
   }
 ]
