@@ -1023,5 +1023,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-09T23:21:52.931Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-65",
+    "path": "/global-presence/saudi-arabia/home-automation",
+    "type": "location",
+    "title": "Home & Building Automation in Saudi Arabia",
+    "seoTitle": "Home & Building Automation in Saudi Arabia",
+    "seoDescription": "Home and building automation in Saudi Arabia for villas, smart apartments and offices: lighting, shading, climate control and security integration.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-4",
+    "status": "draft",
+    "createdAt": "2026-12-09T23:22:19.697Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-09T23:22:19.697Z",
+    "updatedBy": "derek"
   }
 ]
