@@ -226,7 +226,7 @@
   },
   {
     "id": "pg-15",
-    "path": "/certifications",
+    "path": "/about/certifications",
     "type": "page",
     "title": "ADC Krone, Cisco & Security Licence Certifications",
     "seoTitle": "ADC Krone, Cisco & Security Licence Certifications",
@@ -234,10 +234,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T22:48:17.084Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T22:48:17.084Z",
+    "updatedAt": "2026-12-09T22:49:36.617Z",
     "updatedBy": "derek"
   },
   {
