@@ -1034,10 +1034,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T23:22:19.697Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:22:19.697Z",
+    "updatedAt": "2026-12-09T23:22:30.258Z",
     "updatedBy": "derek"
   }
 ]
