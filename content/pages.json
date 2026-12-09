@@ -1559,7 +1559,7 @@
   },
   {
     "id": "pg-99",
-    "path": "/index",
+    "path": "/",
     "type": "page",
     "title": "Provider Communications | Telecoms, Security & Building Tech",
     "seoTitle": "Provider Communications | Telecoms, Security & Building Tech",
@@ -1567,10 +1567,11 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-09T04:52:06.883Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T04:52:06.883Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-09T04:52:41.239Z",
+    "updatedBy": "derek",
+    "isHome": true
   }
 ]
