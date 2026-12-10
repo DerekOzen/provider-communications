@@ -20,7 +20,7 @@
     "fonts": [
       "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Michroma&display=swap"
     ],
-    "updatedAt": "2026-12-09T23:28:43.865Z",
+    "updatedAt": "2026-12-10T04:24:39.565Z",
     "layout": {
       "enabled": false,
       "rows": [
@@ -37,6 +37,7 @@
       ],
       "accent": "#0f766e",
       "maxWidth": 1200
-    }
+    },
+    "deleted": true
   }
 ]
