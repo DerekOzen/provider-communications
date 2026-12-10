@@ -165,7 +165,7 @@
   {
     "id": "pg-11",
     "path": "/services",
-    "type": "page",
+    "type": "service",
     "title": "Our Services | Telecoms, Security & Building Technology",
     "seoTitle": "Our Services | Telecoms, Security & Building Technology",
     "seoDescription": "Critical infrastructure communications, fibre optics, 5G, networking, CCTV, solar CCTV, engineering, home and building automation, BMS and fire alarm services.",
@@ -175,7 +175,7 @@
     "status": "published",
     "createdAt": "2026-12-10T23:02:50.206Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:03:39.415Z",
+    "updatedAt": "2026-12-10T23:14:08.770Z",
     "updatedBy": "derek"
   },
   {
