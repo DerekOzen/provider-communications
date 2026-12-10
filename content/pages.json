@@ -26,10 +26,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-10T22:58:26.281Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T22:58:26.281Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-10T22:58:40.899Z",
+    "updatedBy": "derek",
+    "isHome": false
   }
 ]
