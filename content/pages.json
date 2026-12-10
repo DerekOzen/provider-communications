@@ -228,7 +228,7 @@
   },
   {
     "id": "pg-15",
-    "path": "/building-management-systems",
+    "path": "/services/building-management-systems",
     "type": "service",
     "title": "Building Management Systems (BMS) Design & Integration",
     "seoTitle": "Building Management Systems (BMS) Design & Integration",
@@ -239,12 +239,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:17:45.425Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:17:45.425Z",
+    "updatedAt": "2026-12-10T23:18:10.474Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-16",
-    "path": "/cctv-access-control",
+    "path": "/services/cctv-access-control",
     "type": "service",
     "title": "CCTV Installation & Electronic Security for Business",
     "seoTitle": "CCTV Installation & Electronic Security for Business",
@@ -255,12 +255,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:17:45.425Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:17:45.425Z",
+    "updatedAt": "2026-12-10T23:18:10.474Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-17",
-    "path": "/critical-infrastructure-communications",
+    "path": "/services/critical-infrastructure-communications",
     "type": "service",
     "title": "Substation Communications, OPGW & SCADA Networks",
     "seoTitle": "Substation Communications, OPGW & SCADA Networks",
@@ -271,12 +271,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:17:45.425Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:17:45.425Z",
+    "updatedAt": "2026-12-10T23:18:10.474Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-18",
-    "path": "/engineering-project-design-management",
+    "path": "/services/engineering-project-design-management",
     "type": "service",
     "title": "Telecommunications Engineering & Project Management",
     "seoTitle": "Telecommunications Engineering & Project Management",
@@ -287,12 +287,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:17:45.425Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:17:45.425Z",
+    "updatedAt": "2026-12-10T23:18:10.474Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-19",
-    "path": "/fibre-optics",
+    "path": "/services/fibre-optics",
     "type": "service",
     "title": "Fibre Optic Installation, Splicing & Testing Services",
     "seoTitle": "Fibre Optic Installation, Splicing & Testing Services",
@@ -303,12 +303,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:17:45.425Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:17:45.425Z",
+    "updatedAt": "2026-12-10T23:18:10.474Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-20",
-    "path": "/fire-alarm-systems",
+    "path": "/services/fire-alarm-systems",
     "type": "service",
     "title": "Fire Alarm Installation, Design & Commissioning",
     "seoTitle": "Fire Alarm Installation, Design & Commissioning",
@@ -319,12 +319,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:17:45.425Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:17:45.425Z",
+    "updatedAt": "2026-12-10T23:18:10.474Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-21",
-    "path": "/home-automation",
+    "path": "/services/home-automation",
     "type": "service",
     "title": "Home & Building Automation | C-Bus & KNX Certified",
     "seoTitle": "Home & Building Automation | C-Bus & KNX Certified",
@@ -335,12 +335,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:17:45.425Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:17:45.425Z",
+    "updatedAt": "2026-12-10T23:18:10.474Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-22",
-    "path": "/mobile-wireless-telecom",
+    "path": "/services/mobile-wireless-telecom",
     "type": "service",
     "title": "5G Installation, Wireless Upgrades & Mobile Network Builds",
     "seoTitle": "5G Installation, Wireless Upgrades & Mobile Network Builds",
@@ -351,12 +351,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:17:45.425Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:17:45.425Z",
+    "updatedAt": "2026-12-10T23:18:10.474Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-23",
-    "path": "/networking-transmission",
+    "path": "/services/networking-transmission",
     "type": "service",
     "title": "Structured Cabling, Networking & Transmission Systems",
     "seoTitle": "Structured Cabling, Networking & Transmission Systems",
@@ -367,12 +367,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:17:45.425Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:17:45.425Z",
+    "updatedAt": "2026-12-10T23:18:10.474Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-24",
-    "path": "/solar-cctv-site-security",
+    "path": "/services/solar-cctv-site-security",
     "type": "service",
     "title": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
     "seoTitle": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
@@ -383,7 +383,7 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:17:45.425Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:17:45.425Z",
+    "updatedAt": "2026-12-10T23:18:10.474Z",
     "updatedBy": "derek"
   }
 ]
