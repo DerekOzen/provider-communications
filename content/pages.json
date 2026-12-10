@@ -206,8 +206,9 @@
     "status": "draft",
     "createdAt": "2026-12-10T04:26:04.417Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T04:26:04.417Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-10T04:29:49.202Z",
+    "updatedBy": "derek",
+    "category": "Legal"
   },
   {
     "id": "pg-14",
