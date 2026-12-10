@@ -416,5 +416,37 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-10T23:19:40.954Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-28",
+    "path": "/design-management",
+    "type": "service",
+    "title": "Design Management for Telecom & Security Projects",
+    "seoTitle": "Design Management for Telecom & Security Projects",
+    "seoDescription": "Design management for telecommunications and security projects: design development to IFC, reviews, RFIs, change control and as-built documentation.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:20:20.574Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:20:20.574Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-29",
+    "path": "/telecommunications-project-management",
+    "type": "service",
+    "title": "Telecommunications Project Management Services",
+    "seoTitle": "Telecommunications Project Management Services",
+    "seoDescription": "Telecommunications project management for energy, rail, carrier and building projects: planning, coordination, safety, quality and handover.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:20:20.574Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:20:20.574Z",
+    "updatedBy": "derek"
   }
 ]
