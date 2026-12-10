@@ -640,5 +640,37 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-10T23:23:08.985Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-42",
+    "path": "/clipsal-c-bus",
+    "type": "service",
+    "title": "Clipsal C-Bus Installation & Programming",
+    "seoTitle": "Clipsal C-Bus Installation & Programming",
+    "seoDescription": "Clipsal C-Bus installation and programming: lighting control, scenes, keypads, touchscreens, blinds and integration with security and climate.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:27:19.518Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:27:19.518Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-43",
+    "path": "/gate-automation",
+    "type": "service",
+    "title": "Gate Automation: Motors, Intercoms & Access",
+    "seoTitle": "Gate Automation: Motors, Intercoms & Access",
+    "seoDescription": "Gate automation for homes and commercial sites: swing and sliding gate motors, safety sensors, video intercoms, remotes and access control.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:27:19.518Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:27:19.518Z",
+    "updatedBy": "derek"
   }
 ]
