@@ -608,5 +608,37 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-10T23:21:35.671Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-40",
+    "path": "/fire-alarm-commissioning",
+    "type": "service",
+    "title": "Fire Alarm Commissioning, Testing & Handover",
+    "seoTitle": "Fire Alarm Commissioning, Testing & Handover",
+    "seoDescription": "Fire alarm installation and commissioning: cabling, panels and devices installed, cause and effect tested and brigade connection verified.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:22:00.617Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:22:00.617Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-41",
+    "path": "/fire-alarm-design-supply",
+    "type": "service",
+    "title": "Fire Alarm Design & Supply for Buildings",
+    "seoTitle": "Fire Alarm Design & Supply for Buildings",
+    "seoDescription": "Fire alarm design and supply for apartments, warehouses and commercial buildings: detection layouts, panels and Honeywell Notifier equipment.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:22:00.617Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:22:00.617Z",
+    "updatedBy": "derek"
   }
 ]
