@@ -998,11 +998,12 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T23:20:28.169Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:20:59.406Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-10T04:20:56.367Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-62",
@@ -1014,11 +1015,12 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T23:20:28.169Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:20:59.406Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-10T04:20:56.367Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-63",
@@ -1030,11 +1032,12 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T23:20:28.169Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:20:59.406Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-10T04:20:56.367Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-64",
@@ -1046,11 +1049,12 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T23:21:28.333Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:21:52.931Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-10T04:20:56.367Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-65",
@@ -1062,11 +1066,12 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-09T23:22:19.697Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-09T23:22:30.258Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-10T04:20:56.367Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-66",
