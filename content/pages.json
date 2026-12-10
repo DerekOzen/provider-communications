@@ -1435,7 +1435,7 @@
   },
   {
     "id": "pg-90",
-    "path": "/australia",
+    "path": "/global-presence/australia",
     "type": "location",
     "title": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
     "seoTitle": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
@@ -1446,12 +1446,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:35:44.062Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:35:44.062Z",
+    "updatedAt": "2026-12-10T23:35:57.050Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-91",
-    "path": "/saudi-arabia",
+    "path": "/global-presence/saudi-arabia",
     "type": "location",
     "title": "Telecoms, Security & Building Technology in Saudi Arabia",
     "seoTitle": "Telecoms, Security & Building Technology in Saudi Arabia",
@@ -1462,12 +1462,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:35:44.062Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:35:44.062Z",
+    "updatedAt": "2026-12-10T23:35:57.050Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-92",
-    "path": "/united-arab-emirates",
+    "path": "/global-presence/united-arab-emirates",
     "type": "location",
     "title": "Smart Villas, Security & BMS in the UAE | Provider",
     "seoTitle": "Smart Villas, Security & BMS in the UAE | Provider",
@@ -1478,7 +1478,7 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:35:44.062Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:35:44.062Z",
+    "updatedAt": "2026-12-10T23:35:57.050Z",
     "updatedBy": "derek"
   }
 ]
