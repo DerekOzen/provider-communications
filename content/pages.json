@@ -85,7 +85,7 @@
   {
     "id": "pg-6",
     "path": "/global-presence",
-    "type": "page",
+    "type": "location",
     "title": "Global Presence: Australia, Saudi Arabia & UAE",
     "seoTitle": "Global Presence: Australia, Saudi Arabia & UAE",
     "seoDescription": "Provider Communications operates in Australia, the United Arab Emirates and Saudi Arabia, with a Sydney head office and one standard in every country.",
@@ -95,7 +95,7 @@
     "status": "published",
     "createdAt": "2026-12-10T23:02:50.206Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:03:39.415Z",
+    "updatedAt": "2026-12-10T23:13:40.903Z",
     "updatedBy": "derek"
   },
   {
