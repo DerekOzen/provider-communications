@@ -427,10 +427,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T23:20:20.574Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:20:36.310Z",
+    "updatedAt": "2026-12-10T23:20:45.194Z",
     "updatedBy": "derek"
   },
   {
@@ -443,10 +443,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T23:20:20.574Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:20:36.310Z",
+    "updatedAt": "2026-12-10T23:20:45.194Z",
     "updatedBy": "derek"
   }
 ]
