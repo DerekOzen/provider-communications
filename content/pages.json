@@ -1483,7 +1483,7 @@
   },
   {
     "id": "pg-93",
-    "path": "/saudi-arabia-home-automation",
+    "path": "/global-presence/saudi-arabia/home-automation",
     "type": "location",
     "title": "Home & Building Automation in Saudi Arabia",
     "seoTitle": "Home & Building Automation in Saudi Arabia",
@@ -1491,10 +1491,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T23:36:23.313Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:36:23.313Z",
+    "updatedAt": "2026-12-10T23:37:05.313Z",
     "updatedBy": "derek"
   }
 ]
