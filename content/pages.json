@@ -385,5 +385,53 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-10T23:18:17.658Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-25",
+    "path": "/access-control-systems",
+    "type": "service",
+    "title": "Access Control Systems: Cards, Readers & Intercoms",
+    "seoTitle": "Access Control Systems: Cards, Readers & Intercoms",
+    "seoDescription": "Access control systems for commercial, industrial and residential buildings: card and mobile credentials, readers, intercoms and CCTV links.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:19:16.936Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:19:16.936Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-26",
+    "path": "/security-installation-commissioning",
+    "type": "service",
+    "title": "Security System Installation & Commissioning",
+    "seoTitle": "Security System Installation & Commissioning",
+    "seoDescription": "Security system installation and commissioning: CCTV, access control and intercoms installed, networked, integrated and tested to design.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:19:16.936Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:19:16.936Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-27",
+    "path": "/security-system-design",
+    "type": "service",
+    "title": "Security System Design & Supply for Commercial Sites",
+    "seoTitle": "Security System Design & Supply for Commercial Sites",
+    "seoDescription": "Security system design and supply for commercial and industrial sites: CCTV coverage plans, camera selection, access control layouts and equipment schedules.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:19:16.936Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:19:16.936Z",
+    "updatedBy": "derek"
   }
 ]
