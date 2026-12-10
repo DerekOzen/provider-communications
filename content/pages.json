@@ -1512,5 +1512,53 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-10T23:37:43.603Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-95",
+    "path": "/certifications",
+    "type": "page",
+    "title": "ADC Krone, Cisco & Security Licence Certifications",
+    "seoTitle": "ADC Krone, Cisco & Security Licence Certifications",
+    "seoDescription": "ADC Krone Master Installer and Designer, Cisco, accredited OTDR reporting, Telstra fibre splicing, C-Bus, KNX, Inner Range Integriti and our NSW licence.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:38:05.735Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:38:05.735Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-96",
+    "path": "/leadership",
+    "type": "page",
+    "title": "Leadership: Yavuz Kaya & Kaan Kaya | Provider Communications",
+    "seoTitle": "Leadership: Yavuz Kaya & Kaan Kaya | Provider Communications",
+    "seoDescription": "Meet founder and Managing Director Yavuz Kaya and Managing Partner Kaan Kaya, who lead Provider Communications across Australia, the UAE and Saudi Arabia.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:38:05.735Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:38:05.735Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-97",
+    "path": "/safety-quality",
+    "type": "page",
+    "title": "Safety & Quality: Zero LTIs, Verified Workmanship",
+    "seoTitle": "Safety & Quality: Zero LTIs, Verified Workmanship",
+    "seoDescription": "How Provider Communications delivers safely and proves quality: zero LTIs on major programs, over 98% first-pass acceptance and traceable fibre test reports.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-10T23:38:05.735Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-10T23:38:05.735Z",
+    "updatedBy": "derek"
   }
 ]
