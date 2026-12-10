@@ -388,7 +388,7 @@
   },
   {
     "id": "pg-25",
-    "path": "/access-control-systems",
+    "path": "/services/cctv-access-control/access-control-systems",
     "type": "service",
     "title": "Access Control Systems: Cards, Readers & Intercoms",
     "seoTitle": "Access Control Systems: Cards, Readers & Intercoms",
@@ -399,12 +399,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:19:16.936Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:19:16.936Z",
+    "updatedAt": "2026-12-10T23:19:35.045Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-26",
-    "path": "/security-installation-commissioning",
+    "path": "/services/cctv-access-control/security-installation-commissioning",
     "type": "service",
     "title": "Security System Installation & Commissioning",
     "seoTitle": "Security System Installation & Commissioning",
@@ -415,12 +415,12 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:19:16.936Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:19:16.936Z",
+    "updatedAt": "2026-12-10T23:19:35.045Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-27",
-    "path": "/security-system-design",
+    "path": "/services/cctv-access-control/security-system-design",
     "type": "service",
     "title": "Security System Design & Supply for Commercial Sites",
     "seoTitle": "Security System Design & Supply for Commercial Sites",
@@ -431,7 +431,7 @@
     "status": "draft",
     "createdAt": "2026-12-10T23:19:16.936Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-10T23:19:16.936Z",
+    "updatedAt": "2026-12-10T23:19:35.045Z",
     "updatedBy": "derek"
   }
 ]
