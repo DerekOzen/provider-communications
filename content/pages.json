@@ -1,22 +1,5 @@
 [
   {
-    "id": "pg-1",
-    "path": "/headwer",
-    "type": "page",
-    "title": "HEadwer",
-    "seoTitle": "Provider Communications | Telecoms, Security & Building Tech",
-    "seoDescription": "Fibre, wireless, electronic security, automation and BMS, designed to handover. Head office in Sydney, operating in Australia, the UAE and Saudi Arabia.",
-    "layout": "mockup",
-    "headerPartId": "header-1",
-    "footerPartId": "footer-1",
-    "status": "deleted",
-    "updatedAt": "2026-12-10T23:02:22.777Z",
-    "updatedBy": "derek",
-    "createdAt": "2026-12-10T23:01:18.485Z",
-    "createdBy": "derek",
-    "isHome": false
-  },
-  {
     "id": "pg-2",
     "path": "/",
     "type": "page",
