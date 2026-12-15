@@ -354,7 +354,7 @@
   },
   {
     "id": "pg-23",
-    "path": "/telecommunications-civil-works",
+    "path": "/services/fibre-optics/telecommunications-civil-works",
     "type": "service",
     "title": "Telecommunications Civil Works: Trenching & Boring",
     "seoTitle": "Telecommunications Civil Works: Trenching & Boring",
@@ -365,7 +365,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:40:26.387Z",
+    "updatedAt": "2026-12-15T21:50:11.396Z",
     "updatedBy": "derek"
   },
   {
