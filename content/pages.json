@@ -562,7 +562,7 @@
   },
   {
     "id": "pg-36",
-    "path": "/lan-wan-networking",
+    "path": "/services/networking-transmission/lan-wan-networking",
     "type": "service",
     "title": "Wired & Wireless Networking: LAN, WAN and TCP/IP",
     "seoTitle": "Wired & Wireless Networking: LAN, WAN and TCP/IP",
@@ -573,7 +573,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:43.868Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:43.868Z",
+    "updatedAt": "2026-12-15T21:52:43.847Z",
     "updatedBy": "derek"
   },
   {
