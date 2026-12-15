@@ -594,7 +594,7 @@
   },
   {
     "id": "pg-38",
-    "path": "/pdh-sdh-transmission",
+    "path": "/services/networking-transmission/pdh-sdh-transmission",
     "type": "service",
     "title": "PDH & SDH Transmission Equipment Installation",
     "seoTitle": "PDH & SDH Transmission Equipment Installation",
@@ -605,7 +605,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:43.868Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:43.868Z",
+    "updatedAt": "2026-12-15T21:52:58.358Z",
     "updatedBy": "derek"
   },
   {
