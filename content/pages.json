@@ -322,7 +322,7 @@
   },
   {
     "id": "pg-21",
-    "path": "/nbn-installation-civil-works",
+    "path": "/services/fibre-optics/nbn-installation-civil-works",
     "type": "service",
     "title": "NBN Installation & Civil Works Contractor",
     "seoTitle": "NBN Installation & Civil Works Contractor",
@@ -333,7 +333,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:40:26.387Z",
+    "updatedAt": "2026-12-15T21:49:46.460Z",
     "updatedBy": "derek"
   },
   {
