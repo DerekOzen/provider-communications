@@ -274,7 +274,7 @@
   },
   {
     "id": "pg-18",
-    "path": "/fibre-optic-testing",
+    "path": "/services/fibre-optics/fibre-optic-testing",
     "type": "service",
     "title": "Fibre Optic Testing | OTDR & Insertion Loss",
     "seoTitle": "Fibre Optic Testing | OTDR & Insertion Loss",
@@ -285,7 +285,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:40:26.387Z",
+    "updatedAt": "2026-12-15T21:49:07.677Z",
     "updatedBy": "derek"
   },
   {
