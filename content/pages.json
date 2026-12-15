@@ -818,7 +818,7 @@
   },
   {
     "id": "pg-52",
-    "path": "/building-management-systems",
+    "path": "/services/building-management-systems",
     "type": "service",
     "title": "Building Management Systems (BMS) Design & Integration",
     "seoTitle": "Building Management Systems (BMS) Design & Integration",
@@ -829,7 +829,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:37:48.083Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:37:48.083Z",
+    "updatedAt": "2026-12-15T21:48:01.695Z",
     "updatedBy": "derek"
   },
   {
