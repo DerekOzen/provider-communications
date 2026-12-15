@@ -690,7 +690,7 @@
   },
   {
     "id": "pg-44",
-    "path": "/security-system-design",
+    "path": "/services/cctv-access-control/security-system-design",
     "type": "service",
     "title": "Security System Design & Supply for Commercial Sites",
     "seoTitle": "Security System Design & Supply for Commercial Sites",
@@ -701,7 +701,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:57.864Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:57.864Z",
+    "updatedAt": "2026-12-15T21:54:01.265Z",
     "updatedBy": "derek"
   },
   {
