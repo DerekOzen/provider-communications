@@ -802,7 +802,7 @@
   },
   {
     "id": "pg-51",
-    "path": "/home-automation",
+    "path": "/services/home-automation",
     "type": "service",
     "title": "Home & Building Automation | C-Bus & KNX Certified",
     "seoTitle": "Home & Building Automation | C-Bus & KNX Certified",
@@ -813,7 +813,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:37:35.778Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:37:35.778Z",
+    "updatedAt": "2026-12-15T21:47:47.658Z",
     "updatedBy": "derek"
   },
   {
