@@ -642,7 +642,7 @@
   },
   {
     "id": "pg-41",
-    "path": "/access-control-systems",
+    "path": "/services/cctv-access-control/access-control-systems",
     "type": "service",
     "title": "Access Control Systems: Cards, Readers & Intercoms",
     "seoTitle": "Access Control Systems: Cards, Readers & Intercoms",
@@ -653,7 +653,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:57.864Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:57.864Z",
+    "updatedAt": "2026-12-15T21:53:36.917Z",
     "updatedBy": "derek"
   },
   {
