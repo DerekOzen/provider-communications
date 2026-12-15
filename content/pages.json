@@ -674,7 +674,7 @@
   },
   {
     "id": "pg-43",
-    "path": "/security-installation-commissioning",
+    "path": "/services/cctv-access-control/security-installation-commissioning",
     "type": "service",
     "title": "Security System Installation & Commissioning",
     "seoTitle": "Security System Installation & Commissioning",
@@ -685,7 +685,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:57.864Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:57.864Z",
+    "updatedAt": "2026-12-15T21:53:49.384Z",
     "updatedBy": "derek"
   },
   {
