@@ -898,7 +898,7 @@
   },
   {
     "id": "pg-57",
-    "path": "/industrial-logistics",
+    "path": "/sectors/industrial-logistics",
     "type": "industry",
     "title": "Industrial CCTV & Warehouse Security Systems",
     "seoTitle": "Industrial CCTV & Warehouse Security Systems",
@@ -909,7 +909,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:38:38.667Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:38:38.667Z",
+    "updatedAt": "2026-12-15T21:55:44.921Z",
     "updatedBy": "derek"
   },
   {
