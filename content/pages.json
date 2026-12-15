@@ -578,7 +578,7 @@
   },
   {
     "id": "pg-37",
-    "path": "/networking-transmission",
+    "path": "/services/networking-transmission",
     "type": "service",
     "title": "Structured Cabling, Networking & Transmission Systems",
     "seoTitle": "Structured Cabling, Networking & Transmission Systems",
@@ -589,7 +589,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:43.868Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:43.868Z",
+    "updatedAt": "2026-12-15T21:46:55.013Z",
     "updatedBy": "derek"
   },
   {
