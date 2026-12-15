@@ -498,7 +498,7 @@
   },
   {
     "id": "pg-32",
-    "path": "/small-cell-installation",
+    "path": "/services/mobile-wireless-telecom/small-cell-installation",
     "type": "service",
     "title": "Small Cell Installation for Telstra Networks",
     "seoTitle": "Small Cell Installation for Telstra Networks",
@@ -509,7 +509,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:28.766Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:28.766Z",
+    "updatedAt": "2026-12-15T21:51:51.893Z",
     "updatedBy": "derek"
   },
   {
