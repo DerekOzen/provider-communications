@@ -434,7 +434,7 @@
   },
   {
     "id": "pg-28",
-    "path": "/ethernet-bert-testing",
+    "path": "/services/mobile-wireless-telecom/ethernet-bert-testing",
     "type": "service",
     "title": "Ethernet RFC 2544 & BERT Testing of SDH Circuits",
     "seoTitle": "Ethernet RFC 2544 & BERT Testing of SDH Circuits",
@@ -445,7 +445,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:28.766Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:28.766Z",
+    "updatedAt": "2026-12-15T21:51:13.075Z",
     "updatedBy": "derek"
   },
   {
