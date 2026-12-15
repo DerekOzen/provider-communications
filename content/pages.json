@@ -658,7 +658,7 @@
   },
   {
     "id": "pg-42",
-    "path": "/cctv-access-control",
+    "path": "/services/cctv-access-control",
     "type": "service",
     "title": "CCTV Installation & Electronic Security for Business",
     "seoTitle": "CCTV Installation & Electronic Security for Business",
@@ -669,7 +669,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:57.864Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:57.864Z",
+    "updatedAt": "2026-12-15T21:47:07.710Z",
     "updatedBy": "derek"
   },
   {
