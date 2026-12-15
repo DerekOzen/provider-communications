@@ -18,7 +18,7 @@
   {
     "id": "pg-2",
     "path": "/capability-statement",
-    "type": "page",
+    "type": "service",
     "title": "Capability Statement (PDF) | Provider Communications",
     "seoTitle": "Capability Statement (PDF) | Provider Communications",
     "seoDescription": "Download the Provider Communications capability statement: countries, leadership, services, clients and certifications for prequalification and tenders.",
@@ -28,13 +28,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:35:12.441Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:35:12.441Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-3",
     "path": "/certifications",
-    "type": "page",
+    "type": "service",
     "title": "ADC Krone, Cisco & Security Licence Certifications",
     "seoTitle": "ADC Krone, Cisco & Security Licence Certifications",
     "seoDescription": "ADC Krone Master Installer and Designer, Cisco, accredited OTDR reporting, Telstra fibre splicing, C-Bus, KNX, Inner Range Integriti and our NSW licence.",
@@ -44,7 +44,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:35:12.441Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:35:12.441Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
@@ -83,7 +83,7 @@
   {
     "id": "pg-6",
     "path": "/leadership",
-    "type": "page",
+    "type": "service",
     "title": "Leadership: Yavuz Kaya & Kaan Kaya | Provider Communications",
     "seoTitle": "Leadership: Yavuz Kaya & Kaan Kaya | Provider Communications",
     "seoDescription": "Meet founder and Managing Director Yavuz Kaya and Managing Partner Kaan Kaya, who lead Provider Communications across Australia, the UAE and Saudi Arabia.",
@@ -93,7 +93,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:35:12.441Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:35:12.441Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
@@ -115,7 +115,7 @@
   {
     "id": "pg-8",
     "path": "/safety-quality",
-    "type": "page",
+    "type": "service",
     "title": "Safety & Quality: Zero LTIs, Verified Workmanship",
     "seoTitle": "Safety & Quality: Zero LTIs, Verified Workmanship",
     "seoDescription": "How Provider Communications delivers safely and proves quality: zero LTIs on major programs, over 98% first-pass acceptance and traceable fibre test reports.",
@@ -125,13 +125,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:35:12.441Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:35:12.441Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-9",
     "path": "/sitemap",
-    "type": "page",
+    "type": "service",
     "title": "Website Sitemap: Every Page Listed",
     "seoTitle": "Website Sitemap: Every Page Listed",
     "seoDescription": "A complete list of pages on the Provider Communications website: services, projects, programs, regions, company information and guides.",
@@ -141,7 +141,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:35:12.441Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:35:12.441Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
@@ -163,7 +163,7 @@
   {
     "id": "pg-11",
     "path": "/thank-you",
-    "type": "page",
+    "type": "service",
     "title": "Thank You | Provider Communications",
     "seoTitle": "Thank You | Provider Communications",
     "seoDescription": "Thanks for contacting Provider Communications. An engineer will review your project details and get back to you. For urgent works call +61 2 9632 9984.",
@@ -173,7 +173,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:35:12.441Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:35:12.441Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
@@ -195,7 +195,7 @@
   {
     "id": "pg-13",
     "path": "/critical-infrastructure-communications",
-    "type": "page",
+    "type": "service",
     "title": "Substation Communications, OPGW & SCADA Networks",
     "seoTitle": "Substation Communications, OPGW & SCADA Networks",
     "seoDescription": "OPGW splicing, CDN and SSZ networks, multiplexing, SCADA and teleprotection links for substations, wind, solar and BESS sites. Designed, tested and handed over.",
@@ -205,13 +205,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:35:50.267Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:35:50.267Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-14",
     "path": "/asbestos-pit-remediation",
-    "type": "page",
+    "type": "service",
     "title": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
     "seoTitle": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
     "seoDescription": "Asbestos pit remediation for telecommunications networks by Class B non-friable licensed crews: ACM pit removal, replacement, disposal and clearance records.",
@@ -221,13 +221,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:07.476Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-15",
     "path": "/fibre-design-hauling",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Network Design & Cable Hauling Services",
     "seoTitle": "Fibre Network Design & Cable Hauling Services",
     "seoDescription": "Fibre network design and cable hauling: route surveys, loss budgets, conduit planning and controlled hauling of single-mode and multimode cable.",
@@ -237,13 +237,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:07.476Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-16",
     "path": "/fibre-fault-finding-repairs",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Fault Finding & Dig-Down Repairs",
     "seoTitle": "Fibre Fault Finding & Dig-Down Repairs",
     "seoDescription": "Fibre fault finding with OTDR to locate breaks, bends and failed splices, then trained dig-down repairers excavate, repair, re-splice and re-certify the cable.",
@@ -253,13 +253,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:07.476Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-17",
     "path": "/fibre-optics",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Optic Installation, Splicing & Testing Services",
     "seoTitle": "Fibre Optic Installation, Splicing & Testing Services",
     "seoDescription": "Fibre optic installation, fusion splicing, OTDR and insertion loss testing, NBN, Telstra Wideband and pit and pipe civils, with traceable test reports.",
@@ -269,13 +269,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:07.476Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-18",
     "path": "/fibre-optic-testing",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Optic Testing | OTDR & Insertion Loss",
     "seoTitle": "Fibre Optic Testing | OTDR & Insertion Loss",
     "seoDescription": "Fibre optic testing for single-mode and multimode links: bi-directional OTDR, insertion loss and trace analysis, reported to the project specification.",
@@ -285,13 +285,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:07.476Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-19",
     "path": "/fibre-splicing",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Splicing Services: Fusion & Mechanical",
     "seoTitle": "Fibre Splicing Services: Fusion & Mechanical",
     "seoDescription": "Fibre splicing for backbone, carrier and premises networks: single fibre and ribbon fusion splicing, mechanical splicing and every splice loss logged.",
@@ -301,13 +301,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:07.476Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-20",
     "path": "/mtx-builds",
-    "type": "page",
+    "type": "service",
     "title": "MTX Builds: Mobile Telephone Exchange Fit-Out",
     "seoTitle": "MTX Builds: Mobile Telephone Exchange Fit-Out",
     "seoDescription": "MTX builds for carriers: mobile telephone exchange rack installation, cable runs, power, fibre termination, patching and testing ready for integration.",
@@ -317,13 +317,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:07.476Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-21",
     "path": "/nbn-installation-civil-works",
-    "type": "page",
+    "type": "service",
     "title": "NBN Installation & Civil Works Contractor",
     "seoTitle": "NBN Installation & Civil Works Contractor",
     "seoDescription": "NBN installation and civil works for Tier-1 delivery partners: FTTC, FTTx, FTTN and BDOD builds, lead-ins, DPU installs and pit and conduit remediation.",
@@ -333,13 +333,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:07.476Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-22",
     "path": "/pit-and-pipe-installation",
-    "type": "page",
+    "type": "service",
     "title": "Pit and Pipe Installation for Telecommunications",
     "seoTitle": "Pit and Pipe Installation for Telecommunications",
     "seoDescription": "Pit and pipe installation for NBN, carrier and private networks: telecommunications pits, conduit, lead-in pathways and as-built records.",
@@ -349,13 +349,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:07.476Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-23",
     "path": "/telecommunications-civil-works",
-    "type": "page",
+    "type": "service",
     "title": "Telecommunications Civil Works: Trenching & Boring",
     "seoTitle": "Telecommunications Civil Works: Trenching & Boring",
     "seoDescription": "Telecommunications civil works by licensed contractors: trenching, directional boring, conduit, reinstatement and traffic control for fibre networks.",
@@ -365,13 +365,13 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:07.476Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-24",
     "path": "/telstra-wideband-fibre",
-    "type": "page",
+    "type": "service",
     "title": "Telstra Wideband & Fibre Work Book Delivery",
     "seoTitle": "Telstra Wideband & Fibre Work Book Delivery",
     "seoDescription": "Telstra Wideband and fibre work books for Tier-1 contractors: hauling, ribbon splicing, termination, testing and close-out records to Telstra rules.",
@@ -381,7 +381,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:07.476Z",
+    "updatedAt": "2026-12-15T21:40:26.387Z",
     "updatedBy": "derek"
   },
   {
