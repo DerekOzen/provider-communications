@@ -866,7 +866,7 @@
   },
   {
     "id": "pg-55",
-    "path": "/fire-alarm-systems",
+    "path": "/services/fire-alarm-systems",
     "type": "service",
     "title": "Fire Alarm Installation, Design & Commissioning",
     "seoTitle": "Fire Alarm Installation, Design & Commissioning",
@@ -877,7 +877,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:38:01.345Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:38:01.345Z",
+    "updatedAt": "2026-12-15T21:48:15.571Z",
     "updatedBy": "derek"
   },
   {
