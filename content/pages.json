@@ -706,7 +706,7 @@
   },
   {
     "id": "pg-45",
-    "path": "/solar-cctv-site-security",
+    "path": "/services/solar-cctv-site-security",
     "type": "service",
     "title": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
     "seoTitle": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
@@ -717,7 +717,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:37:09.033Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:37:09.033Z",
+    "updatedAt": "2026-12-15T21:47:20.937Z",
     "updatedBy": "derek"
   },
   {
