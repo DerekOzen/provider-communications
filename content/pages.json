@@ -830,5 +830,53 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T21:37:48.083Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-53",
+    "path": "/fire-alarm-commissioning",
+    "type": "service",
+    "title": "Fire Alarm Commissioning, Testing & Handover",
+    "seoTitle": "Fire Alarm Commissioning, Testing & Handover",
+    "seoDescription": "Fire alarm installation and commissioning: cabling, panels and devices installed, cause and effect tested and brigade connection verified.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-15T21:38:01.345Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-15T21:38:01.345Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-54",
+    "path": "/fire-alarm-design-supply",
+    "type": "service",
+    "title": "Fire Alarm Design & Supply for Buildings",
+    "seoTitle": "Fire Alarm Design & Supply for Buildings",
+    "seoDescription": "Fire alarm design and supply for apartments, warehouses and commercial buildings: detection layouts, panels and Honeywell Notifier equipment.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-15T21:38:01.345Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-15T21:38:01.345Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-55",
+    "path": "/fire-alarm-systems",
+    "type": "service",
+    "title": "Fire Alarm Installation, Design & Commissioning",
+    "seoTitle": "Fire Alarm Installation, Design & Commissioning",
+    "seoDescription": "Dry fire alarm system design, supply, installation and commissioning for new builds, renovations and expansions, including Honeywell Notifier systems.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-15T21:38:01.345Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-15T21:38:01.345Z",
+    "updatedBy": "derek"
   }
 ]
