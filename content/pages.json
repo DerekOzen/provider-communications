@@ -530,7 +530,7 @@
   },
   {
     "id": "pg-34",
-    "path": "/telecommunications-rigging",
+    "path": "/services/mobile-wireless-telecom/telecommunications-rigging",
     "type": "service",
     "title": "Telecommunications Rigging & Tower Work",
     "seoTitle": "Telecommunications Rigging & Tower Work",
@@ -541,7 +541,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:28.766Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:28.766Z",
+    "updatedAt": "2026-12-15T21:52:17.394Z",
     "updatedBy": "derek"
   },
   {
