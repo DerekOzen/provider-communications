@@ -770,7 +770,7 @@
   },
   {
     "id": "pg-49",
-    "path": "/clipsal-c-bus",
+    "path": "/services/home-automation/clipsal-c-bus",
     "type": "service",
     "title": "Clipsal C-Bus Installation & Programming",
     "seoTitle": "Clipsal C-Bus Installation & Programming",
@@ -781,7 +781,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:37:35.778Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:37:35.778Z",
+    "updatedAt": "2026-12-15T21:54:40.465Z",
     "updatedBy": "derek"
   },
   {
