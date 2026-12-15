@@ -466,7 +466,7 @@
   },
   {
     "id": "pg-30",
-    "path": "/mobile-wireless-telecom",
+    "path": "/services/mobile-wireless-telecom",
     "type": "service",
     "title": "5G Installation, Wireless Upgrades & Mobile Network Builds",
     "seoTitle": "5G Installation, Wireless Upgrades & Mobile Network Builds",
@@ -477,7 +477,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:28.766Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:28.766Z",
+    "updatedAt": "2026-12-15T21:46:34.558Z",
     "updatedBy": "derek"
   },
   {
