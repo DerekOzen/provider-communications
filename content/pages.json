@@ -546,7 +546,7 @@
   },
   {
     "id": "pg-35",
-    "path": "/cisco-router-switch-commissioning",
+    "path": "/services/networking-transmission/cisco-router-switch-commissioning",
     "type": "service",
     "title": "Cisco Router & Switch Commissioning",
     "seoTitle": "Cisco Router & Switch Commissioning",
@@ -557,7 +557,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:43.868Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:36:43.868Z",
+    "updatedAt": "2026-12-15T21:52:30.441Z",
     "updatedBy": "derek"
   },
   {
