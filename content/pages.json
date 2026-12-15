@@ -190,5 +190,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-15T21:35:38.226Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-13",
+    "path": "/critical-infrastructure-communications",
+    "type": "page",
+    "title": "Substation Communications, OPGW & SCADA Networks",
+    "seoTitle": "Substation Communications, OPGW & SCADA Networks",
+    "seoDescription": "OPGW splicing, CDN and SSZ networks, multiplexing, SCADA and teleprotection links for substations, wind, solar and BESS sites. Designed, tested and handed over.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-15T21:35:50.267Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-15T21:35:50.267Z",
+    "updatedBy": "derek"
   }
 ]
