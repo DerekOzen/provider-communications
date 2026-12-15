@@ -914,7 +914,7 @@
   },
   {
     "id": "pg-58",
-    "path": "/rail-transport",
+    "path": "/sectors/rail-transport",
     "type": "industry",
     "title": "Railway Telecommunications, Tunnel Fibre & Rail Radio",
     "seoTitle": "Railway Telecommunications, Tunnel Fibre & Rail Radio",
@@ -925,7 +925,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:38:38.667Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:38:38.667Z",
+    "updatedAt": "2026-12-15T21:55:56.937Z",
     "updatedBy": "derek"
   },
   {
