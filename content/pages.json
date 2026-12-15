@@ -370,7 +370,7 @@
   },
   {
     "id": "pg-24",
-    "path": "/telstra-wideband-fibre",
+    "path": "/services/fibre-optics/telstra-wideband-fibre",
     "type": "service",
     "title": "Telstra Wideband & Fibre Work Book Delivery",
     "seoTitle": "Telstra Wideband & Fibre Work Book Delivery",
@@ -381,7 +381,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:36:07.476Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:40:26.387Z",
+    "updatedAt": "2026-12-15T21:50:24.072Z",
     "updatedBy": "derek"
   },
   {
