@@ -882,7 +882,7 @@
   },
   {
     "id": "pg-56",
-    "path": "/energy-transmission",
+    "path": "/sectors/energy-transmission",
     "type": "industry",
     "title": "Energy Infrastructure Communications for Transmission",
     "seoTitle": "Energy Infrastructure Communications for Transmission",
@@ -893,7 +893,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:38:38.667Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:38:38.667Z",
+    "updatedAt": "2026-12-15T21:55:32.605Z",
     "updatedBy": "derek"
   },
   {
