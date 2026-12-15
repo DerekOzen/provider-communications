@@ -33,7 +33,7 @@
   },
   {
     "id": "pg-3",
-    "path": "/certifications",
+    "path": "/about/certifications",
     "type": "service",
     "title": "ADC Krone, Cisco & Security Licence Certifications",
     "seoTitle": "ADC Krone, Cisco & Security Licence Certifications",
@@ -44,7 +44,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T21:35:12.441Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:40:26.387Z",
+    "updatedAt": "2026-12-15T21:44:19.066Z",
     "updatedBy": "derek"
   },
   {
