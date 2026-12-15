@@ -35,7 +35,7 @@
   {
     "id": "pg-3",
     "path": "/about/certifications",
-    "type": "service",
+    "type": "page",
     "title": "ADC Krone, Cisco & Security Licence Certifications",
     "seoTitle": "ADC Krone, Cisco & Security Licence Certifications",
     "seoDescription": "ADC Krone Master Installer and Designer, Cisco, accredited OTDR reporting, Telstra fibre splicing, C-Bus, KNX, Inner Range Integriti and our NSW licence.",
@@ -45,8 +45,9 @@
     "status": "published",
     "createdAt": "2026-12-15T21:35:12.441Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T22:15:27.908Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T22:17:16.399Z",
+    "updatedBy": "derek",
+    "category": "About"
   },
   {
     "id": "pg-4",
@@ -84,7 +85,7 @@
   {
     "id": "pg-6",
     "path": "/about/leadership",
-    "type": "service",
+    "type": "page",
     "title": "Leadership: Yavuz Kaya & Kaan Kaya | Provider Communications",
     "seoTitle": "Leadership: Yavuz Kaya & Kaan Kaya | Provider Communications",
     "seoDescription": "Meet founder and Managing Director Yavuz Kaya and Managing Partner Kaan Kaya, who lead Provider Communications across Australia, the UAE and Saudi Arabia.",
@@ -94,8 +95,9 @@
     "status": "published",
     "createdAt": "2026-12-15T21:35:12.441Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T22:15:27.908Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T22:17:16.399Z",
+    "updatedBy": "derek",
+    "category": "About"
   },
   {
     "id": "pg-7",
@@ -116,7 +118,7 @@
   {
     "id": "pg-8",
     "path": "/about/safety-quality",
-    "type": "service",
+    "type": "page",
     "title": "Safety & Quality: Zero LTIs, Verified Workmanship",
     "seoTitle": "Safety & Quality: Zero LTIs, Verified Workmanship",
     "seoDescription": "How Provider Communications delivers safely and proves quality: zero LTIs on major programs, over 98% first-pass acceptance and traceable fibre test reports.",
@@ -126,8 +128,9 @@
     "status": "published",
     "createdAt": "2026-12-15T21:35:12.441Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T22:15:27.908Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-15T22:17:16.399Z",
+    "updatedBy": "derek",
+    "category": "About"
   },
   {
     "id": "pg-9",
