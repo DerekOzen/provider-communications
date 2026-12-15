@@ -1157,7 +1157,7 @@
   },
   {
     "id": "pg-73",
-    "path": "/broadmeadows-opgw-testing",
+    "path": "/projects/broadmeadows-opgw-testing",
     "type": "projects",
     "title": "Broadmeadows OPGW Drum & Network Testing | Case Study",
     "seoTitle": "Broadmeadows OPGW Drum & Network Testing | Case Study",
@@ -1169,7 +1169,7 @@
     "category": "Projects",
     "createdAt": "2026-12-15T21:39:14.678Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-15T21:39:14.678Z",
+    "updatedAt": "2026-12-15T21:58:42.159Z",
     "updatedBy": "derek"
   },
   {
