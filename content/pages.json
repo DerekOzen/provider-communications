@@ -386,7 +386,7 @@
   },
   {
     "id": "pg-26",
-    "path": "/services/4g-5g-installation-commissioning",
+    "path": "/services/mobile-wireless-telecom/4g-5g-installation-commissioning",
     "type": "service",
     "title": "3G, 4G & 5G Site Installation & Commissioning",
     "seoTitle": "3G, 4G & 5G Site Installation & Commissioning",
@@ -397,12 +397,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:11:50.646Z",
+    "updatedAt": "2026-12-16T12:17:18.290Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-27",
-    "path": "/services/call-testing-integration",
+    "path": "/services/mobile-wireless-telecom/call-testing-integration",
     "type": "service",
     "title": "Call Testing & Integration: Ericsson RBS and SIU",
     "seoTitle": "Call Testing & Integration: Ericsson RBS and SIU",
@@ -413,12 +413,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:11:50.646Z",
+    "updatedAt": "2026-12-16T12:17:18.290Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-28",
-    "path": "/services/copper-certification-testing",
+    "path": "/services/mobile-wireless-telecom/copper-certification-testing",
     "type": "service",
     "title": "Copper Cable Certification Testing with Fluke",
     "seoTitle": "Copper Cable Certification Testing with Fluke",
@@ -429,12 +429,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:11:50.646Z",
+    "updatedAt": "2026-12-16T12:17:18.290Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-29",
-    "path": "/services/ethernet-bert-testing",
+    "path": "/services/mobile-wireless-telecom/ethernet-bert-testing",
     "type": "service",
     "title": "Ethernet RFC 2544 & BERT Testing of SDH Circuits",
     "seoTitle": "Ethernet RFC 2544 & BERT Testing of SDH Circuits",
@@ -445,12 +445,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:11:50.646Z",
+    "updatedAt": "2026-12-16T12:17:18.290Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-30",
-    "path": "/services/microwave-radio-installation",
+    "path": "/services/mobile-wireless-telecom/microwave-radio-installation",
     "type": "service",
     "title": "Microwave & Radio Equipment Installation",
     "seoTitle": "Microwave & Radio Equipment Installation",
@@ -461,7 +461,7 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:11:50.646Z",
+    "updatedAt": "2026-12-16T12:17:18.290Z",
     "updatedBy": "derek"
   },
   {
@@ -482,7 +482,7 @@
   },
   {
     "id": "pg-32",
-    "path": "/services/rf-sweep-pim-testing",
+    "path": "/services/mobile-wireless-telecom/rf-sweep-pim-testing",
     "type": "service",
     "title": "RF Sweep & PIM Testing for Mobile Sites",
     "seoTitle": "RF Sweep & PIM Testing for Mobile Sites",
@@ -493,12 +493,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:11:50.646Z",
+    "updatedAt": "2026-12-16T12:17:18.290Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-33",
-    "path": "/services/small-cell-installation",
+    "path": "/services/mobile-wireless-telecom/small-cell-installation",
     "type": "service",
     "title": "Small Cell Installation for Telstra Networks",
     "seoTitle": "Small Cell Installation for Telstra Networks",
@@ -509,12 +509,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:11:50.646Z",
+    "updatedAt": "2026-12-16T12:17:18.290Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-34",
-    "path": "/services/telecommunications-electrical-installations",
+    "path": "/services/mobile-wireless-telecom/telecommunications-electrical-installations",
     "type": "service",
     "title": "AC/DC Electrical Installs & Upgrades for Telco Sites",
     "seoTitle": "AC/DC Electrical Installs & Upgrades for Telco Sites",
@@ -525,12 +525,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:11:50.646Z",
+    "updatedAt": "2026-12-16T12:17:18.290Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-35",
-    "path": "/services/telecommunications-rigging",
+    "path": "/services/mobile-wireless-telecom/telecommunications-rigging",
     "type": "service",
     "title": "Telecommunications Rigging & Tower Work",
     "seoTitle": "Telecommunications Rigging & Tower Work",
@@ -541,7 +541,7 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:11:50.646Z",
+    "updatedAt": "2026-12-16T12:17:18.290Z",
     "updatedBy": "derek"
   },
   {
