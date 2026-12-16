@@ -722,7 +722,7 @@
   },
   {
     "id": "pg-47",
-    "path": "/services/design-management",
+    "path": "/services/engineering-project-design-management/design-management",
     "type": "service",
     "title": "Design Management for Telecom & Security Projects",
     "seoTitle": "Design Management for Telecom & Security Projects",
@@ -733,7 +733,7 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:02.069Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:11:50.646Z",
+    "updatedAt": "2026-12-16T12:18:24.383Z",
     "updatedBy": "derek"
   },
   {
@@ -754,7 +754,7 @@
   },
   {
     "id": "pg-49",
-    "path": "/services/telecommunications-project-management",
+    "path": "/services/engineering-project-design-management/telecommunications-project-management",
     "type": "service",
     "title": "Telecommunications Project Management Services",
     "seoTitle": "Telecommunications Project Management Services",
@@ -765,7 +765,7 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:02.069Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:11:50.646Z",
+    "updatedAt": "2026-12-16T12:18:24.383Z",
     "updatedBy": "derek"
   },
   {
