@@ -194,7 +194,7 @@
   },
   {
     "id": "pg-14",
-    "path": "/critical-infrastructure-communications",
+    "path": "/services/critical-infrastructure-communications",
     "type": "service",
     "title": "Substation Communications, OPGW & SCADA Networks",
     "seoTitle": "Substation Communications, OPGW & SCADA Networks",
@@ -205,12 +205,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:05.962Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:05.962Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-15",
-    "path": "/asbestos-pit-remediation",
+    "path": "/services/asbestos-pit-remediation",
     "type": "service",
     "title": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
     "seoTitle": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
@@ -221,12 +221,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:52.461Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:52.461Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-16",
-    "path": "/fibre-design-hauling",
+    "path": "/services/fibre-design-hauling",
     "type": "service",
     "title": "Fibre Network Design & Cable Hauling Services",
     "seoTitle": "Fibre Network Design & Cable Hauling Services",
@@ -237,12 +237,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:52.461Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:52.461Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-17",
-    "path": "/fibre-fault-finding-repairs",
+    "path": "/services/fibre-fault-finding-repairs",
     "type": "service",
     "title": "Fibre Fault Finding & Dig-Down Repairs",
     "seoTitle": "Fibre Fault Finding & Dig-Down Repairs",
@@ -253,12 +253,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:52.461Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:52.461Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-18",
-    "path": "/fibre-optics",
+    "path": "/services/fibre-optics",
     "type": "service",
     "title": "Fibre Optic Installation, Splicing & Testing Services",
     "seoTitle": "Fibre Optic Installation, Splicing & Testing Services",
@@ -269,12 +269,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:52.461Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:52.461Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-19",
-    "path": "/fibre-optic-testing",
+    "path": "/services/fibre-optic-testing",
     "type": "service",
     "title": "Fibre Optic Testing | OTDR & Insertion Loss",
     "seoTitle": "Fibre Optic Testing | OTDR & Insertion Loss",
@@ -285,12 +285,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:52.461Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:52.461Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-20",
-    "path": "/fibre-splicing",
+    "path": "/services/fibre-splicing",
     "type": "service",
     "title": "Fibre Splicing Services: Fusion & Mechanical",
     "seoTitle": "Fibre Splicing Services: Fusion & Mechanical",
@@ -301,12 +301,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:52.461Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:52.461Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-21",
-    "path": "/mtx-builds",
+    "path": "/services/mtx-builds",
     "type": "service",
     "title": "MTX Builds: Mobile Telephone Exchange Fit-Out",
     "seoTitle": "MTX Builds: Mobile Telephone Exchange Fit-Out",
@@ -317,12 +317,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:52.461Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:52.461Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-22",
-    "path": "/nbn-installation-civil-works",
+    "path": "/services/nbn-installation-civil-works",
     "type": "service",
     "title": "NBN Installation & Civil Works Contractor",
     "seoTitle": "NBN Installation & Civil Works Contractor",
@@ -333,12 +333,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:52.461Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:52.461Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-23",
-    "path": "/pit-and-pipe-installation",
+    "path": "/services/pit-and-pipe-installation",
     "type": "service",
     "title": "Pit and Pipe Installation for Telecommunications",
     "seoTitle": "Pit and Pipe Installation for Telecommunications",
@@ -349,12 +349,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:52.461Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:52.461Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-24",
-    "path": "/telecommunications-civil-works",
+    "path": "/services/telecommunications-civil-works",
     "type": "service",
     "title": "Telecommunications Civil Works: Trenching & Boring",
     "seoTitle": "Telecommunications Civil Works: Trenching & Boring",
@@ -365,12 +365,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:52.461Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:52.461Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-25",
-    "path": "/telstra-wideband-fibre",
+    "path": "/services/telstra-wideband-fibre",
     "type": "service",
     "title": "Telstra Wideband & Fibre Work Book Delivery",
     "seoTitle": "Telstra Wideband & Fibre Work Book Delivery",
@@ -381,12 +381,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:07:52.461Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:07:52.461Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-26",
-    "path": "/4g-5g-installation-commissioning",
+    "path": "/services/4g-5g-installation-commissioning",
     "type": "service",
     "title": "3G, 4G & 5G Site Installation & Commissioning",
     "seoTitle": "3G, 4G & 5G Site Installation & Commissioning",
@@ -397,12 +397,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:07.383Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-27",
-    "path": "/call-testing-integration",
+    "path": "/services/call-testing-integration",
     "type": "service",
     "title": "Call Testing & Integration: Ericsson RBS and SIU",
     "seoTitle": "Call Testing & Integration: Ericsson RBS and SIU",
@@ -413,12 +413,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:07.383Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-28",
-    "path": "/copper-certification-testing",
+    "path": "/services/copper-certification-testing",
     "type": "service",
     "title": "Copper Cable Certification Testing with Fluke",
     "seoTitle": "Copper Cable Certification Testing with Fluke",
@@ -429,12 +429,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:07.383Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-29",
-    "path": "/ethernet-bert-testing",
+    "path": "/services/ethernet-bert-testing",
     "type": "service",
     "title": "Ethernet RFC 2544 & BERT Testing of SDH Circuits",
     "seoTitle": "Ethernet RFC 2544 & BERT Testing of SDH Circuits",
@@ -445,12 +445,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:07.383Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-30",
-    "path": "/microwave-radio-installation",
+    "path": "/services/microwave-radio-installation",
     "type": "service",
     "title": "Microwave & Radio Equipment Installation",
     "seoTitle": "Microwave & Radio Equipment Installation",
@@ -461,12 +461,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:07.383Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-31",
-    "path": "/mobile-wireless-telecom",
+    "path": "/services/mobile-wireless-telecom",
     "type": "service",
     "title": "5G Installation, Wireless Upgrades & Mobile Network Builds",
     "seoTitle": "5G Installation, Wireless Upgrades & Mobile Network Builds",
@@ -477,12 +477,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:07.383Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-32",
-    "path": "/rf-sweep-pim-testing",
+    "path": "/services/rf-sweep-pim-testing",
     "type": "service",
     "title": "RF Sweep & PIM Testing for Mobile Sites",
     "seoTitle": "RF Sweep & PIM Testing for Mobile Sites",
@@ -493,12 +493,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:07.383Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-33",
-    "path": "/small-cell-installation",
+    "path": "/services/small-cell-installation",
     "type": "service",
     "title": "Small Cell Installation for Telstra Networks",
     "seoTitle": "Small Cell Installation for Telstra Networks",
@@ -509,12 +509,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:07.383Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-34",
-    "path": "/telecommunications-electrical-installations",
+    "path": "/services/telecommunications-electrical-installations",
     "type": "service",
     "title": "AC/DC Electrical Installs & Upgrades for Telco Sites",
     "seoTitle": "AC/DC Electrical Installs & Upgrades for Telco Sites",
@@ -525,12 +525,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:07.383Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-35",
-    "path": "/telecommunications-rigging",
+    "path": "/services/telecommunications-rigging",
     "type": "service",
     "title": "Telecommunications Rigging & Tower Work",
     "seoTitle": "Telecommunications Rigging & Tower Work",
@@ -541,12 +541,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:07.383Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:07.383Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-36",
-    "path": "/cisco-router-switch-commissioning",
+    "path": "/services/cisco-router-switch-commissioning",
     "type": "service",
     "title": "Cisco Router & Switch Commissioning",
     "seoTitle": "Cisco Router & Switch Commissioning",
@@ -557,12 +557,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:22.421Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:22.421Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-37",
-    "path": "/lan-wan-networking",
+    "path": "/services/lan-wan-networking",
     "type": "service",
     "title": "Wired & Wireless Networking: LAN, WAN and TCP/IP",
     "seoTitle": "Wired & Wireless Networking: LAN, WAN and TCP/IP",
@@ -573,12 +573,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:22.421Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:22.421Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-38",
-    "path": "/networking-transmission",
+    "path": "/services/networking-transmission",
     "type": "service",
     "title": "Structured Cabling, Networking & Transmission Systems",
     "seoTitle": "Structured Cabling, Networking & Transmission Systems",
@@ -589,12 +589,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:22.421Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:22.421Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-39",
-    "path": "/pdh-sdh-transmission",
+    "path": "/services/pdh-sdh-transmission",
     "type": "service",
     "title": "PDH & SDH Transmission Equipment Installation",
     "seoTitle": "PDH & SDH Transmission Equipment Installation",
@@ -605,12 +605,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:22.421Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:22.421Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-40",
-    "path": "/remote-access-solutions",
+    "path": "/services/remote-access-solutions",
     "type": "service",
     "title": "Remote Access Solutions for Sites & Networks",
     "seoTitle": "Remote Access Solutions for Sites & Networks",
@@ -621,12 +621,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:22.421Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:22.421Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-41",
-    "path": "/voice-data-cabling",
+    "path": "/services/voice-data-cabling",
     "type": "service",
     "title": "Voice & Data Cabling: Cat 6 and Cat 6A",
     "seoTitle": "Voice & Data Cabling: Cat 6 and Cat 6A",
@@ -637,12 +637,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:22.421Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:22.421Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-42",
-    "path": "/access-control-systems",
+    "path": "/services/access-control-systems",
     "type": "service",
     "title": "Access Control Systems: Cards, Readers & Intercoms",
     "seoTitle": "Access Control Systems: Cards, Readers & Intercoms",
@@ -653,12 +653,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:36.333Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:36.333Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-43",
-    "path": "/cctv-access-control",
+    "path": "/services/cctv-access-control",
     "type": "service",
     "title": "CCTV Installation & Electronic Security for Business",
     "seoTitle": "CCTV Installation & Electronic Security for Business",
@@ -669,12 +669,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:36.333Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:36.333Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-44",
-    "path": "/security-installation-commissioning",
+    "path": "/services/security-installation-commissioning",
     "type": "service",
     "title": "Security System Installation & Commissioning",
     "seoTitle": "Security System Installation & Commissioning",
@@ -685,12 +685,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:36.333Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:36.333Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-45",
-    "path": "/security-system-design",
+    "path": "/services/security-system-design",
     "type": "service",
     "title": "Security System Design & Supply for Commercial Sites",
     "seoTitle": "Security System Design & Supply for Commercial Sites",
@@ -701,12 +701,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:36.333Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:36.333Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-46",
-    "path": "/solar-cctv-site-security",
+    "path": "/services/solar-cctv-site-security",
     "type": "service",
     "title": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
     "seoTitle": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
@@ -717,12 +717,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:08:48.788Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:08:48.788Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-47",
-    "path": "/design-management",
+    "path": "/services/design-management",
     "type": "service",
     "title": "Design Management for Telecom & Security Projects",
     "seoTitle": "Design Management for Telecom & Security Projects",
@@ -733,12 +733,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:02.069Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:09:02.069Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-48",
-    "path": "/engineering-project-design-management",
+    "path": "/services/engineering-project-design-management",
     "type": "service",
     "title": "Telecommunications Engineering & Project Management",
     "seoTitle": "Telecommunications Engineering & Project Management",
@@ -749,12 +749,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:02.069Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:09:02.069Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-49",
-    "path": "/telecommunications-project-management",
+    "path": "/services/telecommunications-project-management",
     "type": "service",
     "title": "Telecommunications Project Management Services",
     "seoTitle": "Telecommunications Project Management Services",
@@ -765,12 +765,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:02.069Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:09:02.069Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-50",
-    "path": "/clipsal-c-bus",
+    "path": "/services/clipsal-c-bus",
     "type": "service",
     "title": "Clipsal C-Bus Installation & Programming",
     "seoTitle": "Clipsal C-Bus Installation & Programming",
@@ -781,12 +781,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:15.451Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:09:15.451Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-51",
-    "path": "/gate-automation",
+    "path": "/services/gate-automation",
     "type": "service",
     "title": "Gate Automation: Motors, Intercoms & Access",
     "seoTitle": "Gate Automation: Motors, Intercoms & Access",
@@ -797,12 +797,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:15.451Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:09:15.451Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-52",
-    "path": "/home-automation",
+    "path": "/services/home-automation",
     "type": "service",
     "title": "Home & Building Automation | C-Bus & KNX Certified",
     "seoTitle": "Home & Building Automation | C-Bus & KNX Certified",
@@ -813,12 +813,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:15.451Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:09:15.451Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-53",
-    "path": "/building-management-systems",
+    "path": "/services/building-management-systems",
     "type": "service",
     "title": "Building Management Systems (BMS) Design & Integration",
     "seoTitle": "Building Management Systems (BMS) Design & Integration",
@@ -829,12 +829,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:28.718Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:09:28.718Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-54",
-    "path": "/fire-alarm-commissioning",
+    "path": "/services/fire-alarm-commissioning",
     "type": "service",
     "title": "Fire Alarm Commissioning, Testing & Handover",
     "seoTitle": "Fire Alarm Commissioning, Testing & Handover",
@@ -845,12 +845,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:41.498Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:09:41.498Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-55",
-    "path": "/fire-alarm-design-supply",
+    "path": "/services/fire-alarm-design-supply",
     "type": "service",
     "title": "Fire Alarm Design & Supply for Buildings",
     "seoTitle": "Fire Alarm Design & Supply for Buildings",
@@ -861,12 +861,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:41.498Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:09:41.498Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-56",
-    "path": "/fire-alarm-systems",
+    "path": "/services/fire-alarm-systems",
     "type": "service",
     "title": "Fire Alarm Installation, Design & Commissioning",
     "seoTitle": "Fire Alarm Installation, Design & Commissioning",
@@ -877,7 +877,7 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:09:41.498Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:09:41.498Z",
+    "updatedAt": "2026-12-16T12:11:50.646Z",
     "updatedBy": "derek"
   },
   {
