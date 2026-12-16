@@ -232,16 +232,16 @@
   },
   {
     "from": "/certifications",
-    "to": "https://providercommunications.com/about/certifications",
+    "to": "/about/certifications",
     "code": 301,
-    "at": "2026-12-08T00:38:01.137Z",
+    "at": "2026-12-16T12:14:13.629Z",
     "fromRaw": "/certifications"
   },
   {
     "from": "/safety-quality",
     "to": "/about/safety-quality",
     "code": 301,
-    "at": "2026-12-08T00:22:34.607Z",
+    "at": "2026-12-16T12:14:13.629Z",
     "fromRaw": "/safety-quality"
   },
   {
@@ -269,7 +269,7 @@
     "from": "/leadership",
     "to": "/about/leadership",
     "code": 301,
-    "at": "2026-12-08T00:28:27.670Z",
+    "at": "2026-12-16T12:14:13.629Z",
     "fromRaw": "/leadership"
   },
   {
