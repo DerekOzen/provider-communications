@@ -719,5 +719,53 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-16T12:08:48.788Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-47",
+    "path": "/design-management",
+    "type": "service",
+    "title": "Design Management for Telecom & Security Projects",
+    "seoTitle": "Design Management for Telecom & Security Projects",
+    "seoDescription": "Design management for telecommunications and security projects: design development to IFC, reviews, RFIs, change control and as-built documentation.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-16T12:09:02.069Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-16T12:09:02.069Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-48",
+    "path": "/engineering-project-design-management",
+    "type": "service",
+    "title": "Telecommunications Engineering & Project Management",
+    "seoTitle": "Telecommunications Engineering & Project Management",
+    "seoDescription": "Telecommunications engineering and project management: site surveys, design coordination, test plans, FAT and SAT, as-builts, O&M manuals and training.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-16T12:09:02.069Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-16T12:09:02.069Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-49",
+    "path": "/telecommunications-project-management",
+    "type": "service",
+    "title": "Telecommunications Project Management Services",
+    "seoTitle": "Telecommunications Project Management Services",
+    "seoDescription": "Telecommunications project management for energy, rail, carrier and building projects: planning, coordination, safety, quality and handover.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-16T12:09:02.069Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-16T12:09:02.069Z",
+    "updatedBy": "derek"
   }
 ]
