@@ -1106,7 +1106,7 @@
   },
   {
     "id": "pg-71",
-    "path": "/5g-network-modernisation",
+    "path": "/projects/5g-network-modernisation",
     "type": "location",
     "title": "Telstra 5G Network Modernisation, NSW | Case Study",
     "seoTitle": "Telstra 5G Network Modernisation, NSW | Case Study",
@@ -1117,12 +1117,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-72",
-    "path": "/arkhaus-lidcombe",
+    "path": "/projects/arkhaus-lidcombe",
     "type": "location",
     "title": "ARKHAUS Lidcombe Smart Home & Networking | Case Study",
     "seoTitle": "ARKHAUS Lidcombe Smart Home & Networking | Case Study",
@@ -1133,12 +1133,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-73",
-    "path": "/bellambi-heights-bess",
+    "path": "/projects/bellambi-heights-bess",
     "type": "location",
     "title": "Bellambi Heights BESS Security & Comms | Case Study",
     "seoTitle": "Bellambi Heights BESS Security & Comms | Case Study",
@@ -1149,12 +1149,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-74",
-    "path": "/broadmeadows-opgw-testing",
+    "path": "/projects/broadmeadows-opgw-testing",
     "type": "location",
     "title": "Broadmeadows OPGW Drum & Network Testing | Case Study",
     "seoTitle": "Broadmeadows OPGW Drum & Network Testing | Case Study",
@@ -1165,12 +1165,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-75",
-    "path": "/collector-wind-farm",
+    "path": "/projects/collector-wind-farm",
     "type": "location",
     "title": "Collector Wind Farm OPGW & Fibre Works | Case Study",
     "seoTitle": "Collector Wind Farm OPGW & Fibre Works | Case Study",
@@ -1181,12 +1181,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-76",
-    "path": "/cyient-telstra-small-cell",
+    "path": "/projects/cyient-telstra-small-cell",
     "type": "location",
     "title": "Cyient Telstra Small Cell & 5G Upgrade Works",
     "seoTitle": "Cyient Telstra Small Cell & 5G Upgrade Works",
@@ -1197,12 +1197,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-77",
-    "path": "/downer-telstra-wideband",
+    "path": "/projects/downer-telstra-wideband",
     "type": "location",
     "title": "Downer Telstra Wideband Fibre Project",
     "seoTitle": "Downer Telstra Wideband Fibre Project",
@@ -1213,12 +1213,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-78",
-    "path": "/ericsson-4g-5g-network-upgrades",
+    "path": "/projects/ericsson-4g-5g-network-upgrades",
     "type": "location",
     "title": "Ericsson Wireless Works for Telstra, Optus & Vodafone",
     "seoTitle": "Ericsson Wireless Works for Telstra, Optus & Vodafone",
@@ -1229,12 +1229,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-79",
-    "path": "/gunnedah-east-substation",
+    "path": "/projects/gunnedah-east-substation",
     "type": "location",
     "title": "Gunnedah East Substation OPGW & Drum Testing | Case Study",
     "seoTitle": "Gunnedah East Substation OPGW & Drum Testing | Case Study",
@@ -1245,12 +1245,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-80",
-    "path": "/humelink-west",
+    "path": "/projects/humelink-west",
     "type": "location",
     "title": "HumeLink West Fibre Works at Maragle & Gugaa | Case Study",
     "seoTitle": "HumeLink West Fibre Works at Maragle & Gugaa | Case Study",
@@ -1261,12 +1261,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-81",
-    "path": "/kordia-5g-network-upgrades",
+    "path": "/projects/kordia-5g-network-upgrades",
     "type": "location",
     "title": "Kordia Telstra & Optus 5G Wireless Upgrades",
     "seoTitle": "Kordia Telstra & Optus 5G Wireless Upgrades",
@@ -1277,12 +1277,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-82",
-    "path": "/kuehne-nagel-eastern-creek",
+    "path": "/projects/kuehne-nagel-eastern-creek",
     "type": "location",
     "title": "Kuehne+Nagel Eastern Creek CCTV & Access | Case Study",
     "seoTitle": "Kuehne+Nagel Eastern Creek CCTV & Access | Case Study",
@@ -1293,12 +1293,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-83",
-    "path": "/mobile-black-spot-program",
+    "path": "/projects/mobile-black-spot-program",
     "type": "location",
     "title": "Telstra Central Coast Mobile Black Spot Project | UGL",
     "seoTitle": "Telstra Central Coast Mobile Black Spot Project | UGL",
@@ -1309,12 +1309,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-84",
-    "path": "/national-telecommunications-program",
+    "path": "/projects/national-telecommunications-program",
     "type": "location",
     "title": "National Telco & NBN Subcontracting Program | Since 2011",
     "seoTitle": "National Telco & NBN Subcontracting Program | Since 2011",
@@ -1325,12 +1325,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-85",
-    "path": "/project-energyconnect",
+    "path": "/projects/project-energyconnect",
     "type": "location",
     "title": "Project EnergyConnect Fibre & OPGW Works | Case Study",
     "seoTitle": "Project EnergyConnect Fibre & OPGW Works | Case Study",
@@ -1341,7 +1341,7 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
@@ -1362,7 +1362,7 @@
   },
   {
     "id": "pg-87",
-    "path": "/service-stream-nbn-bdod",
+    "path": "/projects/service-stream-nbn-bdod",
     "type": "location",
     "title": "Service Stream NBN BDOD, ODM & Wideband Works",
     "seoTitle": "Service Stream NBN BDOD, ODM & Wideband Works",
@@ -1373,12 +1373,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-88",
-    "path": "/sydney-metro-northwest",
+    "path": "/projects/sydney-metro-northwest",
     "type": "location",
     "title": "Sydney Metro Northwest Tunnel Fibre Works | Case Study",
     "seoTitle": "Sydney Metro Northwest Tunnel Fibre Works | Case Study",
@@ -1389,12 +1389,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-89",
-    "path": "/sydney-water-rouse-hill",
+    "path": "/projects/sydney-water-rouse-hill",
     "type": "location",
     "title": "Sydney Water Rouse Hill Fibre Installation | Case Study",
     "seoTitle": "Sydney Water Rouse Hill Fibre Installation | Case Study",
@@ -1405,12 +1405,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-90",
-    "path": "/tech2-tpg-optical-fibre",
+    "path": "/projects/tech2-tpg-optical-fibre",
     "type": "location",
     "title": "Tech2 TPG Optical Fibre Works | Case Study",
     "seoTitle": "Tech2 TPG Optical Fibre Works | Case Study",
@@ -1421,12 +1421,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-91",
-    "path": "/transgrid-communications-program",
+    "path": "/projects/transgrid-communications-program",
     "type": "location",
     "title": "Transgrid Communications Infrastructure Program | NSW",
     "seoTitle": "Transgrid Communications Infrastructure Program | NSW",
@@ -1437,12 +1437,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-92",
-    "path": "/ugl-multi-sector-program",
+    "path": "/projects/ugl-multi-sector-program",
     "type": "location",
     "title": "UGL Communications Program | Rail, Energy & Water",
     "seoTitle": "UGL Communications Program | Rail, Energy & Water",
@@ -1453,12 +1453,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-93",
-    "path": "/ugl-multi-site-utility-infrastructure",
+    "path": "/projects/ugl-multi-site-utility-infrastructure",
     "type": "location",
     "title": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
     "seoTitle": "Shoalhaven Water & Armidale Metz Fibre Works | Case Study",
@@ -1469,12 +1469,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-94",
-    "path": "/uralla-substation",
+    "path": "/projects/uralla-substation",
     "type": "location",
     "title": "Uralla Substation CDN, MUX & Fibre Works | Case Study",
     "seoTitle": "Uralla Substation CDN, MUX & Fibre Works | Case Study",
@@ -1485,12 +1485,12 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-95",
-    "path": "/ventia-visionstream-telstra-optus-nbn",
+    "path": "/projects/ventia-visionstream-telstra-optus-nbn",
     "type": "location",
     "title": "Ventia (VisionStream) Telstra, Optus & NBN Works",
     "seoTitle": "Ventia (VisionStream) Telstra, Optus & NBN Works",
@@ -1501,7 +1501,7 @@
     "status": "draft",
     "createdAt": "2026-12-16T12:10:46.749Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T12:10:46.749Z",
+    "updatedAt": "2026-12-16T12:15:05.903Z",
     "updatedBy": "derek"
   },
   {
