@@ -1903,5 +1903,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T13:00:03.466Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-145",
+    "path": "/engineering-project-design-management",
+    "type": "service",
+    "title": "Telecommunications Engineering & Project Management",
+    "seoTitle": "Telecommunications Engineering & Project Management",
+    "seoDescription": "Telecommunications engineering and project management: site surveys, design coordination, test plans, FAT and SAT, as-builts, O&M manuals and training.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T13:00:29.715Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T13:00:29.715Z",
+    "updatedBy": "derek"
   }
 ]
