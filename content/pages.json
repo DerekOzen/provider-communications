@@ -1543,11 +1543,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "deleted",
+    "status": "draft",
     "category": "Projects",
     "createdAt": "2026-12-17T10:28:06.162Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T12:50:48.196Z",
+    "updatedAt": "2026-12-17T12:52:17.222Z",
     "updatedBy": "derek",
     "isHome": false
   },
