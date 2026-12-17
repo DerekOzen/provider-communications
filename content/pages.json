@@ -1921,12 +1921,13 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T10:28:06.162Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T10:36:07.564Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T11:08:35.572Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-129",
