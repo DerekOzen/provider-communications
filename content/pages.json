@@ -834,7 +834,7 @@
   },
   {
     "id": "pg-54",
-    "path": "/fire-alarm-commissioning",
+    "path": "/services/fire-alarm-systems/fire-alarm-commissioning",
     "type": "service",
     "title": "Fire Alarm Commissioning, Testing & Handover",
     "seoTitle": "Fire Alarm Commissioning, Testing & Handover",
@@ -845,12 +845,12 @@
     "status": "draft",
     "createdAt": "2026-12-17T01:44:34.435Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:44:34.435Z",
+    "updatedAt": "2026-12-17T01:49:59.475Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-55",
-    "path": "/fire-alarm-design-supply",
+    "path": "/services/fire-alarm-systems/fire-alarm-design-supply",
     "type": "service",
     "title": "Fire Alarm Design & Supply for Buildings",
     "seoTitle": "Fire Alarm Design & Supply for Buildings",
@@ -861,7 +861,7 @@
     "status": "draft",
     "createdAt": "2026-12-17T01:44:34.435Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:44:34.435Z",
+    "updatedAt": "2026-12-17T01:49:59.475Z",
     "updatedBy": "derek"
   },
   {
