@@ -2528,7 +2528,7 @@
   },
   {
     "id": "pg-181",
-    "path": "/20-cctv-access-control",
+    "path": "/services/cctv-access-control",
     "type": "page",
     "title": "CCTV Installation & Electronic Security for Business",
     "seoTitle": "CCTV Installation & Electronic Security for Business",
@@ -2536,11 +2536,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:55:20.221Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-182",
