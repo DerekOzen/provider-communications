@@ -1738,10 +1738,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-17T09:19:40.781Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T09:19:40.781Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T09:26:19.741Z",
+    "updatedBy": "derek",
+    "isHome": false
   }
 ]
