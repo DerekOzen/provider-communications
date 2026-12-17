@@ -703,5 +703,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T01:43:26.404Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-46",
+    "path": "/solar-cctv-site-security",
+    "type": "service",
+    "title": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
+    "seoTitle": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
+    "seoDescription": "Off-grid solar CCTV for construction and remote sites: people and vehicle detection, deterrence, video verification and remote connectivity. Buy or rent.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T01:43:39.982Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T01:43:39.982Z",
+    "updatedBy": "derek"
   }
 ]
