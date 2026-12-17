@@ -1924,7 +1924,7 @@
   },
   {
     "id": "pg-146",
-    "path": "/fibre-optics",
+    "path": "/services/fibre-optics",
     "type": "service",
     "title": "Fibre Optic Installation, Splicing & Testing Services",
     "seoTitle": "Fibre Optic Installation, Splicing & Testing Services",
@@ -1932,10 +1932,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T13:04:09.540Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T13:04:09.540Z",
+    "updatedAt": "2026-12-17T13:05:11.752Z",
     "updatedBy": "derek"
   }
 ]
