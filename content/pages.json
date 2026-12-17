@@ -1666,12 +1666,13 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-17T12:40:14.689Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T12:42:20.180Z",
+    "updatedAt": "2026-12-17T14:41:01.563Z",
     "updatedBy": "derek",
-    "category": "About"
+    "category": "About",
+    "isHome": false
   },
   {
     "id": "pg-120",
