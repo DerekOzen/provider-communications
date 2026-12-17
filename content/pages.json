@@ -1803,7 +1803,7 @@
   },
   {
     "id": "pg-122",
-    "path": "/kordia-5g-network-upgrades",
+    "path": "/projects/kordia-5g-network-upgrades",
     "type": "projects",
     "title": "Kordia Telstra & Optus 5G Wireless Upgrades",
     "seoTitle": "Kordia Telstra & Optus 5G Wireless Upgrades",
@@ -1811,11 +1811,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "category": "Projects",
     "createdAt": "2026-12-17T10:28:06.162Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T10:28:06.162Z",
+    "updatedAt": "2026-12-17T10:33:30.193Z",
     "updatedBy": "derek"
   },
   {
