@@ -2196,7 +2196,7 @@
   },
   {
     "id": "pg-162",
-    "path": "/01-capability-statement",
+    "path": "/capability-statement",
     "type": "page",
     "title": "Capability Statement (PDF) | Provider Communications",
     "seoTitle": "Capability Statement (PDF) | Provider Communications",
@@ -2204,10 +2204,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
+    "updatedAt": "2026-12-17T14:41:14.623Z",
     "updatedBy": "derek"
   },
   {
