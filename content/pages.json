@@ -1741,10 +1741,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T08:25:17.100Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T08:25:17.100Z",
+    "updatedAt": "2026-12-17T08:25:31.768Z",
     "updatedBy": "derek"
   }
 ]
