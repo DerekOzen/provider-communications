@@ -1583,11 +1583,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-17T11:05:43.710Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T11:07:31.655Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T12:58:52.285Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-131",
