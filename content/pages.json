@@ -1856,7 +1856,7 @@
   },
   {
     "id": "pg-125",
-    "path": "/service-stream-nbn-bdod",
+    "path": "/projects/service-stream-nbn-bdod",
     "type": "projects",
     "title": "Service Stream NBN BDOD, ODM & Wideband Works",
     "seoTitle": "Service Stream NBN BDOD, ODM & Wideband Works",
@@ -1864,11 +1864,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "category": "Projects",
     "createdAt": "2026-12-17T10:28:06.162Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T10:28:06.162Z",
+    "updatedAt": "2026-12-17T10:34:36.695Z",
     "updatedBy": "derek"
   },
   {
