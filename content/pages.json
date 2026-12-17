@@ -1736,5 +1736,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T12:43:14.780Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-128",
+    "path": "/united-arab-emirates",
+    "type": "location",
+    "title": "Smart Villas, Security & BMS in the UAE | Provider",
+    "seoTitle": "Smart Villas, Security & BMS in the UAE | Provider",
+    "seoDescription": "Smart villas, apartment developments, building automation, CCTV and security, structured cabling and BMS across the UAE, from Provider Communications.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T12:43:44.410Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T12:43:44.410Z",
+    "updatedBy": "derek"
   }
 ]
