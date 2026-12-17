@@ -2077,7 +2077,7 @@
   },
   {
     "id": "pg-155",
-    "path": "/small-cell-installation",
+    "path": "/services/mobile-wireless-telecom/small-cell-installation",
     "type": "service",
     "title": "Small Cell Installation for Telstra Networks",
     "seoTitle": "Small Cell Installation for Telstra Networks",
@@ -2085,10 +2085,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T13:13:10.931Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T13:13:10.931Z",
+    "updatedAt": "2026-12-17T13:13:34.208Z",
     "updatedBy": "derek"
   }
 ]
