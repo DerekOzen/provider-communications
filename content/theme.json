@@ -6,7 +6,7 @@
     "button": ""
   },
   "backToTop": {
-    "enabled": true,
+    "enabled": false,
     "position": "bl",
     "shape": "round",
     "icon": "chevron",
