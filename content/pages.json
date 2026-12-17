@@ -1873,7 +1873,7 @@
   },
   {
     "id": "pg-143",
-    "path": "/building-management-systems",
+    "path": "/services/building-management-systems",
     "type": "service",
     "title": "Building Management Systems (BMS) Design & Integration",
     "seoTitle": "Building Management Systems (BMS) Design & Integration",
@@ -1881,10 +1881,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T12:58:36.439Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T12:58:36.439Z",
+    "updatedAt": "2026-12-17T12:59:01.930Z",
     "updatedBy": "derek"
   }
 ]
