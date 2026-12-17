@@ -1640,5 +1640,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T05:32:22.687Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-103",
+    "path": "/mobile-wireless-telecom",
+    "type": "service",
+    "title": "5G Installation, Wireless Upgrades & Mobile Network Builds",
+    "seoTitle": "5G Installation, Wireless Upgrades & Mobile Network Builds",
+    "seoDescription": "4G and 5G installation, integration and commissioning for Australian carriers: macro and small cells, rooftop and tower upgrades, microwave and RF testing.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T05:32:50.709Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T05:32:50.709Z",
+    "updatedBy": "derek"
   }
 ]
