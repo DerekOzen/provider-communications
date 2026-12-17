@@ -1560,5 +1560,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T02:00:54.915Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-98",
+    "path": "/home",
+    "type": "page",
+    "title": "Provider Communications | Telecoms, Security & Building Tech",
+    "seoTitle": "Provider Communications | Telecoms, Security & Building Tech",
+    "seoDescription": "Fibre, wireless, electronic security, automation and BMS, designed to handover. Head office in Sydney, operating in Australia, the UAE and Saudi Arabia.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T05:31:06.368Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T05:31:06.368Z",
+    "updatedBy": "derek"
   }
 ]
