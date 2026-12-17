@@ -2124,5 +2124,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T13:15:34.561Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-158",
+    "path": "/gallery-2",
+    "type": "page",
+    "title": "Project Gallery | Fibre, Wireless, Security & Substation Work",
+    "seoTitle": "Project Gallery | Fibre, Wireless, Security & Substation Work",
+    "seoDescription": "Photos from Provider Communications sites: mobile wireless and 5G, fibre splicing and OTDR testing, OPGW and substations, CCTV, solar CCTV and water utilities.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T13:16:13.272Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T13:16:13.272Z",
+    "updatedBy": "derek"
   }
 ]
