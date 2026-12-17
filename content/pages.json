@@ -1839,7 +1839,7 @@
   },
   {
     "id": "pg-141",
-    "path": "/water-utilities",
+    "path": "/sectors/water-utilities",
     "type": "industry",
     "title": "Water Utility Communications, SCADA Fibre & Security",
     "seoTitle": "Water Utility Communications, SCADA Fibre & Security",
@@ -1847,10 +1847,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T12:56:56.282Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T12:56:56.282Z",
+    "updatedAt": "2026-12-17T12:57:23.519Z",
     "updatedBy": "derek"
   }
 ]
