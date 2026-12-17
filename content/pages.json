@@ -2248,7 +2248,7 @@
   },
   {
     "id": "pg-165",
-    "path": "/04-australia",
+    "path": "/global-presence/australia",
     "type": "page",
     "title": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
     "seoTitle": "Australian Telecoms, Fibre & Security Contractor | Sydney HQ",
@@ -2256,11 +2256,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:43:51.112Z",
+    "updatedBy": "derek",
+    "category": "Locations"
   },
   {
     "id": "pg-166",
