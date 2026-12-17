@@ -1373,7 +1373,7 @@
   {
     "id": "pg-166",
     "path": "/global-presence/saudi-arabia",
-    "type": "page",
+    "type": "location",
     "title": "Telecoms, Security & Building Technology in Saudi Arabia",
     "seoTitle": "Telecoms, Security & Building Technology in Saudi Arabia",
     "seoDescription": "Fibre and infrastructure communications, ELV, CCTV and access control, smart apartments and offices, automation and BMS in Saudi Arabia.",
@@ -1383,7 +1383,7 @@
     "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:44:25.054Z",
+    "updatedAt": "2026-12-17T15:15:37.661Z",
     "updatedBy": "derek"
   },
   {
