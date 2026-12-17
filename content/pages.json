@@ -1624,5 +1624,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T05:31:53.525Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-102",
+    "path": "/design-management",
+    "type": "industry",
+    "title": "Design Management for Telecom & Security Projects",
+    "seoTitle": "Design Management for Telecom & Security Projects",
+    "seoDescription": "Design management for telecommunications and security projects: design development to IFC, reviews, RFIs, change control and as-built documentation.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T05:32:22.687Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T05:32:22.687Z",
+    "updatedBy": "derek"
   }
 ]
