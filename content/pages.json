@@ -2566,7 +2566,7 @@
   },
   {
     "id": "pg-183",
-    "path": "/22-solar-cctv",
+    "path": "/services/solar-cctv-site-security",
     "type": "page",
     "title": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
     "seoTitle": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
@@ -2574,10 +2574,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:58:17.775Z",
+    "updatedBy": "derek",
+    "category": "Services"
   }
 ]
