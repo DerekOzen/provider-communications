@@ -1940,5 +1940,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T11:05:30.733Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-130",
+    "path": "/building-management-systems",
+    "type": "service",
+    "title": "Building Management Systems (BMS) Design & Integration",
+    "seoTitle": "Building Management Systems (BMS) Design & Integration",
+    "seoDescription": "Provider Communications designs, installs, integrates and commissions Building Management Systems for commercial offices, apartment developments, hotels and other facilities.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T11:05:43.710Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T11:05:43.710Z",
+    "updatedBy": "derek"
   }
 ]
