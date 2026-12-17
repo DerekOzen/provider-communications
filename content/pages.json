@@ -2480,7 +2480,7 @@
   },
   {
     "id": "pg-178",
-    "path": "/17-ventia",
+    "path": "/projects/ventia-visionstream-telstra-optus-nbn",
     "type": "page",
     "title": "Ventia (VisionStream) Telstra, Optus & NBN Works",
     "seoTitle": "Ventia (VisionStream) Telstra, Optus & NBN Works",
@@ -2488,11 +2488,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:55:55.823Z",
+    "updatedBy": "derek",
+    "category": "Projects"
   },
   {
     "id": "pg-179",
