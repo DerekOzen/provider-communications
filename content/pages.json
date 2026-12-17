@@ -1988,5 +1988,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T13:07:54.002Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-150",
+    "path": "/telecommunications-civil-works",
+    "type": "service",
+    "title": "Telecommunications Civil Works: Trenching & Boring",
+    "seoTitle": "Telecommunications Civil Works: Trenching & Boring",
+    "seoDescription": "Telecommunications civil works by licensed contractors: trenching, directional boring, conduit, reinstatement and traffic control for fibre networks.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T13:08:23.076Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T13:08:23.076Z",
+    "updatedBy": "derek"
   }
 ]
