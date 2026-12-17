@@ -1,0 +1,14 @@
+[
+  {
+    "id": "js-mxrmhuco-acabf",
+    "name": "New snippet",
+    "enabled": true,
+    "type": "inline",
+    "code": "(function () {\n  if (document.getElementById('nifty-qe-fix')) return;\n  var s = document.createElement('style');\n  s.id = 'nifty-qe-fix';\n  s.textContent =\n    '.nifty-mockup:has(.qe-wrap){isolation:auto!important}' +\n    '.nifty-mockup .qe-ov{z-index:100000!important}' +\n    '.nifty-mockup .qe-wrap{z-index:100001!important}';\n  document.head.appendChild(s);\n})();",
+    "placement": "header",
+    "scope": "all",
+    "pages": [],
+    "autoInject": true,
+    "updatedAt": "2026-12-17T13:56:52.081Z"
+  }
+]
