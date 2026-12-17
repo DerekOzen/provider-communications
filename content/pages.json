@@ -2266,7 +2266,7 @@
   },
   {
     "id": "pg-166",
-    "path": "/05-saudi-arabia",
+    "path": "/global-presence/saudi-arabia",
     "type": "page",
     "title": "Telecoms, Security & Building Technology in Saudi Arabia",
     "seoTitle": "Telecoms, Security & Building Technology in Saudi Arabia",
@@ -2274,10 +2274,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
+    "updatedAt": "2026-12-17T14:44:25.054Z",
     "updatedBy": "derek"
   },
   {
