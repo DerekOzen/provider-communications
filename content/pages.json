@@ -2173,12 +2173,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-17T13:25:08.136Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T13:25:36.705Z",
+    "updatedAt": "2026-12-17T14:59:31.346Z",
     "updatedBy": "derek",
-    "isHome": true
+    "isHome": false
   },
   {
     "id": "pg-160",
