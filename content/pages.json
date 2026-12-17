@@ -33,7 +33,7 @@
   },
   {
     "id": "pg-4",
-    "path": "/certifications",
+    "path": "/about/certifications",
     "type": "page",
     "title": "ADC Krone, Cisco & Security Licence Certifications",
     "seoTitle": "ADC Krone, Cisco & Security Licence Certifications",
@@ -44,7 +44,7 @@
     "status": "published",
     "createdAt": "2026-12-17T01:40:50.017Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:41:33.888Z",
+    "updatedAt": "2026-12-17T01:50:48.647Z",
     "updatedBy": "derek"
   },
   {
@@ -82,7 +82,7 @@
   },
   {
     "id": "pg-7",
-    "path": "/leadership",
+    "path": "/about/leadership",
     "type": "page",
     "title": "Leadership: Yavuz Kaya & Kaan Kaya | Provider Communications",
     "seoTitle": "Leadership: Yavuz Kaya & Kaan Kaya | Provider Communications",
@@ -93,7 +93,7 @@
     "status": "published",
     "createdAt": "2026-12-17T01:40:50.017Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:41:33.888Z",
+    "updatedAt": "2026-12-17T01:50:48.647Z",
     "updatedBy": "derek"
   },
   {
@@ -114,7 +114,7 @@
   },
   {
     "id": "pg-9",
-    "path": "/safety-quality",
+    "path": "/about/safety-quality",
     "type": "page",
     "title": "Safety & Quality: Zero LTIs, Verified Workmanship",
     "seoTitle": "Safety & Quality: Zero LTIs, Verified Workmanship",
@@ -125,7 +125,7 @@
     "status": "published",
     "createdAt": "2026-12-17T01:40:50.017Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:41:33.888Z",
+    "updatedAt": "2026-12-17T01:50:48.647Z",
     "updatedBy": "derek"
   },
   {
