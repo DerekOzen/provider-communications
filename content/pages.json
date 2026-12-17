@@ -1217,13 +1217,14 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-17T05:32:50.709Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T05:37:18.448Z",
+    "updatedAt": "2026-12-17T13:12:33.906Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-108",
