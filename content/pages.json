@@ -18,25 +18,6 @@
     "featuredImageAlt": "Map of Australia"
   },
   {
-    "id": "pg-3",
-    "path": "/capability-statement",
-    "type": "page",
-    "title": "Capability Statement (PDF) | Provider Communications",
-    "seoTitle": "Capability Statement (PDF) | Provider Communications",
-    "seoDescription": "Download the Provider Communications capability statement: countries, leadership, services, clients and certifications for prequalification and tenders.",
-    "layout": "mockup",
-    "headerPartId": "header-2",
-    "footerPartId": "footer-2",
-    "status": "deleted",
-    "createdAt": "2026-12-17T01:40:50.017Z",
-    "createdBy": "derek",
-    "updatedAt": "2026-12-17T12:39:43.996Z",
-    "updatedBy": "derek",
-    "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia",
-    "isHome": false
-  },
-  {
     "id": "pg-4",
     "path": "/about/certifications",
     "type": "page",
