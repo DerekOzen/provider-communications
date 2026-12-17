@@ -1534,12 +1534,13 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T10:28:06.162Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T10:34:36.695Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:52:33.103Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-126",
