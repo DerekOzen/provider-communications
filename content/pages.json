@@ -815,5 +815,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T01:44:09.208Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-53",
+    "path": "/building-management-systems",
+    "type": "service",
+    "title": "Building Management Systems (BMS) Design & Integration",
+    "seoTitle": "Building Management Systems (BMS) Design & Integration",
+    "seoDescription": "Building management systems for offices, apartments, hotels and facilities: HVAC control, integration, dashboards, alarms and energy monitoring.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T01:44:21.071Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T01:44:21.071Z",
+    "updatedBy": "derek"
   }
 ]
