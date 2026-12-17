@@ -2371,7 +2371,7 @@
   },
   {
     "id": "pg-172",
-    "path": "/11-ericsson",
+    "path": "/projects/ericsson-4g-5g-network-upgrades",
     "type": "page",
     "title": "Ericsson Wireless Works for Telstra, Optus & Vodafone",
     "seoTitle": "Ericsson Wireless Works for Telstra, Optus & Vodafone",
@@ -2379,11 +2379,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:49:34.632Z",
+    "updatedBy": "derek",
+    "category": "Projects"
   },
   {
     "id": "pg-173",
