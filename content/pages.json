@@ -2283,7 +2283,7 @@
   },
   {
     "id": "pg-167",
-    "path": "/06-uae",
+    "path": "/global-presence/united-arab-emirates",
     "type": "page",
     "title": "Smart Villas, Security & BMS in the UAE | Provider",
     "seoTitle": "Smart Villas, Security & BMS in the UAE | Provider",
@@ -2291,11 +2291,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:45:13.431Z",
+    "updatedBy": "derek",
+    "category": "Locations"
   },
   {
     "id": "pg-168",
