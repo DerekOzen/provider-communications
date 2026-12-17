@@ -1937,5 +1937,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T13:05:11.752Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-147",
+    "path": "/asbestos-pit-remediation",
+    "type": "service",
+    "title": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
+    "seoTitle": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
+    "seoDescription": "Asbestos pit remediation for telecommunications networks by Class B non-friable licensed crews: ACM pit removal, replacement, disposal and clearance records.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T13:05:37.359Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T13:05:37.359Z",
+    "updatedBy": "derek"
   }
 ]
