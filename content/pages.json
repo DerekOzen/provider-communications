@@ -1835,5 +1835,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T12:56:31.395Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-141",
+    "path": "/water-utilities",
+    "type": "industry",
+    "title": "Water Utility Communications, SCADA Fibre & Security",
+    "seoTitle": "Water Utility Communications, SCADA Fibre & Security",
+    "seoDescription": "Fibre, SCADA communications, telemetry networks and security systems for water utility and wastewater plants, for Sydney Water and Shoalhaven Water.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T12:56:56.282Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T12:56:56.282Z",
+    "updatedBy": "derek"
   }
 ]
