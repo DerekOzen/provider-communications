@@ -2043,7 +2043,7 @@
   },
   {
     "id": "pg-153",
-    "path": "/home-automation",
+    "path": "/services/home-automation",
     "type": "service",
     "title": "Home & Building Automation | C-Bus & KNX Certified",
     "seoTitle": "Home & Building Automation | C-Bus & KNX Certified",
@@ -2051,10 +2051,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T13:11:14.062Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T13:11:14.062Z",
+    "updatedAt": "2026-12-17T13:11:40.663Z",
     "updatedBy": "derek"
   }
 ]
