@@ -191,10 +191,11 @@
     "status": "published",
     "createdAt": "2026-12-17T01:40:50.017Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:41:33.888Z",
-    "updatedBy": "derek",
+    "updatedAt": "2026-12-17T07:18:55.502Z",
+    "updatedBy": "joshua",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "noindex": true
   },
   {
     "id": "pg-13",
