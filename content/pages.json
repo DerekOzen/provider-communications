@@ -1716,8 +1716,9 @@
     "status": "published",
     "createdAt": "2026-12-17T12:40:14.689Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T12:42:07.415Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T12:42:20.180Z",
+    "updatedBy": "derek",
+    "category": "About"
   },
   {
     "id": "pg-120",
