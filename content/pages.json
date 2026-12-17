@@ -1666,7 +1666,7 @@
   },
   {
     "id": "pg-104",
-    "path": "/bellambi-heights-bess",
+    "path": "/projects/bellambi-heights-bess",
     "type": "projects",
     "title": "Bellambi Heights BESS Security & Comms | Case Study",
     "seoTitle": "Bellambi Heights BESS Security & Comms | Case Study",
@@ -1674,11 +1674,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "category": "Projects",
     "createdAt": "2026-12-17T05:33:47.017Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T05:33:47.017Z",
+    "updatedAt": "2026-12-17T05:39:41.644Z",
     "updatedBy": "derek"
   },
   {
