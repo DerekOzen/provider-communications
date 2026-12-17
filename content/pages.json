@@ -1909,5 +1909,21 @@
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
     "featuredImageAlt": "Map of Australia"
+  },
+  {
+    "id": "pg-107",
+    "path": "/bellambi-heights-bess",
+    "type": "page",
+    "title": "Bellambi Heights BESS Security & Communications | Case Study",
+    "seoTitle": "Bellambi Heights BESS Security & Communications | Case Study",
+    "seoDescription": "How Provider Communications is delivering CCTV, ANPR, access control, fibre and FAT/SAT for the 408 MW Bellambi Heights BESS with Samsung C&T and Vena Energy.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T07:55:40.539Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T07:55:40.539Z",
+    "updatedBy": "derek"
   }
 ]
