@@ -1260,14 +1260,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T01:45:27.935Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:01:10.143Z",
+    "updatedAt": "2026-12-17T10:30:57.302Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-87",
