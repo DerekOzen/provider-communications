@@ -2548,7 +2548,7 @@
   },
   {
     "id": "pg-182",
-    "path": "/21-project-management",
+    "path": "/services/engineering-project-design-management/telecommunications-project-management",
     "type": "page",
     "title": "Telecommunications Project Management Services",
     "seoTitle": "Telecommunications Project Management Services",
@@ -2556,11 +2556,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:56:41.117Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-183",
