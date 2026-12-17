@@ -1920,5 +1920,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T13:01:07.581Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-146",
+    "path": "/fibre-optics",
+    "type": "service",
+    "title": "Fibre Optic Installation, Splicing & Testing Services",
+    "seoTitle": "Fibre Optic Installation, Splicing & Testing Services",
+    "seoDescription": "Fibre optic installation, fusion splicing, OTDR and insertion loss testing, NBN, Telstra Wideband and pit and pipe civils, with traceable test reports.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T13:04:09.540Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T13:04:09.540Z",
+    "updatedBy": "derek"
   }
 ]
