@@ -2121,11 +2121,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-17T13:15:11.716Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T13:15:34.561Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T13:48:09.509Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-158",
