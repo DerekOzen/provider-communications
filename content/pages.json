@@ -2230,7 +2230,7 @@
   },
   {
     "id": "pg-164",
-    "path": "/03-global-presence",
+    "path": "/global-presence",
     "type": "page",
     "title": "Global Presence: Australia, Saudi Arabia & UAE",
     "seoTitle": "Global Presence: Australia, Saudi Arabia & UAE",
@@ -2238,11 +2238,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:43:07.418Z",
+    "updatedBy": "derek",
+    "category": "Locations"
   },
   {
     "id": "pg-165",
