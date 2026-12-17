@@ -1971,5 +1971,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T13:06:58.343Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-149",
+    "path": "/nbn-installation-civil-works",
+    "type": "service",
+    "title": "NBN Installation & Civil Works Contractor",
+    "seoTitle": "NBN Installation & Civil Works Contractor",
+    "seoDescription": "NBN installation and civil works for Tier-1 delivery partners: FTTC, FTTx, FTTN and BDOD builds, lead-ins, DPU installs and pit and conduit remediation.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T13:07:25.597Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T13:07:25.597Z",
+    "updatedBy": "derek"
   }
 ]
