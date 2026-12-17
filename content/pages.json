@@ -1721,5 +1721,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T12:38:18.657Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-106",
+    "path": "/capability-statement",
+    "type": "page",
+    "title": "Capability Statement (PDF) | Provider Communications",
+    "seoTitle": "Capability Statement (PDF) | Provider Communications",
+    "seoDescription": "Download the Provider Communications capability statement: countries, leadership, services, clients and certifications for prequalification and tenders.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T12:40:14.689Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T12:40:14.689Z",
+    "updatedBy": "derek"
   }
 ]
