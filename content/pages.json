@@ -1892,7 +1892,7 @@
   },
   {
     "id": "pg-127",
-    "path": "/ugl-multi-sector-program",
+    "path": "/projects/ugl-multi-sector-program",
     "type": "projects",
     "title": "UGL Communications Program | Rail, Energy & Water",
     "seoTitle": "UGL Communications Program | Rail, Energy & Water",
@@ -1900,11 +1900,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "category": "Projects",
     "createdAt": "2026-12-17T10:28:06.162Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T10:28:06.162Z",
+    "updatedAt": "2026-12-17T10:35:36.829Z",
     "updatedBy": "derek"
   },
   {
