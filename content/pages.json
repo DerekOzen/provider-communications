@@ -1749,5 +1749,22 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T12:49:58.198Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-136",
+    "path": "/ugl-multi-sector-program",
+    "type": "projects",
+    "title": "UGL Communications Program | Rail, Energy & Water",
+    "seoTitle": "UGL Communications Program | Rail, Energy & Water",
+    "seoDescription": "UGL National Multi-Sector Communications Infrastructure Program, 2009 to current: 80+ major sites, 250+ radio sites, 120+ OPGW cut-ins and 0 LTIs across energy, rail, water, broadcast and mining.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "category": "Projects",
+    "createdAt": "2026-12-17T12:50:29.793Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T12:50:29.793Z",
+    "updatedBy": "derek"
   }
 ]
