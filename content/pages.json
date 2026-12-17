@@ -1713,10 +1713,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T12:40:14.689Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T12:40:14.689Z",
+    "updatedAt": "2026-12-17T12:42:07.415Z",
     "updatedBy": "derek"
   },
   {
