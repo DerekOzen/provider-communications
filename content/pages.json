@@ -1992,7 +1992,7 @@
   },
   {
     "id": "pg-150",
-    "path": "/telecommunications-civil-works",
+    "path": "/services/fibre-optics/telecommunications-civil-works",
     "type": "service",
     "title": "Telecommunications Civil Works: Trenching & Boring",
     "seoTitle": "Telecommunications Civil Works: Trenching & Boring",
@@ -2000,10 +2000,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T13:08:23.076Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T13:08:23.076Z",
+    "updatedAt": "2026-12-17T13:08:46.921Z",
     "updatedBy": "derek"
   }
 ]
