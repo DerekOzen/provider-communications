@@ -2073,5 +2073,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T13:12:43.885Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-155",
+    "path": "/small-cell-installation",
+    "type": "service",
+    "title": "Small Cell Installation for Telstra Networks",
+    "seoTitle": "Small Cell Installation for Telstra Networks",
+    "seoDescription": "Small cell installation for Telstra networks: street pole and building units, fibre and power connection, integration and testing for 4G and 5G.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T13:13:10.931Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T13:13:10.931Z",
+    "updatedBy": "derek"
   }
 ]
