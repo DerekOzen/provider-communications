@@ -2213,7 +2213,7 @@
   },
   {
     "id": "pg-163",
-    "path": "/02-gallery",
+    "path": "/gallery",
     "type": "page",
     "title": "Project Gallery | Fibre, Wireless, Security & Substation Work",
     "seoTitle": "Project Gallery | Fibre, Wireless, Security & Substation Work",
@@ -2221,10 +2221,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
+    "updatedAt": "2026-12-17T14:41:54.984Z",
     "updatedBy": "derek"
   },
   {
