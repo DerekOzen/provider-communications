@@ -1801,5 +1801,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T12:54:32.264Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-139",
+    "path": "/industrial-logistics",
+    "type": "industry",
+    "title": "Industrial CCTV & Warehouse Security Systems",
+    "seoTitle": "Industrial CCTV & Warehouse Security Systems",
+    "seoDescription": "Industrial CCTV, warehouse security, access control and network infrastructure for logistics, manufacturing and data centre facilities.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T12:54:59.321Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T12:54:59.321Z",
+    "updatedBy": "derek"
   }
 ]
