@@ -2517,7 +2517,7 @@
   },
   {
     "id": "pg-180",
-    "path": "/19-services",
+    "path": "/services",
     "type": "page",
     "title": "Our Services | Telecoms, Security & Building Technology",
     "seoTitle": "Our Services | Telecoms, Security & Building Technology",
@@ -2525,10 +2525,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
+    "updatedAt": "2026-12-17T14:58:55.556Z",
     "updatedBy": "derek"
   },
   {
