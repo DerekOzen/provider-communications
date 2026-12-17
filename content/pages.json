@@ -1958,7 +1958,7 @@
   },
   {
     "id": "pg-148",
-    "path": "/mtx-builds",
+    "path": "/services/fibre-optics/mtx-builds",
     "type": "service",
     "title": "MTX Builds: Mobile Telephone Exchange Fit-Out",
     "seoTitle": "MTX Builds: Mobile Telephone Exchange Fit-Out",
@@ -1966,10 +1966,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T13:06:31.688Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T13:06:31.688Z",
+    "updatedAt": "2026-12-17T13:06:58.343Z",
     "updatedBy": "derek"
   }
 ]
