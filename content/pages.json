@@ -1684,7 +1684,7 @@
   },
   {
     "id": "pg-105",
-    "path": "/humelink-west",
+    "path": "/projects/humelink-west",
     "type": "projects",
     "title": "HumeLink West Fibre Works at Maragle & Gugaa | Case Study",
     "seoTitle": "HumeLink West Fibre Works at Maragle & Gugaa | Case Study",
@@ -1692,11 +1692,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "category": "Projects",
     "createdAt": "2026-12-17T05:33:47.017Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T05:33:47.017Z",
+    "updatedAt": "2026-12-17T05:40:16.103Z",
     "updatedBy": "derek"
   },
   {
