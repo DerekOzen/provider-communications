@@ -1874,7 +1874,7 @@
   },
   {
     "id": "pg-126",
-    "path": "/tech2-tpg-optical-fibre",
+    "path": "/projects/tech2-tpg-optical-fibre",
     "type": "projects",
     "title": "Tech2 TPG Optical Fibre Works | Case Study",
     "seoTitle": "Tech2 TPG Optical Fibre Works | Case Study",
@@ -1882,11 +1882,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "category": "Projects",
     "createdAt": "2026-12-17T10:28:06.162Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T10:28:06.162Z",
+    "updatedAt": "2026-12-17T10:35:06.553Z",
     "updatedBy": "derek"
   },
   {
