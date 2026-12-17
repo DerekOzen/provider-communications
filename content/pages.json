@@ -1886,5 +1886,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T12:59:01.930Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-144",
+    "path": "/cctv-access-control",
+    "type": "service",
+    "title": "CCTV Installation & Electronic Security for Business",
+    "seoTitle": "CCTV Installation & Electronic Security for Business",
+    "seoDescription": "Enterprise CCTV installation, access control, intercoms and intrusion detection on IP networks, commissioned. NSW licensed, SIRA-certified in Dubai.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T12:59:27.971Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T12:59:27.971Z",
+    "updatedBy": "derek"
   }
 ]
