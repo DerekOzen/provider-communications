@@ -2009,7 +2009,7 @@
   },
   {
     "id": "pg-151",
-    "path": "/telstra-wideband-fibre",
+    "path": "/services/fibre-optics/telstra-wideband-fibre",
     "type": "service",
     "title": "Telstra Wideband & Fibre Work Book Delivery",
     "seoTitle": "Telstra Wideband & Fibre Work Book Delivery",
@@ -2017,10 +2017,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T13:09:21.673Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T13:09:21.673Z",
+    "updatedAt": "2026-12-17T13:09:44.262Z",
     "updatedBy": "derek"
   }
 ]
