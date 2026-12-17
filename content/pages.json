@@ -2022,5 +2022,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T13:09:44.262Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-152",
+    "path": "/fire-alarm-commissioning",
+    "type": "service",
+    "title": "Fire Alarm Commissioning, Testing & Handover",
+    "seoTitle": "Fire Alarm Commissioning, Testing & Handover",
+    "seoDescription": "Fire alarm installation and commissioning: cabling, panels and devices installed, cause and effect tested and brigade connection verified.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T13:10:16.271Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T13:10:16.271Z",
+    "updatedBy": "derek"
   }
 ]
