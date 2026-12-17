@@ -1,0 +1,17 @@
+{
+  "colors": [],
+  "fonts": {
+    "heading": "",
+    "body": "",
+    "button": ""
+  },
+  "backToTop": {
+    "enabled": true,
+    "position": "bl",
+    "shape": "round",
+    "icon": "chevron",
+    "bg": "#189c4c",
+    "fg": "#ffffff",
+    "size": 48
+  }
+}
