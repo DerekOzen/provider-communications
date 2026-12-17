@@ -757,25 +757,6 @@
     "featuredImageAlt": "Map of Australia"
   },
   {
-    "id": "pg-46",
-    "path": "/services/solar-cctv-site-security",
-    "type": "service",
-    "title": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
-    "seoTitle": "Solar CCTV for Construction & Remote Sites | Buy or Rent",
-    "seoDescription": "Off-grid solar CCTV for construction and remote sites: people and vehicle detection, deterrence, video verification and remote connectivity. Buy or rent.",
-    "layout": "mockup",
-    "headerPartId": "header-2",
-    "footerPartId": "footer-2",
-    "status": "deleted",
-    "createdAt": "2026-12-17T01:43:39.982Z",
-    "createdBy": "derek",
-    "updatedAt": "2026-12-17T08:24:56.427Z",
-    "updatedBy": "derek",
-    "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia",
-    "isHome": false
-  },
-  {
     "id": "pg-48",
     "path": "/services/engineering-project-design-management",
     "type": "service",
