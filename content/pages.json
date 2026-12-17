@@ -1907,7 +1907,7 @@
   },
   {
     "id": "pg-145",
-    "path": "/engineering-project-design-management",
+    "path": "/services/engineering-project-design-management",
     "type": "service",
     "title": "Telecommunications Engineering & Project Management",
     "seoTitle": "Telecommunications Engineering & Project Management",
@@ -1915,10 +1915,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T13:00:29.715Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T13:00:29.715Z",
+    "updatedAt": "2026-12-17T13:01:07.581Z",
     "updatedBy": "derek"
   }
 ]
