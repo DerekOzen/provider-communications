@@ -1265,14 +1265,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T01:45:27.935Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:01:10.143Z",
+    "updatedAt": "2026-12-17T08:18:20.056Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-73",
@@ -1302,14 +1303,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T01:45:27.935Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:01:10.143Z",
+    "updatedAt": "2026-12-17T08:18:20.056Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-75",
@@ -1321,14 +1323,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T01:45:27.935Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:01:10.143Z",
+    "updatedAt": "2026-12-17T08:18:20.056Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-76",
@@ -1397,14 +1400,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T01:45:27.935Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:01:10.143Z",
+    "updatedAt": "2026-12-17T08:18:20.056Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-80",
@@ -1453,14 +1457,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T01:45:27.935Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:01:10.143Z",
+    "updatedAt": "2026-12-17T08:18:20.056Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-83",
@@ -1510,14 +1515,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T01:45:27.935Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:01:10.143Z",
+    "updatedAt": "2026-12-17T08:18:20.056Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-86",
@@ -1567,14 +1573,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T01:45:27.935Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:01:10.143Z",
+    "updatedAt": "2026-12-17T08:18:20.056Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-89",
@@ -1586,14 +1593,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T01:45:27.935Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:01:10.143Z",
+    "updatedAt": "2026-12-17T08:18:20.056Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-90",
@@ -1661,14 +1669,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T01:45:27.935Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:01:10.143Z",
+    "updatedAt": "2026-12-17T08:18:20.056Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-94",
@@ -1680,14 +1689,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T01:45:27.935Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:01:10.143Z",
+    "updatedAt": "2026-12-17T08:18:20.056Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-95",
@@ -1883,14 +1893,15 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "category": "Projects",
     "createdAt": "2026-12-17T05:33:47.017Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T05:40:16.103Z",
+    "updatedAt": "2026-12-17T08:18:20.056Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-106",
