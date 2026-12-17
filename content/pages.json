@@ -1583,7 +1583,7 @@
   },
   {
     "id": "pg-99",
-    "path": "/sectors-2",
+    "path": "/sectors",
     "type": "industry",
     "title": "Sectors: Energy, Renewables, Water, Telco, Rail & More",
     "seoTitle": "Sectors: Energy, Renewables, Water, Telco, Rail & More",
@@ -1591,10 +1591,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T05:31:27.499Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T05:31:27.499Z",
+    "updatedAt": "2026-12-17T05:37:55.919Z",
     "updatedBy": "derek"
   },
   {
