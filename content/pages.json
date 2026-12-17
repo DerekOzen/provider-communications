@@ -546,7 +546,7 @@
   },
   {
     "id": "pg-36",
-    "path": "/cisco-router-switch-commissioning",
+    "path": "/services/networking-transmission/cisco-router-switch-commissioning",
     "type": "service",
     "title": "Cisco Router & Switch Commissioning",
     "seoTitle": "Cisco Router & Switch Commissioning",
@@ -557,12 +557,12 @@
     "status": "draft",
     "createdAt": "2026-12-17T01:43:11.889Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:43:11.889Z",
+    "updatedAt": "2026-12-17T01:49:45.978Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-37",
-    "path": "/lan-wan-networking",
+    "path": "/services/networking-transmission/lan-wan-networking",
     "type": "service",
     "title": "Wired & Wireless Networking: LAN, WAN and TCP/IP",
     "seoTitle": "Wired & Wireless Networking: LAN, WAN and TCP/IP",
@@ -573,7 +573,7 @@
     "status": "draft",
     "createdAt": "2026-12-17T01:43:11.889Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:43:11.889Z",
+    "updatedAt": "2026-12-17T01:49:45.978Z",
     "updatedBy": "derek"
   },
   {
@@ -594,7 +594,7 @@
   },
   {
     "id": "pg-39",
-    "path": "/pdh-sdh-transmission",
+    "path": "/services/networking-transmission/pdh-sdh-transmission",
     "type": "service",
     "title": "PDH & SDH Transmission Equipment Installation",
     "seoTitle": "PDH & SDH Transmission Equipment Installation",
@@ -605,12 +605,12 @@
     "status": "draft",
     "createdAt": "2026-12-17T01:43:11.889Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:43:11.889Z",
+    "updatedAt": "2026-12-17T01:49:45.978Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-40",
-    "path": "/remote-access-solutions",
+    "path": "/services/networking-transmission/remote-access-solutions",
     "type": "service",
     "title": "Remote Access Solutions for Sites & Networks",
     "seoTitle": "Remote Access Solutions for Sites & Networks",
@@ -621,12 +621,12 @@
     "status": "draft",
     "createdAt": "2026-12-17T01:43:11.889Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:43:11.889Z",
+    "updatedAt": "2026-12-17T01:49:45.978Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-41",
-    "path": "/voice-data-cabling",
+    "path": "/services/networking-transmission/voice-data-cabling",
     "type": "service",
     "title": "Voice & Data Cabling: Cat 6 and Cat 6A",
     "seoTitle": "Voice & Data Cabling: Cat 6 and Cat 6A",
@@ -637,7 +637,7 @@
     "status": "draft",
     "createdAt": "2026-12-17T01:43:11.889Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:43:11.889Z",
+    "updatedAt": "2026-12-17T01:49:45.978Z",
     "updatedBy": "derek"
   },
   {
