@@ -2039,5 +2039,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T13:10:42.020Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-153",
+    "path": "/home-automation",
+    "type": "service",
+    "title": "Home & Building Automation | C-Bus & KNX Certified",
+    "seoTitle": "Home & Building Automation | C-Bus & KNX Certified",
+    "seoDescription": "Provider Communications designs, installs, programs and commissions automation systems for homes, apartments, offices and commercial buildings. C-Bus and KNX certified.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T13:11:14.062Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T13:11:14.062Z",
+    "updatedBy": "derek"
   }
 ]
