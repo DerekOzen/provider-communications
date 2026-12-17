@@ -1576,5 +1576,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T05:31:06.368Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-99",
+    "path": "/sectors-2",
+    "type": "industry",
+    "title": "Sectors: Energy, Renewables, Water, Telco, Rail & More",
+    "seoTitle": "Sectors: Energy, Renewables, Water, Telco, Rail & More",
+    "seoDescription": "Communications and security infrastructure for energy, renewables and BESS, water utilities, telco carriers, rail, industrial and residential projects.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T05:31:27.499Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T05:31:27.499Z",
+    "updatedBy": "derek"
   }
 ]
