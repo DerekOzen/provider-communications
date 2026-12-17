@@ -2494,7 +2494,7 @@
   },
   {
     "id": "pg-179",
-    "path": "/18-rail-transport",
+    "path": "/sectors/rail-transport",
     "type": "page",
     "title": "Railway Telecommunications, Tunnel Fibre & Rail Radio",
     "seoTitle": "Railway Telecommunications, Tunnel Fibre & Rail Radio",
@@ -2502,11 +2502,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:54:27.788Z",
+    "updatedBy": "derek",
+    "category": "Industries"
   },
   {
     "id": "pg-180",
