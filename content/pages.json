@@ -2353,7 +2353,7 @@
   },
   {
     "id": "pg-171",
-    "path": "/10-downer",
+    "path": "/projects/downer-telstra-wideband",
     "type": "page",
     "title": "Downer Telstra Wideband Fibre Project",
     "seoTitle": "Downer Telstra Wideband Fibre Project",
@@ -2361,11 +2361,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:48:45.636Z",
+    "updatedBy": "derek",
+    "category": "Projects"
   },
   {
     "id": "pg-172",
