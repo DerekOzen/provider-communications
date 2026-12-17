@@ -2026,7 +2026,7 @@
   },
   {
     "id": "pg-152",
-    "path": "/fire-alarm-commissioning",
+    "path": "/services/fire-alarm-systems/fire-alarm-commissioning",
     "type": "service",
     "title": "Fire Alarm Commissioning, Testing & Handover",
     "seoTitle": "Fire Alarm Commissioning, Testing & Handover",
@@ -2034,10 +2034,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T13:10:16.271Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T13:10:16.271Z",
+    "updatedAt": "2026-12-17T13:10:42.020Z",
     "updatedBy": "derek"
   }
 ]
