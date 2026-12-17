@@ -1616,7 +1616,7 @@
   },
   {
     "id": "pg-101",
-    "path": "/renewables-bess",
+    "path": "/sectors/renewables-bess",
     "type": "industry",
     "title": "Renewable Energy Infrastructure, Solar, Wind & BESS",
     "seoTitle": "Renewable Energy Infrastructure, Solar, Wind & BESS",
@@ -1624,10 +1624,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T05:31:53.525Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T05:31:53.525Z",
+    "updatedAt": "2026-12-17T05:38:34.631Z",
     "updatedBy": "derek"
   },
   {
