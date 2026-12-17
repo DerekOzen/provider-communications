@@ -1735,7 +1735,7 @@
   },
   {
     "id": "pg-124",
-    "path": "/national-telecommunications-program",
+    "path": "/projects/national-telecommunications-program",
     "type": "projects",
     "title": "National Telco & NBN Subcontracting Program | Since 2011",
     "seoTitle": "National Telco & NBN Subcontracting Program | Since 2011",
@@ -1743,11 +1743,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "category": "Projects",
     "createdAt": "2026-12-17T12:49:30.248Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T12:49:30.248Z",
+    "updatedAt": "2026-12-17T12:49:58.198Z",
     "updatedBy": "derek"
   }
 ]
