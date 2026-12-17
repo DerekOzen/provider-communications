@@ -2443,7 +2443,7 @@
   },
   {
     "id": "pg-176",
-    "path": "/15-sydney-metro-northwest",
+    "path": "/projects/sydney-metro-northwest",
     "type": "page",
     "title": "Sydney Metro Northwest Tunnel Fibre Works | Case Study",
     "seoTitle": "Sydney Metro Northwest Tunnel Fibre Works | Case Study",
@@ -2451,11 +2451,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:40:10.013Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-17T14:53:50.591Z",
+    "updatedBy": "derek",
+    "category": "Projects"
   },
   {
     "id": "pg-177",
