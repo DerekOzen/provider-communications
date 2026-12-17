@@ -1525,7 +1525,7 @@
   {
     "id": "pg-175",
     "path": "/projects/service-stream-nbn-bdod",
-    "type": "page",
+    "type": "projects",
     "title": "Service Stream NBN BDOD, ODM & Wideband Works",
     "seoTitle": "Service Stream NBN BDOD, ODM & Wideband Works",
     "seoDescription": "Service Stream: NBN BDOD (Business Deployment On Demand), NBN ODM (On Demand Module) and the Telstra Wide Band Project.",
@@ -1535,7 +1535,7 @@
     "status": "published",
     "createdAt": "2026-12-17T14:40:10.013Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T14:52:57.288Z",
+    "updatedAt": "2026-12-17T15:16:16.699Z",
     "updatedBy": "derek"
   },
   {
