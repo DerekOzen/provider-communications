@@ -1592,5 +1592,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T05:31:27.499Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-100",
+    "path": "/telecommunications-carriers",
+    "type": "industry",
+    "title": "Telecommunications Contractor for Carriers & NBN Works",
+    "seoTitle": "Telecommunications Contractor for Carriers & NBN Works",
+    "seoDescription": "Telecommunications contractor and NBN contractor for Telstra, Optus, TPG, Vodafone and NBN Co works via Ericsson, Ventia, Downer, Kordia and Service Stream.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T05:31:42.821Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T05:31:42.821Z",
+    "updatedBy": "derek"
   }
 ]
