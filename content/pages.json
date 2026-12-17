@@ -1018,10 +1018,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T01:45:08.817Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:50:27.500Z",
+    "updatedAt": "2026-12-17T02:00:49.065Z",
     "updatedBy": "derek"
   },
   {
@@ -1034,10 +1034,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T01:45:08.817Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:45:08.817Z",
+    "updatedAt": "2026-12-17T02:00:49.065Z",
     "updatedBy": "derek"
   },
   {
@@ -1050,10 +1050,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T01:45:08.817Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:50:27.500Z",
+    "updatedAt": "2026-12-17T02:00:49.065Z",
     "updatedBy": "derek"
   },
   {
@@ -1066,10 +1066,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T01:45:08.817Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:51:20.841Z",
+    "updatedAt": "2026-12-17T02:00:49.065Z",
     "updatedBy": "derek"
   },
   {
@@ -1082,10 +1082,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T01:45:08.817Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:51:35.366Z",
+    "updatedAt": "2026-12-17T02:00:49.065Z",
     "updatedBy": "derek"
   },
   {
@@ -1098,10 +1098,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T01:45:08.817Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:50:27.500Z",
+    "updatedAt": "2026-12-17T02:00:49.065Z",
     "updatedBy": "derek"
   },
   {
