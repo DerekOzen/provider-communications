@@ -1771,7 +1771,7 @@
   },
   {
     "id": "pg-137",
-    "path": "/resources-2",
+    "path": "/resources",
     "type": "post",
     "title": "Telecommunications Guides & Resources",
     "seoTitle": "Telecommunications Guides & Resources",
@@ -1779,10 +1779,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T12:53:11.350Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T12:53:11.350Z",
+    "updatedAt": "2026-12-17T12:53:38.013Z",
     "updatedBy": "derek"
   }
 ]
