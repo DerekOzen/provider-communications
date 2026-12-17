@@ -1749,7 +1749,7 @@
   },
   {
     "id": "pg-107",
-    "path": "/cyient-telstra-small-cell",
+    "path": "/projects/cyient-telstra-small-cell",
     "type": "projects",
     "title": "Cyient Telstra Small Cell & 5G Upgrade Works",
     "seoTitle": "Cyient Telstra Small Cell & 5G Upgrade Works",
@@ -1757,11 +1757,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "category": "Projects",
     "createdAt": "2026-12-17T10:28:06.162Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T10:28:06.162Z",
+    "updatedAt": "2026-12-17T10:31:49.382Z",
     "updatedBy": "derek"
   },
   {
