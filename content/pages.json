@@ -1774,7 +1774,7 @@
   },
   {
     "id": "pg-134",
-    "path": "/projects-2",
+    "path": "/projects",
     "type": "projects",
     "title": "Telecommunications Projects & Case Studies",
     "seoTitle": "Telecommunications Projects & Case Studies",
@@ -1782,11 +1782,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "category": "Projects",
     "createdAt": "2026-12-17T12:47:29.095Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T12:47:29.095Z",
+    "updatedAt": "2026-12-17T12:47:57.945Z",
     "updatedBy": "derek"
   }
 ]
