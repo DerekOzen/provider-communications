@@ -1531,7 +1531,7 @@
   },
   {
     "id": "pg-96",
-    "path": "/otdr-testing-explained",
+    "path": "/resources/otdr-testing-explained",
     "type": "post",
     "title": "OTDR Testing Explained: How Fibre Links Are Verified",
     "seoTitle": "OTDR Testing Explained: How Fibre Links Are Verified",
@@ -1542,7 +1542,7 @@
     "status": "draft",
     "createdAt": "2026-12-17T01:45:45.518Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T01:45:45.518Z",
+    "updatedAt": "2026-12-17T01:50:33.850Z",
     "updatedBy": "derek"
   },
   {
