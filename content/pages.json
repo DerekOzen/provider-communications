@@ -1737,5 +1737,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T12:40:14.689Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-120",
+    "path": "/saudi-arabia",
+    "type": "location",
+    "title": "Telecoms, Security & Building Technology in Saudi Arabia",
+    "seoTitle": "Telecoms, Security & Building Technology in Saudi Arabia",
+    "seoDescription": "Fibre and infrastructure communications, ELV, CCTV and access control, smart apartments and offices, automation and BMS in Saudi Arabia.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T12:41:42.823Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T12:41:42.823Z",
+    "updatedBy": "derek"
   }
 ]
