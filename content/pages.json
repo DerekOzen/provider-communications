@@ -2005,5 +2005,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-17T13:08:46.921Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-151",
+    "path": "/telstra-wideband-fibre",
+    "type": "service",
+    "title": "Telstra Wideband & Fibre Work Book Delivery",
+    "seoTitle": "Telstra Wideband & Fibre Work Book Delivery",
+    "seoDescription": "Telstra Wideband and fibre work books for Tier-1 contractors: hauling, ribbon splicing, termination, testing and close-out records to Telstra rules.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T13:09:21.673Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-17T13:09:21.673Z",
+    "updatedBy": "derek"
   }
 ]
