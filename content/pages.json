@@ -1676,7 +1676,7 @@
   },
   {
     "id": "pg-98",
-    "path": "/cisco-commissioning",
+    "path": "/services/networking-transmission/cisco-router-switch-commissioning",
     "type": "service",
     "title": "Cisco Router & Switch Commissioning",
     "seoTitle": "Cisco Router & Switch Commissioning",
@@ -1684,10 +1684,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T05:16:58.091Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:16:58.091Z",
+    "updatedAt": "2026-12-18T05:17:29.116Z",
     "updatedBy": "derek"
   }
 ]
