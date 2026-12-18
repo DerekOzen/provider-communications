@@ -415,25 +415,6 @@
     "featuredImageAlt": "Map of Australia"
   },
   {
-    "id": "pg-36",
-    "path": "/services/networking-transmission/cisco-router-switch-commissioning",
-    "type": "service",
-    "title": "Cisco Router & Switch Commissioning",
-    "seoTitle": "Cisco Router & Switch Commissioning",
-    "seoDescription": "Cisco switch commissioning and router configuration by Cisco certified technicians: installation, VLANs, routing, security hardening and acceptance testing.",
-    "layout": "mockup",
-    "headerPartId": "header-2",
-    "footerPartId": "footer-2",
-    "status": "deleted",
-    "createdAt": "2026-12-17T01:43:11.889Z",
-    "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:17:18.875Z",
-    "updatedBy": "derek",
-    "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia",
-    "isHome": false
-  },
-  {
     "id": "pg-37",
     "path": "/services/networking-transmission/lan-wan-networking",
     "type": "service",
