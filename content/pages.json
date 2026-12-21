@@ -1976,7 +1976,7 @@
   },
   {
     "id": "pg-131",
-    "path": "/19-asbestos-pits",
+    "path": "/services/fibre-optics/asbestos-pit-remediation",
     "type": "page",
     "title": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
     "seoTitle": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
@@ -1984,10 +1984,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:21:04.410Z",
+    "updatedAt": "2026-12-21T21:32:14.645Z",
     "updatedBy": "derek"
   },
   {
