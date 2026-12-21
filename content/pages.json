@@ -1798,7 +1798,7 @@
   },
   {
     "id": "pg-120",
-    "path": "/09-new-zigbee-z-wave-knx",
+    "path": "/serviceshome-automationzigbee-z-wave-knx",
     "type": "page",
     "title": "Zigbee, Z-Wave, KNX & Proprietary Automation",
     "seoTitle": "Zigbee, Z-Wave, KNX & Proprietary Automation",
@@ -1806,10 +1806,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:21:04.410Z",
+    "updatedAt": "2026-12-21T21:22:22.087Z",
     "updatedBy": "derek"
   },
   {
