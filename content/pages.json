@@ -190,13 +190,14 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-17T01:42:40.565Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T02:00:34.121Z",
+    "updatedAt": "2026-12-21T21:30:48.099Z",
     "updatedBy": "derek",
     "featuredImage": "/uploads/map-oceania.webp",
-    "featuredImageAlt": "Map of Australia"
+    "featuredImageAlt": "Map of Australia",
+    "isHome": false
   },
   {
     "id": "pg-17",
