@@ -1942,7 +1942,7 @@
   },
   {
     "id": "pg-129",
-    "path": "/17-fault-finding",
+    "path": "/services/fibre-optics/fibre-fault-finding-repairs",
     "type": "page",
     "title": "Fibre Fault Finding & Dig-Down Repairs",
     "seoTitle": "Fibre Fault Finding & Dig-Down Repairs",
@@ -1950,10 +1950,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:21:04.410Z",
+    "updatedAt": "2026-12-21T21:31:22.650Z",
     "updatedBy": "derek"
   },
   {
