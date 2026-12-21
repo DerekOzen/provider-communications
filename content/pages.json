@@ -2095,7 +2095,7 @@
   },
   {
     "id": "pg-159",
-    "path": "/26-wired-wireless",
+    "path": "/services/networking-transmission/lan-wan-networking",
     "type": "page",
     "title": "Wired & Wireless Networking: LAN, WAN and TCP/IP",
     "seoTitle": "Wired & Wireless Networking: LAN, WAN and TCP/IP",
@@ -2103,10 +2103,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T21:21:09.973Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:21:09.973Z",
+    "updatedAt": "2026-12-21T21:35:39.256Z",
     "updatedBy": "derek"
   },
   {
