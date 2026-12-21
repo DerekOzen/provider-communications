@@ -1663,12 +1663,13 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-21T21:12:38.427Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:16:20.554Z",
+    "updatedAt": "2026-12-21T21:24:48.997Z",
     "updatedBy": "derek",
-    "category": "Services"
+    "category": "Services",
+    "isHome": false
   },
   {
     "id": "pg-100",
