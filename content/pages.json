@@ -1242,11 +1242,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-17T13:13:10.931Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-17T13:13:34.208Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-21T21:33:20.780Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-156",
