@@ -2027,7 +2027,7 @@
   },
   {
     "id": "pg-142",
-    "path": "/22-rf-sweep-pim",
+    "path": "/services/mobile-wireless-telecom/rf-sweep-pim-testing",
     "type": "page",
     "title": "RF Sweep & PIM Testing for Mobile Sites",
     "seoTitle": "RF Sweep & PIM Testing for Mobile Sites",
@@ -2035,10 +2035,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:21:04.410Z",
+    "updatedAt": "2026-12-21T21:33:57.350Z",
     "updatedBy": "derek"
   },
   {
