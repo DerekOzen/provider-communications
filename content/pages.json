@@ -2129,7 +2129,7 @@
   },
   {
     "id": "pg-161",
-    "path": "/28-about",
+    "path": "/about",
     "type": "page",
     "title": "About Provider Communications | Telecoms Since 2011",
     "seoTitle": "About Provider Communications | Telecoms Since 2011",
@@ -2137,10 +2137,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T21:21:09.973Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:21:09.973Z",
+    "updatedAt": "2026-12-21T21:36:28.569Z",
     "updatedBy": "derek"
   },
   {
