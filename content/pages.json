@@ -1705,7 +1705,7 @@
   },
   {
     "id": "pg-105",
-    "path": "/03-access-control",
+    "path": "/services/cctv-access-control/access-control-systems",
     "type": "page",
     "title": "Access Control Systems: Cards, Readers & Intercoms",
     "seoTitle": "Access Control Systems: Cards, Readers & Intercoms",
@@ -1713,10 +1713,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:21:04.410Z",
+    "updatedAt": "2026-12-21T21:24:58.142Z",
     "updatedBy": "derek"
   },
   {
