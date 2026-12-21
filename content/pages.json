@@ -1993,7 +1993,7 @@
   },
   {
     "id": "pg-132",
-    "path": "/20-networking",
+    "path": "/services/networking-transmission",
     "type": "page",
     "title": "Structured Cabling, Networking & Transmission Systems",
     "seoTitle": "Structured Cabling, Networking & Transmission Systems",
@@ -2001,10 +2001,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:21:04.410Z",
+    "updatedAt": "2026-12-21T21:32:38.841Z",
     "updatedBy": "derek"
   },
   {
