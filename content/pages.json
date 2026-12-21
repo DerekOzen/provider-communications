@@ -1699,7 +1699,7 @@
   {
     "id": "pg-100",
     "path": "/services/cctv-access-control/security-system-design",
-    "type": "page",
+    "type": "service",
     "title": "Security System Design & Supply for Commercial Sites",
     "seoTitle": "Security System Design & Supply for Commercial Sites",
     "seoDescription": "Security system design and supply for commercial and industrial sites: CCTV coverage plans, camera selection, access control layouts and equipment schedules.",
@@ -1709,13 +1709,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:23:28.723Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-104",
     "path": "/services/cctv-access-control/security-installation-commissioning",
-    "type": "page",
+    "type": "service",
     "title": "Security System Installation & Commissioning",
     "seoTitle": "Security System Installation & Commissioning",
     "seoDescription": "Security system installation and commissioning: CCTV, access control and intercoms installed, networked, integrated and tested to design.",
@@ -1725,13 +1725,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:24:21.219Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-105",
     "path": "/services/cctv-access-control/access-control-systems",
-    "type": "page",
+    "type": "service",
     "title": "Access Control Systems: Cards, Readers & Intercoms",
     "seoTitle": "Access Control Systems: Cards, Readers & Intercoms",
     "seoDescription": "Access control systems for commercial, industrial and residential buildings: card and mobile credentials, readers, intercoms and CCTV links.",
@@ -1741,13 +1741,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:24:58.142Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-106",
     "path": "/services/fibre-optics",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Optic Installation, Splicing & Testing Services",
     "seoTitle": "Fibre Optic Installation, Splicing & Testing Services",
     "seoDescription": "Fibre optic installation, fusion splicing, OTDR and insertion loss testing, NBN, Telstra Wideband and pit and pipe civils, with traceable test reports.",
@@ -1757,13 +1757,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:25:48.171Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-107",
     "path": "/services/fibre-optics/fibre-optic-testing",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Optic Testing | OTDR & Insertion Loss",
     "seoTitle": "Fibre Optic Testing | OTDR & Insertion Loss",
     "seoDescription": "Fibre optic testing for single-mode and multimode links: bi-directional OTDR, insertion loss and trace analysis, reported to the project specification.",
@@ -1773,13 +1773,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:26:14.749Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-108",
     "path": "/services/cctv-access-control",
-    "type": "page",
+    "type": "service",
     "title": "CCTV Installation & Electronic Security for Business",
     "seoTitle": "CCTV Installation & Electronic Security for Business",
     "seoDescription": "Enterprise CCTV installation, access control, intercoms and intrusion detection on IP networks, commissioned. NSW licensed, SIRA-certified in Dubai.",
@@ -1789,7 +1789,7 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:26:55.853Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
@@ -1811,7 +1811,7 @@
   {
     "id": "pg-116",
     "path": "/services/home-automation/clipsal-c-bus",
-    "type": "page",
+    "type": "service",
     "title": "Clipsal C-Bus Installation & Programming",
     "seoTitle": "Clipsal C-Bus Installation & Programming",
     "seoDescription": "Clipsal C-Bus installation and programming: lighting control, scenes, keypads, touchscreens, blinds and integration with security and climate.",
@@ -1821,13 +1821,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:27:41.918Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-120",
     "path": "/services/home-automation/zigbee-z-wave-knx",
-    "type": "page",
+    "type": "service",
     "title": "Zigbee, Z-Wave, KNX & Proprietary Automation",
     "seoTitle": "Zigbee, Z-Wave, KNX & Proprietary Automation",
     "seoDescription": "KNX certified, with experience in Zigbee, Z-Wave and proprietary wireless automation platforms. Wired, wireless and hybrid automation for homes and buildings.",
@@ -1837,13 +1837,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:22:42.616Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-121",
     "path": "/services/home-automation",
-    "type": "page",
+    "type": "service",
     "title": "Home & Building Automation | C-Bus & KNX Certified",
     "seoTitle": "Home & Building Automation | C-Bus & KNX Certified",
     "seoDescription": "Provider Communications designs, installs, programs and commissions automation systems for homes, apartments, offices and commercial buildings. C-Bus and KNX certified.",
@@ -1853,13 +1853,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:28:06.885Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-122",
     "path": "/services/home-automation/gate-automation",
-    "type": "page",
+    "type": "service",
     "title": "Gate Automation: Motors, Intercoms & Access",
     "seoTitle": "Gate Automation: Motors, Intercoms & Access",
     "seoDescription": "Gate automation for homes and commercial sites: swing and sliding gate motors, safety sensors, video intercoms, remotes and access control.",
@@ -1869,7 +1869,7 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:28:31.491Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
@@ -1891,7 +1891,7 @@
   {
     "id": "pg-125",
     "path": "/services/mobile-wireless-telecom/call-testing-integration",
-    "type": "page",
+    "type": "service",
     "title": "Call Testing & Integration: Ericsson RBS and SIU",
     "seoTitle": "Call Testing & Integration: Ericsson RBS and SIU",
     "seoDescription": "Call testing and integration for mobile sites: Ericsson RBS and SIU commissioning, alarm checks, transmission verification and sector call tests.",
@@ -1901,13 +1901,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:29:44.425Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-126",
     "path": "/services/networking-transmission/remote-access-solutions",
-    "type": "page",
+    "type": "service",
     "title": "Remote Access Solutions for Sites & Networks",
     "seoTitle": "Remote Access Solutions for Sites & Networks",
     "seoDescription": "Remote access solutions for remote sites and networks: secure connectivity for CCTV, SCADA and equipment over fibre, 4G, 5G or satellite, with managed access.",
@@ -1917,13 +1917,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:30:09.337Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-127",
     "path": "/services/fibre-optics/nbn-installation-civil-works",
-    "type": "page",
+    "type": "service",
     "title": "NBN Installation & Civil Works Contractor",
     "seoTitle": "NBN Installation & Civil Works Contractor",
     "seoDescription": "NBN installation and civil works for Tier-1 delivery partners: FTTC, FTTx, FTTN and BDOD builds, lead-ins, DPU installs and pit and conduit remediation.",
@@ -1933,13 +1933,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:30:33.679Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-128",
     "path": "/services/fibre-optics/fibre-design-hauling",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Network Design & Cable Hauling Services",
     "seoTitle": "Fibre Network Design & Cable Hauling Services",
     "seoDescription": "Fibre network design and cable hauling: route surveys, loss budgets, conduit planning and controlled hauling of single-mode and multimode cable.",
@@ -1949,13 +1949,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:30:58.135Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-129",
     "path": "/services/fibre-optics/fibre-fault-finding-repairs",
-    "type": "page",
+    "type": "service",
     "title": "Fibre Fault Finding & Dig-Down Repairs",
     "seoTitle": "Fibre Fault Finding & Dig-Down Repairs",
     "seoDescription": "Fibre fault finding with OTDR to locate breaks, bends and failed splices, then trained dig-down repairers excavate, repair, re-splice and re-certify the cable.",
@@ -1965,13 +1965,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:31:22.650Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-130",
     "path": "/services/fibre-optics/telecommunications-civil-works",
-    "type": "page",
+    "type": "service",
     "title": "Telecommunications Civil Works: Trenching & Boring",
     "seoTitle": "Telecommunications Civil Works: Trenching & Boring",
     "seoDescription": "Telecommunications civil works by licensed contractors: trenching, directional boring, conduit, reinstatement and traffic control for fibre networks.",
@@ -1981,13 +1981,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:31:48.460Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-131",
     "path": "/services/fibre-optics/asbestos-pit-remediation",
-    "type": "page",
+    "type": "service",
     "title": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
     "seoTitle": "Asbestos Pit Works (ACM) | Class B Licensed Crews",
     "seoDescription": "Asbestos pit remediation for telecommunications networks by Class B non-friable licensed crews: ACM pit removal, replacement, disposal and clearance records.",
@@ -1997,13 +1997,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:32:14.645Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-132",
     "path": "/services/networking-transmission",
-    "type": "page",
+    "type": "service",
     "title": "Structured Cabling, Networking & Transmission Systems",
     "seoTitle": "Structured Cabling, Networking & Transmission Systems",
     "seoDescription": "Structured copper and fibre, racks and certification, LAN and WAN, switching and routing, industrial networks and SDH and PDH transmission upgrades.",
@@ -2013,13 +2013,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:32:38.841Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-133",
     "path": "/services/mobile-wireless-telecom/small-cell-installation",
-    "type": "page",
+    "type": "service",
     "title": "Small Cell Installation for Telstra Networks",
     "seoTitle": "Small Cell Installation for Telstra Networks",
     "seoDescription": "Small cell installation for Telstra networks: street pole and building units, fibre and power connection, integration and testing for 4G and 5G.",
@@ -2029,13 +2029,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:33:32.285Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-142",
     "path": "/services/mobile-wireless-telecom/rf-sweep-pim-testing",
-    "type": "page",
+    "type": "service",
     "title": "RF Sweep & PIM Testing for Mobile Sites",
     "seoTitle": "RF Sweep & PIM Testing for Mobile Sites",
     "seoDescription": "PIM testing and RF sweep testing for mobile sites with Anritsu equipment: return loss, distance to fault and PIM, reported for acceptance.",
@@ -2045,13 +2045,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:33:57.350Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-144",
     "path": "/services/mobile-wireless-telecom/copper-certification-testing",
-    "type": "page",
+    "type": "service",
     "title": "Copper Cable Certification Testing with Fluke",
     "seoTitle": "Copper Cable Certification Testing with Fluke",
     "seoDescription": "Copper certification with Fluke testers: Cat 6 and Cat 6A permanent link and channel tests, plus Cat 5e and class F where specified, with full reports.",
@@ -2061,13 +2061,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:34:21.546Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-157",
     "path": "/services/mobile-wireless-telecom/ethernet-bert-testing",
-    "type": "page",
+    "type": "service",
     "title": "Ethernet RFC 2544 & BERT Testing of SDH Circuits",
     "seoTitle": "Ethernet RFC 2544 & BERT Testing of SDH Circuits",
     "seoDescription": "RFC 2544 Ethernet testing and BERT testing of SDH circuits: throughput, latency, frame loss and error performance proven before go-live.",
@@ -2077,13 +2077,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:34:45.918Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-158",
     "path": "/services/networking-transmission/voice-data-cabling",
-    "type": "page",
+    "type": "service",
     "title": "Voice & Data Cabling: Cat 6 and Cat 6A",
     "seoTitle": "Voice & Data Cabling: Cat 6 and Cat 6A",
     "seoDescription": "Voice and data cabling in Cat 6 and Cat 6A: outlets, patch panels, racks and backbone, installed by ADC Krone accredited technicians and tested with Fluke.",
@@ -2093,13 +2093,13 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:35:12.523Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-159",
     "path": "/services/networking-transmission/lan-wan-networking",
-    "type": "page",
+    "type": "service",
     "title": "Wired & Wireless Networking: LAN, WAN and TCP/IP",
     "seoTitle": "Wired & Wireless Networking: LAN, WAN and TCP/IP",
     "seoDescription": "Wired and wireless networking for business and industrial sites: LAN and WAN design, Wi-Fi, VLANs and TCP/IP configuration, installed and tested end to end.",
@@ -2109,7 +2109,7 @@
     "status": "published",
     "createdAt": "2026-12-21T21:21:09.973Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:35:39.256Z",
+    "updatedAt": "2026-12-21T21:46:37.975Z",
     "updatedBy": "derek"
   },
   {
