@@ -2078,7 +2078,7 @@
   },
   {
     "id": "pg-158",
-    "path": "/25-voice-data",
+    "path": "/services/networking-transmission/voice-data-cabling",
     "type": "page",
     "title": "Voice & Data Cabling: Cat 6 and Cat 6A",
     "seoTitle": "Voice & Data Cabling: Cat 6 and Cat 6A",
@@ -2086,10 +2086,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-21T21:21:04.410Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-21T21:21:04.410Z",
+    "updatedAt": "2026-12-21T21:35:12.523Z",
     "updatedBy": "derek"
   },
   {
